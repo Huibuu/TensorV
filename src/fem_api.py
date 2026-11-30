@@ -198,12 +198,12 @@ class Ergebnis:
             out["schraubenkraefte_N"] = [float(f) for f in d["bolt_forces"]]
         return out
 
-    def bericht(self, pfad, groessen=None, lastfaelle=None, nahaufnahmen=True, verformung="auto"):
+    def bericht(self, pfad, groessen=None, lastfaelle=None, nahaufnahmen=True, verformung="wahr"):
         """Rechenbericht als PDF (Doku 49) mit dem Ergebnis dieser Rechnung; daneben `<Name>.html` mit eingebetteten Bildern. Ohne Angaben:
         Standardbericht für den angezeigten Lastfall. Angepasster Bericht, sobald `groessen` oder `lastfaelle` gegeben ist: `groessen` =
         Namen wie in der Ergebnisart-Auswahl (z. B. "Dehnung Von-Mises (%)"; „Verschiebung (mm)“ ist immer dabei), `lastfaelle` = Nummern
-        (None = alle), `nahaufnahmen` = je Größe Übersicht mit Rahmen und Nahaufnahmen der schlimmsten Stellen, `verformung` = "auto"
-        (Überhöhung nach Modellgröße), "fenster" oder ein Faktor. Rückgabe: dict pdf, html, seiten, dauer_s, groesse_b, bilder.
+        (None = alle), `nahaufnahmen` = je Größe Übersicht mit Rahmen und Nahaufnahmen der schlimmsten Stellen, `verformung` = "wahr"
+        (Standard: wahre Verformung, nicht überhöht), "auto" (Überhöhung nach Modellgröße), "fenster" oder ein Faktor. Rückgabe: dict pdf, html, seiten, dauer_s, groesse_b, bilder.
         Veraltetes Ergebnis → BerichtFehler (kein Bericht)."""
         from src.postprocessing import bericht as B
         if groessen is None and lastfaelle is None:

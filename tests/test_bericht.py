@@ -426,7 +426,8 @@ def main():
         p.zeige_lastfall(1)
         check("angepasster Bericht: größte Werte je Größe und Lastfall im PDF = Ergebniswerte", ok_werte)
         check("angepasster Bericht: Verformung in den Bildern wahr (nicht überhöht, N201), Skalierung und Lastfall danach wie vorher",
-              "wahre Verformung" in z7 and "überhöht dargestellt" not in z7 and z0["skala"] == z1["skala"] and z0["lastfall"] == z1["lastfall"], f"Skala {z0['skala']}")
+              "wahre Verformung" in z7 and "überhöht dargestellt" not in z7 and z0["skala"] == z1["skala"] and z0["lastfall"] == z1["lastfall"],
+              f"Skala {z0['skala']}; Kopf: {z7[max(z7.find('Verformung in den'), 0):][:140]}")
         def ohne_overlay(z):                                      # Min/Max-Fähnchen des Fensters baut der Lastfallwechsel neu auf (hier ohne sichtbare Fläche leer)
             return {**z, "sicht": [x for x in z["sicht"] if x[0] != "minmax"], "props": []}
         check("angepasster Bericht: Ansicht danach unverändert (Kamera, Ergebnisart, Skalierung, Lastfall, Sichtbarkeit, Deckkraft, Farben)",
@@ -484,7 +485,10 @@ def main():
         p.schliessen()
     finally:
         UN.zuruecksetzen()
-        shutil.rmtree(work, ignore_errors=True)
+        if os.environ.get("BERICHT_BEHALTEN"):                      # PDF-Berichte zur Ansicht behalten
+            print(f"Berichte behalten in {work}", flush=True)
+        else:
+            shutil.rmtree(work, ignore_errors=True)
     print("ALLE TESTS OK" if ok else "FEHLER")
     return ok
 

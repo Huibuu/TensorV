@@ -69,9 +69,20 @@ Oder nach der Installation per Doppelklick auf `FEM_starten.bat`. Auf der Starts
 (Lochplatte, Kragbalken, Schnapphaken, Kühlkörper, Topologie-Kragträger). Eine geführte Einführung finden Sie im Menü Hilfe (?).
 Die Bedienung beschreibt [dokumentation/03_bedienung.md](dokumentation/03_bedienung.md).
 
+## Wie TensorV entstanden ist
+
+TensorV ist ein **„Vibe-Coding“-Projekt**: Der gesamte Programmcode, die Tests und die Dokumentation wurden von einer KI
+(Claude von Anthropic, über Claude Code) geschrieben. Der Inhaber (Huibuu) hat das Programm vorgegeben, die Ergebnisse geprüft,
+die Entscheidungen getroffen und alles am laufenden Programm ausprobiert; er hat den Code nicht selbst geschrieben. Das ist kein
+Makel, den man verstecken müsste, aber ein Grund für Vorsicht: Verlassen Sie sich nicht auf „der Code wird schon stimmen“. Die
+Validierung gegen Handrechnungen und Literaturwerte (unten) ist deshalb ein fester Teil des Projekts, und Prüfungen durch Menschen
+mit Fachwissen, Fehlermeldungen und Verbesserungen sind besonders willkommen.
+
 ## Grenzen und Schwächen (ehrlich)
 
-TensorV ist ein junges Programm eines einzelnen Entwicklers und **kein zertifiziertes Nachweiswerkzeug**. Was Sie wissen sollten:
+TensorV ist ein junges Programm und **kein zertifiziertes Nachweiswerkzeug**. Was Sie wissen sollten:
+* **Kein fertiges Programm zum Doppelklicken.** Es gibt noch keine fertige `.exe` und keinen Installer; Sie brauchen Python und
+  müssen die Pakete selbst installieren (siehe Schnellstart). Ein Installer ist geplant, aber noch nicht gebaut.
 
 * **Ergebnisse sind Näherungen.** Sie hängen von Modell, Netz, Werkstoffdaten, Lagern und Lasten ab. Prüfen Sie jedes Ergebnis
   mit einer Handrechnung, einem Versuch oder einem Nachweis nach den geltenden Normen, besonders bei sicherheitsrelevanten Bauteilen.
@@ -113,7 +124,9 @@ einrichten, ändern und testen, steht in [ENTWICKELN.md](ENTWICKELN.md); die Dok
 
 ## In English
 
-TensorV is a Windows desktop application for finite element analysis of parts: strength, contact, heat conduction and topology
+TensorV was written entirely by an AI (Claude Code, "vibe coding") under the direction of its owner, who specified, tested and
+decided; it is validated against hand calculations and literature values, but it is not certified software. There is no
+ready-made installer or .exe yet. TensorV is a Windows desktop application for finite element analysis of parts: strength, contact, heat conduction and topology
 optimization. **Rapid** is a fast voxel solver running on an NVIDIA GPU; **Exact** meshes with Gmsh and solves with CalculiX.
 Reports are exported as PDF and PowerPoint. The user interface and documentation are in German; an English version may follow.
 Forks, bug reports and pull requests are welcome (see [ENTWICKELN.md](ENTWICKELN.md)); the owner reviews and merges changes.
