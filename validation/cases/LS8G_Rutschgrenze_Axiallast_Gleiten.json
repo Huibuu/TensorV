@@ -1,0 +1,109 @@
+{
+    "cad_path": "LS8G_Rutschgrenze_Axiallast_Gleiten.stp",
+    "material": {
+        "E": 210000.0,
+        "nu": 0.3,
+        "rho": 7.85
+    },
+    "material_units": "MPa",
+    "pitch": 1.0,
+    "res_preset_index": 2,
+    "resolution": 112,
+    "cut_cells": true,
+    "gravity": {
+        "enabled": false,
+        "vector": [
+            "0",
+            "0",
+            "-9.81"
+        ]
+    },
+    "bcs": [
+        {
+            "type": "support",
+            "subtype": "Fest (XYZ gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_452.389_0.000_-0.000_-8.000"
+            ],
+            "key": "bc_0_PLANE_452.389_0.000_-0.000_-8.000",
+            "display": "Fest (XYZ gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "force",
+            "subtype": "Schraubenvorspannung (N)",
+            "value": 10000.0,
+            "hashes": [
+                "CYLINDER_1005.310_-4.000_-0.000_20.000"
+            ],
+            "key": "bc_1_CYLINDER_1005.310_-4.000_-0.000_20.000",
+            "display": "Schraubenvorspannung 10000.0 N",
+            "torque_center": null
+        },
+        {
+            "type": "force",
+            "subtype": "Kraft Vektor X,Y,Z (N)",
+            "value": [
+                0.0,
+                0.0,
+                5000.0
+            ],
+            "hashes": [
+                "PLANE_452.389_0.000_-0.000_48.000"
+            ],
+            "key": "bc_2_PLANE_452.389_0.000_-0.000_48.000",
+            "display": "Vektor [0.0, 0.0, 5000.0] N",
+            "torque_center": null,
+            "schritte": {
+                "1": 0.0,
+                "2": 1.0
+            }
+        },
+        {
+            "type": "force",
+            "subtype": "Kraft Vektor X,Y,Z (N)",
+            "value": [
+                1300.0,
+                0.0,
+                0.0
+            ],
+            "hashes": [
+                "CYLINDER_1256.637_-10.000_-0.000_30.000"
+            ],
+            "key": "bc_3_CYLINDER_1256.637_-10.000_-0.000_30.000",
+            "display": "Vektor [1300.0, 0.0, 0.0] N",
+            "torque_center": null,
+            "schritte": {
+                "1": 0.0,
+                "2": 1.0
+            }
+        }
+    ],
+    "contacts": [
+        {
+            "part_a": 0,
+            "part_b": 2,
+            "type": "bonded",
+            "mu": 0.2,
+            "search": 0.2,
+            "close_gap": 0.02
+        },
+        {
+            "part_a": 0,
+            "part_b": 1,
+            "type": "bonded",
+            "mu": 0.2,
+            "search": 0.2,
+            "close_gap": 0.02
+        },
+        {
+            "part_a": 1,
+            "part_b": 2,
+            "type": "frictional",
+            "mu": 0.2,
+            "search": 0.2,
+            "close_gap": 0.02
+        }
+    ]
+}

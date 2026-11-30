@@ -1,0 +1,66 @@
+{
+ "cad_path": "TH13_NAFEMS_Hohlzylinder.stp",
+ "material": {
+  "E": 210000.0,
+  "nu": 0.3,
+  "rho": 7.85,
+  "alpha": 1.2e-05,
+  "lam": 52.0,
+  "c": 460.0,
+  "name": "Werkstoff (λ 52)"
+ },
+ "material_units": "MPa",
+ "pitch": 1.0,
+ "res_preset_index": 2,
+ "resolution": 140,
+ "cut_cells": true,
+ "gravity": {
+  "enabled": false,
+  "vector": [
+   "0",
+   "0",
+   "-9.81"
+  ]
+ },
+ "bcs": [
+  {
+   "type": "thermal",
+   "art": "waermestromdichte",
+   "subtype": "Wärmestromdichte auf Fläche (W/m²)",
+   "value": 500.0,
+   "hashes": [
+    "CYLINDER_1884.956_14.142_14.142_70.000"
+   ],
+   "key": "w_3_CYLINDER_1884.956_14.142_14.142_70.000",
+   "display": "q = 0,5 MW/m²",
+   "torque_center": null
+  },
+  {
+   "type": "thermal",
+   "art": "temp_flaeche",
+   "subtype": "Temperatur auf Fläche (°C)",
+   "value": 0.0,
+   "hashes": [
+    "CYLINDER_6283.185_70.711_70.711_20.000",
+    "CYLINDER_9424.778_70.711_70.711_70.000",
+    "PLANE_7539.822_43.856_43.856_0.000",
+    "CYLINDER_6283.185_70.711_70.711_120.000",
+    "PLANE_7539.822_43.856_43.856_140.000"
+   ],
+   "key": "w_4_CYLINDER_6283.185_70.711_70.711_20.000",
+   "display": "T = 0 °C",
+   "torque_center": null
+  }
+ ],
+ "contacts": [],
+ "waerme": {
+  "bezugstemperatur": 23.0,
+  "anfangstemperatur": {},
+  "luft": {
+   "aktiv": false,
+   "h": 7.5,
+   "t_umgebung": null,
+   "ausnahmen": []
+  }
+ }
+}

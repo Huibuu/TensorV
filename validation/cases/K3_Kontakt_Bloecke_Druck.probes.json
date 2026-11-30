@@ -1,0 +1,67 @@
+{
+    "id": "K3_Kontakt_Bloecke_Druck",
+    "title": "Kontakt reibungsfrei \u2013 zwei W\u00fcrfel unter Druck",
+    "probes": [
+        {
+            "name": "Kontakt-Normalkraft",
+            "field": "contact_force",
+            "point": [
+                10,
+                10,
+                20
+            ],
+            "expected": 40000.0,
+            "tol": 0.01,
+            "formula": "Gleichgewicht: F"
+        },
+        {
+            "name": "Kontaktdruck (Maximum)",
+            "field": "contact_pmax",
+            "point": [
+                10,
+                10,
+                20
+            ],
+            "expected": 100.0,
+            "tol": 0.05,
+            "formula": "p = F / A (gleichm\u00e4\u00dfig)"
+        },
+        {
+            "name": "\u03c3zz in A",
+            "field": "szz",
+            "point": [
+                10,
+                10,
+                10
+            ],
+            "expected": -100.0,
+            "tol": 0.02,
+            "formula": "\u03c3 = \u2212F/A"
+        },
+        {
+            "name": "\u03c3zz in B",
+            "field": "szz",
+            "point": [
+                10,
+                10,
+                30
+            ],
+            "expected": -100.0,
+            "tol": 0.02,
+            "formula": "\u03c3 = \u2212F/A"
+        },
+        {
+            "name": "Stauchung u_z oben",
+            "field": "uz",
+            "point": [
+                10,
+                10,
+                40
+            ],
+            "expected": -0.01904761904761905,
+            "tol": 0.02,
+            "formula": "\u0394l = \u03c3\u00b7(l_A + l_B)/E"
+        }
+    ],
+    "parts": 2
+}

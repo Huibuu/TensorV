@@ -1,0 +1,58 @@
+{
+  "id": "P28_C2_Rohr_Druck_Axialzug",
+  "title": "Präzisionsmodus: Rohr unter Innendruck und Axialzug (C2), Tet10 – Kreuzprüfung zum Voxelfall C2_Rohr_Druck_Axialzug",
+  "probes": [
+    {
+      "name": "σθ innen (σxx bei x = 0)",
+      "field": "sxx",
+      "point": [
+        0,
+        20.0,
+        10
+      ],
+      "expected": 166.66666666666669,
+      "tol": 0.05,
+      "formula": "Lamé"
+    },
+    {
+      "name": "σz (σzz) innen",
+      "field": "szz",
+      "point": [
+        0,
+        20.0,
+        10
+      ],
+      "expected": 50.0,
+      "tol": 0.05,
+      "formula": "σz = F/A"
+    },
+    {
+      "name": "Von-Mises innen",
+      "field": "svm",
+      "point": [
+        0,
+        20.0,
+        10
+      ],
+      "expected": 231.54073315749676,
+      "tol": 0.05,
+      "formula": "σv aus σθ, σr, σz"
+    },
+    {
+      "name": "Radialverschiebung innen (u_y)",
+      "field": "uy",
+      "point": [
+        0,
+        20.0,
+        10
+      ],
+      "expected": 0.017301587301587304,
+      "tol": 0.04,
+      "formula": "Lamé + Querkontraktion −ν·σz·r/E"
+    }
+  ],
+  "parts": 1,
+  "modus": "praezise",
+  "vergleich": "C2_Rohr_Druck_Axialzug",
+  "netz": {}
+}

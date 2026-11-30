@@ -1,0 +1,355 @@
+{
+    "id": "P10_Gummi_einachsig",
+    "title": "Präzisionsmodus Gummi: einachsiger Zug (λ = 2) und Druck (λ = 0,7), Neo-Hooke, Mooney-Rivlin, Yeoh, Ogden",
+    "probes": [
+        {
+            "name": "Neo-Hooke: σxx einachsig λ = 1.5 (inkompressibel 1.9032)",
+            "field": "sxx",
+            "point": [
+                5.0,
+                5.0,
+                5.0
+            ],
+            "lastfall": 1,
+            "schritt": 1,
+            "expected": 1.90190775762214,
+            "tol": 0.02,
+            "formula": "σ1 = λ1/J·∂W/∂λ1, σ2 = σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Neo-Hooke: σxx einachsig λ = 2 (inkompressibel 4.207)",
+            "field": "sxx",
+            "point": [
+                5.0,
+                5.0,
+                5.0
+            ],
+            "lastfall": 1,
+            "schritt": 2,
+            "expected": 4.201674080733893,
+            "tol": 0.02,
+            "formula": "σ1 = λ1/J·∂W/∂λ1, σ2 = σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Neo-Hooke: Kraft einachsig λ = 2",
+            "field": "reaction_force",
+            "support": 0,
+            "dir": [
+                -1,
+                0,
+                0
+            ],
+            "lastfall": 1,
+            "schritt": 2,
+            "expected": 210.23082124570058,
+            "tol": 0.02,
+            "formula": "F = σ1·A0·λ2·λ3"
+        },
+        {
+            "name": "Neo-Hooke: σxx einachsig λ = 0.85 (inkompressibel -0.54567)",
+            "field": "sxx",
+            "point": [
+                5.0,
+                5.0,
+                5.0
+            ],
+            "lastfall": 2,
+            "schritt": 1,
+            "expected": -0.5456267446354095,
+            "tol": 0.02,
+            "formula": "σ1 = λ1/J·∂W/∂λ1, σ2 = σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Neo-Hooke: σxx einachsig λ = 0.7 (inkompressibel -1.1282)",
+            "field": "sxx",
+            "point": [
+                5.0,
+                5.0,
+                5.0
+            ],
+            "lastfall": 2,
+            "schritt": 2,
+            "expected": -1.1281935180237728,
+            "tol": 0.02,
+            "formula": "σ1 = λ1/J·∂W/∂λ1, σ2 = σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Neo-Hooke: Kraft einachsig λ = 0.7",
+            "field": "reaction_force",
+            "support": 0,
+            "dir": [
+                -1,
+                0,
+                0
+            ],
+            "lastfall": 2,
+            "schritt": 2,
+            "expected": -161.14019732210775,
+            "tol": 0.02,
+            "formula": "F = σ1·A0·λ2·λ3"
+        },
+        {
+            "name": "Mooney-Rivlin: σxx einachsig λ = 1.5 (inkompressibel 1.4778)",
+            "field": "sxx",
+            "point": [
+                5.0,
+                25.0,
+                5.0
+            ],
+            "lastfall": 1,
+            "schritt": 1,
+            "expected": 1.4770358642983443,
+            "tol": 0.02,
+            "formula": "σ1 = λ1/J·∂W/∂λ1, σ2 = σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Mooney-Rivlin: σxx einachsig λ = 2 (inkompressibel 3.15)",
+            "field": "sxx",
+            "point": [
+                5.0,
+                25.0,
+                5.0
+            ],
+            "lastfall": 1,
+            "schritt": 2,
+            "expected": 3.1470735352626718,
+            "tol": 0.02,
+            "formula": "σ1 = λ1/J·∂W/∂λ1, σ2 = σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Mooney-Rivlin: Kraft einachsig λ = 2",
+            "field": "reaction_force",
+            "support": 1,
+            "dir": [
+                -1,
+                0,
+                0
+            ],
+            "lastfall": 1,
+            "schritt": 2,
+            "expected": 157.43621069510317,
+            "tol": 0.02,
+            "formula": "F = σ1·A0·λ2·λ3"
+        },
+        {
+            "name": "Mooney-Rivlin: σxx einachsig λ = 0.85 (inkompressibel -0.46999)",
+            "field": "sxx",
+            "point": [
+                5.0,
+                25.0,
+                5.0
+            ],
+            "lastfall": 2,
+            "schritt": 1,
+            "expected": -0.46995623874658154,
+            "tol": 0.02,
+            "formula": "σ1 = λ1/J·∂W/∂λ1, σ2 = σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Mooney-Rivlin: σxx einachsig λ = 0.7 (inkompressibel -1.019)",
+            "field": "sxx",
+            "point": [
+                5.0,
+                25.0,
+                5.0
+            ],
+            "lastfall": 2,
+            "schritt": 2,
+            "expected": -1.0190302413744603,
+            "tol": 0.02,
+            "formula": "σ1 = λ1/J·∂W/∂λ1, σ2 = σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Mooney-Rivlin: Kraft einachsig λ = 0.7",
+            "field": "reaction_force",
+            "support": 1,
+            "dir": [
+                -1,
+                0,
+                0
+            ],
+            "lastfall": 2,
+            "schritt": 2,
+            "expected": -145.55102441937922,
+            "tol": 0.02,
+            "formula": "F = σ1·A0·λ2·λ3"
+        },
+        {
+            "name": "Yeoh: σxx einachsig λ = 1.5 (inkompressibel 1.5159)",
+            "field": "sxx",
+            "point": [
+                5.0,
+                45.0,
+                5.0
+            ],
+            "lastfall": 1,
+            "schritt": 1,
+            "expected": 1.5151386552008854,
+            "tol": 0.02,
+            "formula": "σ1 = λ1/J·∂W/∂λ1, σ2 = σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Yeoh: σxx einachsig λ = 2 (inkompressibel 3.108)",
+            "field": "sxx",
+            "point": [
+                5.0,
+                45.0,
+                5.0
+            ],
+            "lastfall": 1,
+            "schritt": 2,
+            "expected": 3.1052265356644413,
+            "tol": 0.02,
+            "formula": "σ1 = λ1/J·∂W/∂λ1, σ2 = σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Yeoh: Kraft einachsig λ = 2",
+            "field": "reaction_force",
+            "support": 2,
+            "dir": [
+                -1,
+                0,
+                0
+            ],
+            "lastfall": 1,
+            "schritt": 2,
+            "expected": 155.34168038187033,
+            "tol": 0.02,
+            "formula": "F = σ1·A0·λ2·λ3"
+        },
+        {
+            "name": "Yeoh: σxx einachsig λ = 0.85 (inkompressibel -0.45126)",
+            "field": "sxx",
+            "point": [
+                5.0,
+                45.0,
+                5.0
+            ],
+            "lastfall": 2,
+            "schritt": 1,
+            "expected": -0.45123116255282136,
+            "tol": 0.02,
+            "formula": "σ1 = λ1/J·∂W/∂λ1, σ2 = σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Yeoh: σxx einachsig λ = 0.7 (inkompressibel -0.91386)",
+            "field": "sxx",
+            "point": [
+                5.0,
+                45.0,
+                5.0
+            ],
+            "lastfall": 2,
+            "schritt": 2,
+            "expected": -0.9138897570271012,
+            "tol": 0.02,
+            "formula": "σ1 = λ1/J·∂W/∂λ1, σ2 = σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Yeoh: Kraft einachsig λ = 0.7",
+            "field": "reaction_force",
+            "support": 2,
+            "dir": [
+                -1,
+                0,
+                0
+            ],
+            "lastfall": 2,
+            "schritt": 2,
+            "expected": -130.5357939922526,
+            "tol": 0.02,
+            "formula": "F = σ1·A0·λ2·λ3"
+        },
+        {
+            "name": "Ogden N=3: σxx einachsig λ = 1.5 (inkompressibel 0.89014)",
+            "field": "sxx",
+            "point": [
+                5.0,
+                65.0,
+                5.0
+            ],
+            "lastfall": 1,
+            "schritt": 1,
+            "expected": 0.8898739099526002,
+            "tol": 0.02,
+            "formula": "σ1 = λ1/J·∂W/∂λ1, σ2 = σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Ogden N=3: σxx einachsig λ = 2 (inkompressibel 1.7666)",
+            "field": "sxx",
+            "point": [
+                5.0,
+                65.0,
+                5.0
+            ],
+            "lastfall": 1,
+            "schritt": 2,
+            "expected": 1.7657611370974953,
+            "tol": 0.02,
+            "formula": "σ1 = λ1/J·∂W/∂λ1, σ2 = σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Ogden N=3: Kraft einachsig λ = 2",
+            "field": "reaction_force",
+            "support": 3,
+            "dir": [
+                -1,
+                0,
+                0
+            ],
+            "lastfall": 1,
+            "schritt": 2,
+            "expected": 88.31403945815211,
+            "tol": 0.02,
+            "formula": "F = σ1·A0·λ2·λ3"
+        },
+        {
+            "name": "Ogden N=3: σxx einachsig λ = 0.85 (inkompressibel -0.28775)",
+            "field": "sxx",
+            "point": [
+                5.0,
+                65.0,
+                5.0
+            ],
+            "lastfall": 2,
+            "schritt": 1,
+            "expected": -0.2877323777880535,
+            "tol": 0.02,
+            "formula": "σ1 = λ1/J·∂W/∂λ1, σ2 = σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Ogden N=3: σxx einachsig λ = 0.7 (inkompressibel -0.60019)",
+            "field": "sxx",
+            "point": [
+                5.0,
+                65.0,
+                5.0
+            ],
+            "lastfall": 2,
+            "schritt": 2,
+            "expected": -0.6001959269567672,
+            "tol": 0.02,
+            "formula": "σ1 = λ1/J·∂W/∂λ1, σ2 = σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Ogden N=3: Kraft einachsig λ = 0.7",
+            "field": "reaction_force",
+            "support": 3,
+            "dir": [
+                -1,
+                0,
+                0
+            ],
+            "lastfall": 2,
+            "schritt": 2,
+            "expected": -85.7336982521397,
+            "tol": 0.02,
+            "formula": "F = σ1·A0·λ2·λ3"
+        }
+    ],
+    "parts": 4,
+    "modus": "praezise",
+    "netz": {
+        "h_max": 5.0
+    }
+}

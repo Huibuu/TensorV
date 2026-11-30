@@ -1,0 +1,78 @@
+{
+    "id": "P5_Zugstab_elastisch_plastisch",
+    "title": "Präzisionsmodus nichtlinear: Zugstab elastisch-plastisch, Kennlinie, 3 Lastschritte, große Verformungen",
+    "probes": [
+        {
+            "name": "Wahre Spannung σxx, Schritt 1 (ε = ln(1 + u/L) = 0.00995)",
+            "field": "sxx",
+            "point": [
+                50,
+                5,
+                5
+            ],
+            "schritt": 1,
+            "expected": 290.67991507886575,
+            "tol": 0.02,
+            "formula": "ε = σ/E + ε_pl(σ) aus der Kennlinie (wahre Größen)"
+        },
+        {
+            "name": "Wahre Spannung σxx, Schritt 2 (ε = ln(1 + u/L) = 0.02469)",
+            "field": "sxx",
+            "point": [
+                50,
+                5,
+                5
+            ],
+            "schritt": 2,
+            "expected": 326.27781739601903,
+            "tol": 0.02,
+            "formula": "ε = σ/E + ε_pl(σ) aus der Kennlinie (wahre Größen)"
+        },
+        {
+            "name": "Wahre Spannung σxx, Schritt 3 (ε = ln(1 + u/L) = 0.04879)",
+            "field": "sxx",
+            "point": [
+                50,
+                5,
+                5
+            ],
+            "schritt": 3,
+            "expected": 367.04234348616455,
+            "tol": 0.02,
+            "formula": "ε = σ/E + ε_pl(σ) aus der Kennlinie (wahre Größen)"
+        },
+        {
+            "name": "Plastische Vergleichsdehnung, Schritt 3",
+            "field": "peeq",
+            "point": [
+                50,
+                5,
+                5
+            ],
+            "schritt": 3,
+            "expected": 0.04704234348616455,
+            "tol": 0.02,
+            "formula": "ε_pl = ln(1 + u/L) − σ/E"
+        },
+        {
+            "name": "Zugkraft (Reaktion Symmetrie x), Schritt 3",
+            "field": "reaction_force",
+            "support": 0,
+            "dir": [
+                -1,
+                0,
+                0
+            ],
+            "schritt": 3,
+            "expected": 34980.86122747101,
+            "tol": 0.02,
+            "formula": "F = σ·A₀·λ_q², ln λ_q = −ν·σ/E − ε_pl/2"
+        }
+    ],
+    "parts": 1,
+    "modus": "praezise",
+    "netz": {},
+    "optionen": {
+        "grosse_verformung": true
+    }
+}

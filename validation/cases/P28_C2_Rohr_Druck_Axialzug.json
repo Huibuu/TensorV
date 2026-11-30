@@ -1,0 +1,78 @@
+{
+  "cad_path": "C2_Rohr_Druck_Axialzug.stp",
+  "material": {
+    "E": 210000.0,
+    "nu": 0.3,
+    "rho": 7.85
+  },
+  "material_units": "MPa",
+  "pitch": 1.0,
+  "res_preset_index": 2,
+  "resolution": 120,
+  "cut_cells": true,
+  "gravity": {
+    "enabled": false,
+    "vector": [
+      "0",
+      "0",
+      "-9.81"
+    ]
+  },
+  "bcs": [
+    {
+      "type": "support",
+      "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+      "value": "",
+      "hashes": [
+        "PLANE_400.000_-0.000_30.000_10.000"
+      ],
+      "key": "bc_0_PLANE_400.000_-0.000_30.000_10.000",
+      "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+      "torque_center": null
+    },
+    {
+      "type": "support",
+      "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+      "value": "",
+      "hashes": [
+        "PLANE_400.000_30.000_0.000_10.000"
+      ],
+      "key": "bc_1_PLANE_400.000_30.000_0.000_10.000",
+      "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+      "torque_center": null
+    },
+    {
+      "type": "support",
+      "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+      "value": "",
+      "hashes": [
+        "PLANE_942.478_19.806_19.806_0.000"
+      ],
+      "key": "bc_2_PLANE_942.478_19.806_19.806_0.000",
+      "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+      "torque_center": null
+    },
+    {
+      "type": "force",
+      "subtype": "Druck (MPa)",
+      "value": 100.0,
+      "hashes": [
+        "CYLINDER_628.319_14.142_14.142_10.000"
+      ],
+      "key": "bc_3_CYLINDER_628.319_14.142_14.142_10.000",
+      "display": "100.0 MPa",
+      "torque_center": null
+    },
+    {
+      "type": "force",
+      "subtype": "Kraft Normal (N)",
+      "value": -47123.89,
+      "hashes": [
+        "PLANE_942.478_19.806_19.806_20.000"
+      ],
+      "key": "bc_4_PLANE_942.478_19.806_19.806_20.000",
+      "display": "-47123.89 N",
+      "torque_center": null
+    }
+  ]
+}

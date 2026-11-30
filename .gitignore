@@ -1,0 +1,23 @@
+venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+*.vtk
+*.vtu
+*.step
+# Testgeometrie und Beispielmodelle (beispiele/*/*.json verweisen darauf)
+!tests/*.step
+!tests/*.stp
+!beispiele/**/*.step
+!beispiele/**/*.stp
+
+# Rechenkern (CalculiX, Gmsh) wird auf Knopfdruck eingerichtet und nicht ins Repository gelegt
+rechenkern/
+
+# Zwischenergebnisse der Validierung und der Varianten
+validation/lauf_zwischen.json*
+validation/cases/varianten/
+validation/cases/screenshots/
+beispiele/*/varianten/
+screenshots/

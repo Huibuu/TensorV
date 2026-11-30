@@ -1,0 +1,103 @@
+{
+    "cad_path": "P13_Gummipuffer.stp",
+    "material": {
+        "name": "Neo-Hooke",
+        "E": 3.606,
+        "nu": 0.49,
+        "rho": 1.1,
+        "verhalten": "hyperelastisch",
+        "hyper_modell": "neo_hooke",
+        "hyper_parameter": {
+            "C10": 0.601,
+            "D1": 0.001
+        },
+        "quelle": "NR der Bibliothek (Shore A 60, Gent 1958), Doku 52 § 3"
+    },
+    "material_units": "MPa",
+    "pitch": 1.0,
+    "res_preset_index": 2,
+    "resolution": 200,
+    "cut_cells": true,
+    "gravity": {
+        "enabled": false,
+        "vector": [
+            "0",
+            "0",
+            "-9.81"
+        ]
+    },
+    "bcs": [
+        {
+            "type": "support",
+            "art": "gleitend",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_400.000_0.000_10.000_10.000"
+            ],
+            "key": "bc_0_PLANE_400.000_0.000_10.000_10.000",
+            "display": "Symmetrie x",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "art": "gleitend",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_400.000_10.000_0.000_10.000"
+            ],
+            "key": "bc_1_PLANE_400.000_10.000_0.000_10.000",
+            "display": "Symmetrie y",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "art": "fest",
+            "subtype": "Fest (XYZ gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_314.159_8.488_8.488_0.000"
+            ],
+            "key": "bc_2_PLANE_314.159_8.488_8.488_0.000",
+            "display": "unten verklebt",
+            "torque_center": null
+        },
+        {
+            "type": "displacement",
+            "art": "verschiebung_vektor",
+            "subtype": "Verschiebung Vektor (mm)",
+            "value": [
+                0.0,
+                0.0,
+                -3.0
+            ],
+            "hashes": [
+                "PLANE_314.159_8.488_8.488_20.000"
+            ],
+            "key": "bc_3_PLANE_314.159_8.488_8.488_20.000",
+            "display": "oben verklebt, Stauchung 15 %",
+            "torque_center": null,
+            "schritte": {
+                "1": 0.3333333333333333,
+                "2": 0.6666666666666666,
+                "3": 1.0
+            }
+        }
+    ],
+    "part_materials": {
+        "0": {
+            "name": "Neo-Hooke",
+            "E": 3.606,
+            "nu": 0.49,
+            "rho": 1.1,
+            "verhalten": "hyperelastisch",
+            "hyper_modell": "neo_hooke",
+            "hyper_parameter": {
+                "C10": 0.601,
+                "D1": 0.001
+            },
+            "quelle": "NR der Bibliothek (Shore A 60, Gent 1958), Doku 52 § 3"
+        }
+    }
+}

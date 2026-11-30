@@ -1,0 +1,115 @@
+{
+ "id": "P17_Presssitz",
+ "title": "Präzisionsmodus Kontakt: Presssitz Welle in Nabe (Übermaß 0,02 mm, Lamé), Reibung μ = 0,2",
+ "probes": [
+  {
+   "name": "Fugendruck p (Maximum der Kontaktfläche)",
+   "field": "contact_pmax",
+   "point": [
+    0,
+    0,
+    5
+   ],
+   "expected": 86.53846153846153,
+   "tol": 0.05,
+   "formula": "p = E·δ·(c² − b²)/(2·(1 − ν²)·b·c²), ebene Dehnung"
+  },
+  {
+   "name": "Normalkraft der Fuge (Viertel)",
+   "field": "contact_force",
+   "point": [
+    0,
+    0,
+    5
+   ],
+   "expected": 27186.859502219362,
+   "tol": 0.02,
+   "formula": "N = p·(π/2)·b·L"
+  },
+  {
+   "name": "Nabe σθ bei r = 20.5 (45°)",
+   "field": "sproj",
+   "dir": [
+    -0.7071067811865476,
+    0.7071067811865476,
+    0
+   ],
+   "point": [
+    14.495689014324226,
+    14.495689014324226,
+    5
+   ],
+   "expected": 138.67089186839334,
+   "tol": 0.02,
+   "formula": "σθ = A + B/r² (Lamé)"
+  },
+  {
+   "name": "Nabe σθ bei r = 39.5 (45°)",
+   "field": "sproj",
+   "dir": [
+    -0.7071067811865476,
+    0.7071067811865476,
+    0
+   ],
+   "point": [
+    27.93071785686863,
+    27.93071785686863,
+    5
+   ],
+   "expected": 58.427212108513174,
+   "tol": 0.02,
+   "formula": "σθ = A + B/r² (Lamé)"
+  },
+  {
+   "name": "Nabe σr bei r = 20.5 (45°)",
+   "field": "sproj",
+   "dir": [
+    0.7071067811865476,
+    0.7071067811865476,
+    0
+   ],
+   "point": [
+    14.495689014324226,
+    14.495689014324226,
+    5
+   ],
+   "expected": -80.97858417608566,
+   "tol": 0.02,
+   "formula": "σr = A − B/r² (Lamé)"
+  },
+  {
+   "name": "Welle σr bei r = 10 (45°)",
+   "field": "sproj",
+   "dir": [
+    0.7071067811865476,
+    0.7071067811865476,
+    0
+   ],
+   "point": [
+    7.0710678118654755,
+    7.0710678118654755,
+    5
+   ],
+   "expected": -86.53846153846153,
+   "tol": 0.02,
+   "formula": "Vollwelle: σr = σθ = −p"
+  },
+  {
+   "name": "Aufweitung der Nabe außen u_r(c)",
+   "field": "ux",
+   "point": [
+    40.0,
+    0.0,
+    5.0
+   ],
+   "expected": 0.01,
+   "tol": 0.02,
+   "formula": "u_r(c) = 2·(1 − ν²)·p·b²·c/(E·(c² − b²))"
+  }
+ ],
+ "parts": 2,
+ "modus": "praezise",
+ "netz": {
+  "h_max": 4.0
+ }
+}

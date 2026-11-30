@@ -1,0 +1,31 @@
+{
+    "id": "K1_Lochplatte",
+    "title": "Komplex: Lochplatte unter Zug (Kerbspannung)",
+    "probes": [
+        {
+            "name": "Kerbspannung \u03c3xx am Lochscheitel",
+            "field": "sxx",
+            "point": [
+                0,
+                5,
+                0.5
+            ],
+            "expected": 30.32222222222222,
+            "tol": 0.04,
+            "formula": "Heywood: Kt,net = 2 + (1 \u2212 d/W)\u00b3, \u03c3max = Kt,net\u00b7\u03c30/(1 \u2212 d/W)"
+        },
+        {
+            "name": "Nennspannung \u03c3xx weit weg",
+            "field": "sxx",
+            "point": [
+                45,
+                45,
+                0.5
+            ],
+            "expected": 10.0,
+            "tol": 0.03,
+            "formula": "\u03c30 = F/A"
+        }
+    ],
+    "parts": 1
+}

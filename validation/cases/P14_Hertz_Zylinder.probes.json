@@ -1,0 +1,86 @@
+{
+ "id": "P14_Hertz_Zylinder",
+ "title": "Präzisionsmodus Kontakt: Hertzscher Linienkontakt – Zylinder auf Ebene (K4-Geometrie), reibungsfrei, Fläche zu Fläche",
+ "probes": [
+  {
+   "name": "Kontakt-Normalkraft",
+   "field": "contact_force",
+   "point": [
+    0,
+    1,
+    0
+   ],
+   "expected": 18124.573001479574,
+   "tol": 0.01,
+   "formula": "Gleichgewicht"
+  },
+  {
+   "name": "Hertz-Pressung p₀ (Maximum)",
+   "field": "contact_pmax",
+   "point": [
+    0,
+    1,
+    0
+   ],
+   "expected": 5769.230769230769,
+   "tol": 0.05,
+   "formula": "p₀ = 2F'/(π b), b = √(4F'R/(π E*)), E* = E/(2(1−ν²))"
+  },
+  {
+   "name": "σzz unter der Mitte, Tiefe b",
+   "field": "szz",
+   "point": [
+    0,
+    1,
+    -2.0
+   ],
+   "expected": -4079.462199153158,
+   "tol": 0.05,
+   "formula": "σz = −p₀ / √(1 + z²/b²)"
+  },
+  {
+   "name": "σzz unter der Mitte, Tiefe 2b",
+   "field": "szz",
+   "point": [
+    0,
+    1,
+    -4.0
+   ],
+   "expected": -2580.07843557668,
+   "tol": 0.05,
+   "formula": "σz = −p₀ / √(1 + z²/b²)"
+  },
+  {
+   "name": "Von-Mises-Maximum unter der Oberfläche (Tiefe 0,70·b)",
+   "field": "svm",
+   "point": [
+    0,
+    1,
+    -1.408
+   ],
+   "expected": 3216.3461538461534,
+   "tol": 0.05,
+   "formula": "σv,max = 0,557·p₀ bei z = 0,704·b (ν = 0,3, ebener Verzerrungszustand; σx, σz nach McEwen, σy = ν(σx+σz))"
+  },
+  {
+   "name": "Von-Mises an der Oberfläche (Kontaktmitte)",
+   "field": "svm",
+   "point": [
+    0,
+    1,
+    -0.05
+   ],
+   "expected": 2307.6923076923076,
+   "tol": 0.05,
+   "formula": "σx = σz = −p₀, σy = −2ν·p₀ → σv = (1−2ν)·p₀ = 0,40·p₀ (kleiner als das Maximum darunter)"
+  }
+ ],
+ "parts": 2,
+ "modus": "praezise",
+ "netz": {
+  "h_max": 2.0,
+  "kontakt_h": 0.2,
+  "kruemmung": 24
+ },
+ "vergleich": "K4_Hertz_Zylinder"
+}

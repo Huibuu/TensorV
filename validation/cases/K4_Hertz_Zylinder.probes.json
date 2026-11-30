@@ -1,0 +1,79 @@
+{
+    "id": "K4_Hertz_Zylinder",
+    "title": "Hertzscher Linienkontakt \u2013 Zylinder auf Ebene",
+    "probes": [
+        {
+            "name": "Kontakt-Normalkraft",
+            "field": "contact_force",
+            "point": [
+                0,
+                1,
+                0
+            ],
+            "expected": 18124.573001479574,
+            "tol": 0.01,
+            "formula": "Gleichgewicht"
+        },
+        {
+            "name": "Hertz-Pressung p\u2080 (Maximum)",
+            "field": "contact_pmax",
+            "point": [
+                0,
+                1,
+                0
+            ],
+            "expected": 5769.230769230769,
+            "tol": 0.05,
+            "formula": "p\u2080 = 2F'/(\u03c0 b), b = \u221a(4F'R/(\u03c0 E*)), E* = E/(2(1\u2212\u03bd\u00b2))"
+        },
+        {
+            "name": "\u03c3zz unter der Mitte, Tiefe b",
+            "field": "szz",
+            "point": [
+                0,
+                1,
+                -2.0
+            ],
+            "expected": -4079.462199153158,
+            "tol": 0.05,
+            "formula": "\u03c3z = \u2212p\u2080 / \u221a(1 + z\u00b2/b\u00b2)"
+        },
+        {
+            "name": "\u03c3zz unter der Mitte, Tiefe 2b",
+            "field": "szz",
+            "point": [
+                0,
+                1,
+                -4.0
+            ],
+            "expected": -2580.07843557668,
+            "tol": 0.05,
+            "formula": "\u03c3z = \u2212p\u2080 / \u221a(1 + z\u00b2/b\u00b2)"
+        },
+        {
+            "name": "Von-Mises-Maximum unter der Oberfl\u00e4che (Tiefe 0,70\u00b7b)",
+            "field": "svm",
+            "point": [
+                0,
+                1,
+                -1.408
+            ],
+            "expected": 3216.3461538461534,
+            "tol": 0.05,
+            "formula": "\u03c3v,max = 0,557\u00b7p\u2080 bei z = 0,704\u00b7b (\u03bd = 0,3, ebener Verzerrungszustand; \u03c3x, \u03c3z nach McEwen, \u03c3y = \u03bd(\u03c3x+\u03c3z))"
+        },
+        {
+            "name": "Von-Mises an der Oberfl\u00e4che (Kontaktmitte)",
+            "field": "svm",
+            "point": [
+                0,
+                1,
+                -0.05
+            ],
+            "expected": 2307.6923076923076,
+            "tol": 0.05,
+            "formula": "\u03c3x = \u03c3z = \u2212p\u2080, \u03c3y = \u22122\u03bd\u00b7p\u2080 \u2192 \u03c3v = (1\u22122\u03bd)\u00b7p\u2080 = 0,40\u00b7p\u2080 (kleiner als das Maximum darunter)"
+        }
+    ],
+    "parts": 2
+}

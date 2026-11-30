@@ -1,0 +1,73 @@
+{
+ "id": "TH4_Hohlzylinder",
+ "title": "Exact-Modus Wärme: Hohlzylinder r 10/20 mm (Viertelmodell, Schnittflächen wärmedicht), innen 100 °C, außen 20 °C – logarithmischer Verlauf (Doku 60 V4)",
+ "probes": [
+  {
+   "name": "T bei r = 12.5 (45°)",
+   "field": "temp",
+   "point": [
+    8.838834764831844,
+    8.838834764831844,
+    5.0
+   ],
+   "expected": 74.245752409011,
+   "tol": 0.01,
+   "formula": "T(r) = T_i − (T_i − T_a)·ln(r/r_i)/ln(r_a/r_i)"
+  },
+  {
+   "name": "T bei r = 15 (45°)",
+   "field": "temp",
+   "point": [
+    10.606601717798213,
+    10.606601717798213,
+    5.0
+   ],
+   "expected": 53.2029999423075,
+   "tol": 0.01,
+   "formula": "T(r) = T_i − (T_i − T_a)·ln(r/r_i)/ln(r_a/r_i)"
+  },
+  {
+   "name": "T bei r = 17.5 (45°)",
+   "field": "temp",
+   "point": [
+    12.374368670764582,
+    12.374368670764582,
+    5.0
+   ],
+   "expected": 35.41160623539167,
+   "tol": 0.01,
+   "formula": "T(r) = T_i − (T_i − T_a)·ln(r/r_i)/ln(r_a/r_i)"
+  },
+  {
+   "name": "Wärmestrom innen (Viertel)",
+   "field": "waermestrom",
+   "zeile": 0,
+   "point": [
+    0,
+    0,
+    5
+   ],
+   "expected": 90.64720283654388,
+   "tol": 0.01,
+   "formula": "Q = 2πλLΔT/ln(r_a/r_i)/4"
+  },
+  {
+   "name": "Wärmestromdichte bei r = 15",
+   "field": "hfl",
+   "point": [
+    10.606601717798213,
+    10.606601717798213,
+    5.0
+   ],
+   "expected": 384718.6775703903,
+   "tol": 0.01,
+   "formula": "q(r) = λ·ΔT/(r·ln(r_a/r_i))"
+  }
+ ],
+ "parts": 1,
+ "modus": "praezise",
+ "netz": {
+  "h_max": 2.0,
+  "kruemmung": 48
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "id": "TH2_Stab_Konvektion",
+ "title": "Exact-Modus Wärme: Stab 100 mm, 100 °C an einem Ende, Konvektion h 50 W/(m²·K) an 20 °C am anderen (Doku 60 V2)",
+ "probes": [
+  {
+   "name": "T am Ende x = L (Konvektion)",
+   "field": "temp",
+   "point": [
+    100.0,
+    5.0,
+    5.0
+   ],
+   "expected": 92.72727272727273,
+   "tol": 0.01,
+   "formula": "T(L) = T0 − q·L/λ, q = (T0 − T∞)/(L/λ + 1/h)"
+  },
+  {
+   "name": "T bei x = 50",
+   "field": "temp",
+   "point": [
+    50,
+    5.0,
+    5.0
+   ],
+   "expected": 96.36363636363636,
+   "tol": 0.01,
+   "formula": "T(x) = T0 − q·x/λ"
+  },
+  {
+   "name": "Wärmestromdichte",
+   "field": "hfl",
+   "point": [
+    50,
+    5.0,
+    5.0
+   ],
+   "expected": 3636.363636363636,
+   "tol": 0.01,
+   "formula": "q = 80/(L/λ + 1/h) = 3,636 kW/m²"
+  },
+  {
+   "name": "Wärmestrom an die Umgebung",
+   "field": "waermestrom",
+   "zeile": 1,
+   "point": [
+    0,
+    5,
+    5
+   ],
+   "expected": -0.36363636363636365,
+   "tol": 0.01,
+   "formula": "Q = −q·A (abgeführt)"
+  }
+ ],
+ "parts": 1,
+ "modus": "praezise",
+ "netz": {
+  "h_max": 5.0
+ }
+}

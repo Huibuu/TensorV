@@ -1,0 +1,58 @@
+{
+    "cad_path": "Testfile_Komplex_model.stp",
+    "material": {
+        "E": 210000.0,
+        "nu": 0.3,
+        "rho": 7.85
+    },
+    "material_units": "MPa",
+    "pitch": 0.29411764705882354,
+    "res_preset_index": 2,
+    "resolution": 272,
+    "cut_cells": true,
+    "gravity": {
+        "enabled": false,
+        "vector": [
+            "0",
+            "0",
+            "-9.81"
+        ]
+    },
+    "bcs": [
+        {
+            "type": "support",
+            "subtype": "Fest (XYZ gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_320.953_-0.000_0.000_0.000"
+            ],
+            "key": "bc_0_PLANE_320.953_-0.000_0.000_0.000",
+            "display": "Fest (XYZ gesperrt)",
+            "torque_center": [
+                0.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "type": "force",
+            "subtype": "Drehmoment Vektor (Nm)",
+            "value": [
+                0.0,
+                100.0,
+                0.0
+            ],
+            "hashes": [
+                "PLANE_15.000_36.225_-77.500_-0.000",
+                "PLANE_15.000_-36.225_-77.500_-0.000"
+            ],
+            "key": "bc_1_PLANE_15.000_36.225_-77.500_-0.000",
+            "display": "Drehmoment [0.0, 100.0, 0.0] Nm",
+            "torque_center": [
+                0.0,
+                -77.5,
+                0.0
+            ]
+        }
+    ]
+}

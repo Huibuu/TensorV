@@ -1,0 +1,62 @@
+{
+  "cad_path": "RP1_Kragbalken_Fernpunkt_eingespannt.stp",
+  "material": {
+    "E": 210000.0,
+    "nu": 0.3,
+    "rho": 7.85
+  },
+  "material_units": "MPa",
+  "pitch": 1.0,
+  "res_preset_index": 2,
+  "resolution": 200,
+  "cut_cells": true,
+  "gravity": {
+    "enabled": false,
+    "vector": [
+      "0",
+      "0",
+      "-9.81"
+    ]
+  },
+  "bcs": [
+    {
+      "type": "support",
+      "subtype": "Fernpunkt (Verschiebung/Drehung je Richtung wählbar)",
+      "value": "",
+      "hashes": [
+        "PLANE_400.000_0.000_0.000_-0.000"
+      ],
+      "key": "bc_0_PLANE_400.000_0.000_0.000_-0.000",
+      "display": "Fernpunkt (Verschiebung/Drehung je Richtung wählbar)",
+      "torque_center": null,
+      "hinge_point": [
+        -50.0,
+        0.0,
+        0.0
+      ],
+      "rp_gesperrt": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "type": "force",
+      "subtype": "Kraft Vektor X,Y,Z (N)",
+      "value": [
+        0.0,
+        0.0,
+        -1000.0
+      ],
+      "hashes": [
+        "PLANE_400.000_200.000_0.000_-0.000"
+      ],
+      "key": "bc_1_PLANE_400.000_200.000_0.000_-0.000",
+      "display": "Vektor [0.0, 0.0, -1000.0] N",
+      "torque_center": null
+    }
+  ]
+}

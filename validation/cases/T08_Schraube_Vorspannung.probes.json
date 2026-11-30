@@ -1,0 +1,43 @@
+{
+    "id": "T08_Schraube_Vorspannung",
+    "title": "Schraube in H\u00fclse \u2013 Schraubenvorspannung",
+    "probes": [
+        {
+            "name": "\u03c3zz in der H\u00fclse (Mitte)",
+            "field": "szz",
+            "point": [
+                8,
+                0,
+                30
+            ],
+            "expected": -49.735919716217296,
+            "tol": 0.05,
+            "formula": "H\u00fclse tr\u00e4gt \u2212F: \u03c3 = \u2212F/A_H\u00fclse (Gleichgewicht)"
+        },
+        {
+            "name": "\u03c3zz im Schraubenschaft (Mitte)",
+            "field": "szz",
+            "point": [
+                0,
+                0,
+                30
+            ],
+            "expected": 198.94367886486918,
+            "tol": 0.05,
+            "formula": "\u03c3 = F/A_Schaft (inkl. Vorspannung)"
+        },
+        {
+            "name": "erreichte Schraubenkraft",
+            "field": "bolt_force",
+            "point": [
+                0,
+                0,
+                30
+            ],
+            "expected": 10000.0,
+            "tol": 0.02,
+            "formula": "Vorgabe (kraftgesteuerte Vorspannung)"
+        }
+    ],
+    "parts": 2
+}

@@ -1,0 +1,2465 @@
+{
+ "meta": {
+  "erzeugt": "2026-10-24 12:35:45",
+  "branch": "v4.3.0",
+  "commit": "fe8e464",
+  "paket": "A1",
+  "toleranzen": {
+   "u_relativ": 1e-07,
+   "vm_relativ": 2e-06
+  }
+ },
+ "faelle": {
+  "C1_Welle_Biegung_Torsion": {
+   "id": "C1_Welle_Biegung_Torsion",
+   "projekt": "validation/cases/C1_Welle_Biegung_Torsion.json",
+   "resolution": 300,
+   "voxel": 222000,
+   "zeit": 2.165348768234253,
+   "art": "rechnung",
+   "iterationen": 7,
+   "konvergiert": true,
+   "rel_residuum": 6.505254694412606e-07,
+   "umax": 1.776192717971215,
+   "umax_ort": [
+    -3.333333333333334,
+    -9.996891975402832,
+    200.0
+   ],
+   "vmmax": 299.8163146972656,
+   "vmmax_ort": [
+    10.0,
+    3.3322973251342773,
+    0.0
+   ],
+   "u_L2": 388.37956979734065,
+   "vm_L2": 55970.71839907913,
+   "sha_u": "66c5b4ef9785ed48750b6d05ba5e6e6596111170",
+   "sha_vm": "9cf228ce9b6c64365a4f51096213256659fa2ec9",
+   "n_knoten": 241101,
+   "reaktionen": [
+    {
+     "art": "Fest (XYZ gesperrt)",
+     "kraft": [
+      -999.9979919600894,
+      3.1563610682461274e-05,
+      -0.00010267402264041436
+     ],
+     "moment": [
+      0.0002264866035659452,
+      -200000.00012702303,
+      -99999.88035649205
+     ]
+    }
+   ],
+   "reaktion_summe": [
+    -999.9979919600894,
+    3.1563610682461274e-05,
+    -0.00010267402264041436
+   ],
+   "messpunkte": [
+    {
+     "name": "Von-Mises bei z = 100, x = +10 (Druckseite)",
+     "feld": "svm",
+     "soll": 168.43375973911697,
+     "wert": 168.4882049560546,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises bei z = 100, x = −10 (Zugseite)",
+     "feld": "svm",
+     "soll": 168.43375973911697,
+     "wert": 168.3959197998046,
+     "tol": 0.05
+    },
+    {
+     "name": "Biegespannung σzz bei z = 100, x = −10",
+     "feld": "szz",
+     "soll": 127.32395447351627,
+     "wert": 127.34113311767567,
+     "tol": 0.05
+    }
+   ],
+   "skalen": {
+    "u": 1.776192717971215,
+    "s": 299.8163146972656,
+    "F": 75342172.39263783,
+    "M": 15218326478.418798,
+    "E": 210000.0,
+    "L": 201.98948338136688
+   },
+   "wand_zeit": 30.752935886383057
+  },
+  "C2_Rohr_Druck_Axialzug": {
+   "id": "C2_Rohr_Druck_Axialzug",
+   "projekt": "validation/cases/C2_Rohr_Druck_Axialzug.json",
+   "resolution": 120,
+   "voxel": 516420,
+   "zeit": 3.6394641399383545,
+   "art": "rechnung",
+   "iterationen": 5,
+   "konvergiert": true,
+   "rel_residuum": 1.4984594626973382e-07,
+   "umax": 0.018792707720738423,
+   "umax_ort": [
+    19.00000000000017,
+    4.999999999999991,
+    20.0
+   ],
+   "vmmax": 238.6681671142578,
+   "vmmax_ort": [
+    3.6666666666669596,
+    19.333333333333325,
+    0.3333333333333333
+   ],
+   "u_L2": 9.206231534579773,
+   "vm_L2": 86564.35403527903,
+   "sha_u": "d09dc70d557ce208aa6a896132614a96549c5e13",
+   "sha_vm": "6296f1e17da6245ecc4f43e4c59807ad037a123f",
+   "n_knoten": 539728,
+   "reaktionen": [],
+   "messpunkte": [
+    {
+     "name": "σθ innen (σxx bei x = 0)",
+     "feld": "sxx",
+     "soll": 166.66666666666669,
+     "wert": 163.44763183593736,
+     "tol": 0.05
+    },
+    {
+     "name": "σz (σzz) innen",
+     "feld": "szz",
+     "soll": 50.0,
+     "wert": 49.12561035156254,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises innen",
+     "feld": "svm",
+     "soll": 231.54073315749676,
+     "wert": 228.9461212158199,
+     "tol": 0.05
+    },
+    {
+     "name": "Radialverschiebung innen (u_y)",
+     "feld": "uy",
+     "soll": 0.017301587301587304,
+     "wert": 0.017294593025270737,
+     "tol": 0.04
+    }
+   ],
+   "skalen": {
+    "u": 0.018792707720738423,
+    "s": 238.6681671142578,
+    "F": 236788.1172813033,
+    "M": 14207287.03687815,
+    "E": 210000.0,
+    "L": 59.999999999999794
+   },
+   "wand_zeit": 10.789705991744995
+  },
+  "H1_Rohr_schraeg_Innendruck": {
+   "id": "H1_Rohr_schraeg_Innendruck",
+   "projekt": "validation/cases/H1_Rohr_schraeg_Innendruck.json",
+   "resolution": 160,
+   "voxel": 455380,
+   "zeit": 8.919108629226685,
+   "art": "rechnung",
+   "iterationen": 13,
+   "konvergiert": true,
+   "rel_residuum": 9.689824429851357e-07,
+   "umax": 0.030193324474950056,
+   "umax_ort": [
+    52.4633255630243,
+    -17.601608098110304,
+    121.82665905952456
+   ],
+   "vmmax": 316.1962890625,
+   "vmmax_ort": [
+    10.053653654504991,
+    16.073467325941436,
+    0.0215192556381254
+   ],
+   "u_L2": 10.982919582352798,
+   "vm_L2": 83676.35449413593,
+   "sha_u": "c2e97f659aa5a155ea5d4ffd8a077be6fd749887",
+   "sha_vm": "c10aec48344f507319237abeaa3c5ce8abdc8369",
+   "n_knoten": 496696,
+   "reaktionen": [
+    {
+     "art": "Fest (XYZ gesperrt)",
+     "kraft": [
+      0.06846078835599068,
+      -0.05421049646180043,
+      0.045933510754383455
+     ],
+     "moment": [
+      -1.0806349071773553,
+      -9.188542325050463,
+      8.860570194033983
+     ]
+    }
+   ],
+   "reaktion_summe": [
+    0.06846078835599068,
+    -0.05421049646180043,
+    0.045933510754383455
+   ],
+   "messpunkte": [
+    {
+     "name": "Von-Mises innen (Rohrmitte, Umfang): Mittel über 72 Punkte",
+     "feld": "svm",
+     "soll": 233.33333333333331,
+     "wert": 228.59277656529522,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises innen (Rohrmitte, Umfang): größte Abweichung",
+     "feld": "svm",
+     "soll": 233.33333333333331,
+     "wert": 224.66478067000523,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises außen (Rohrmitte, Umfang): Mittel über 72 Punkte",
+     "feld": "svm",
+     "soll": 66.66666666666667,
+     "wert": 67.73066194421554,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises außen (Rohrmitte, Umfang): größte Abweichung",
+     "feld": "svm",
+     "soll": 66.66666666666667,
+     "wert": 68.35851018132324,
+     "tol": 0.05
+    }
+   ],
+   "skalen": {
+    "u": 0.030193324474950056,
+    "s": 316.1962890625,
+    "F": 1615707.1578826346,
+    "M": 411713463.3831923,
+    "E": 210000.0,
+    "L": 254.81935966833123
+   },
+   "wand_zeit": 16.30324149131775
+  },
+  "H2_Hohlkugel_schraeg_Innendruck": {
+   "id": "H2_Hohlkugel_schraeg_Innendruck",
+   "projekt": "validation/cases/H2_Hohlkugel_schraeg_Innendruck.json",
+   "resolution": 160,
+   "voxel": 795062,
+   "zeit": 5.275892019271851,
+   "art": "rechnung",
+   "iterationen": 13,
+   "konvergiert": true,
+   "rel_residuum": 3.314839253147734e-07,
+   "umax": 0.011260459814482163,
+   "umax_ort": [
+    19.26333456185028,
+    3.7575015186393337,
+    -0.8472406268119812
+   ],
+   "vmmax": 192.62416076660156,
+   "vmmax_ort": [
+    5.14718992291516,
+    11.161504787250156,
+    15.262696087360382
+   ],
+   "u_L2": 3.749745419988439,
+   "vm_L2": 56476.68982195915,
+   "sha_u": "8cbdbfc49825423e3641601671ab72fd49dc226e",
+   "sha_vm": "d72912c7128a3580f9368a89d13143d5d0f6040a",
+   "n_knoten": 835234,
+   "reaktionen": [],
+   "messpunkte": [
+    {
+     "name": "Von-Mises innen (Kugelfläche): Mittel über 120 Punkte",
+     "feld": "svm",
+     "soll": 171.42857142857144,
+     "wert": 169.4065192158791,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises innen (Kugelfläche): größte Abweichung",
+     "feld": "svm",
+     "soll": 171.42857142857144,
+     "wert": 168.6031171430864,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises außen (Kugelfläche): Mittel über 120 Punkte",
+     "feld": "svm",
+     "soll": 21.428571428571427,
+     "wert": 21.574718601289796,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises außen (Kugelfläche): größte Abweichung",
+     "feld": "svm",
+     "soll": 21.428571428571427,
+     "wert": 21.99882876578659,
+     "tol": 0.05
+    }
+   ],
+   "skalen": {
+    "u": 0.011260459814482163,
+    "s": 192.62416076660156,
+    "F": 197109.13910669173,
+    "M": 16430020.39224573,
+    "E": 210000.0,
+    "L": 83.35493963753983
+   },
+   "wand_zeit": 12.569894075393677
+  },
+  "H3_Lochplatte_kleines_Loch": {
+   "id": "H3_Lochplatte_kleines_Loch",
+   "projekt": "validation/cases/H3_Lochplatte_kleines_Loch.json",
+   "resolution": 400,
+   "voxel": 1279920,
+   "zeit": 7.378866672515869,
+   "art": "rechnung",
+   "iterationen": 5,
+   "konvergiert": true,
+   "rel_residuum": 7.588059867251687e-07,
+   "umax": 0.0024853114912034816,
+   "umax_ort": [
+    50.0,
+    50.0,
+    0.875
+   ],
+   "vmmax": 25.371999740600586,
+   "vmmax_ort": [
+    0.0,
+    0.49999999999999994,
+    0.625
+   ],
+   "u_L2": 1.7281878634869299,
+   "vm_L2": 12030.924303395792,
+   "sha_u": "aed8a3021f1a74448086906b71e4f46e3b10d7b5",
+   "sha_vm": "60318d74987c58df4ea6ca0d05f33813031dbc1b",
+   "n_knoten": 1447119,
+   "reaktionen": [],
+   "messpunkte": [
+    {
+     "name": "Kerbspannung σxx am Lochscheitel",
+     "feld": "sxx",
+     "soll": 30.003020202020203,
+     "wert": 26.505479812622063,
+     "tol": 0.05
+    }
+   ],
+   "skalen": {
+    "u": 0.0024853114912034816,
+    "s": 25.371999740600586,
+    "F": 36908.68309937943,
+    "M": 2610098.9811768085,
+    "E": 210000.0,
+    "L": 70.71774883294857
+   },
+   "wand_zeit": 15.04288625717163
+  },
+  "H4_Rohr_Aussen_Eingespannt_schraeg": {
+   "id": "H4_Rohr_Aussen_Eingespannt_schraeg",
+   "projekt": "validation/cases/H4_Rohr_Aussen_Eingespannt_schraeg.json",
+   "resolution": 120,
+   "voxel": 105503,
+   "zeit": 2.043212652206421,
+   "art": "rechnung",
+   "iterationen": 18,
+   "konvergiert": true,
+   "rel_residuum": 5.140269746447173e-07,
+   "umax": 0.011043970465156242,
+   "umax_ort": [
+    0.4389603614807136,
+    16.960048226749194,
+    13.26688059171041
+   ],
+   "vmmax": 118.44524383544922,
+   "vmmax_ort": [
+    11.874005365371701,
+    15.584127426147461,
+    3.2296431726879544
+   ],
+   "u_L2": 0.9239525397852135,
+   "vm_L2": 19317.818358949597,
+   "sha_u": "6ff884e13c817290309659fc9985fd4d2ab8ed4c",
+   "sha_vm": "b7fe07949380b3d2af1db03930d18a20032acf17",
+   "n_knoten": 116096,
+   "reaktionen": [
+    {
+     "art": "Fest (XYZ gesperrt)",
+     "kraft": [
+      -7320.386658566636,
+      -28550.72155507456,
+      -6594.159896462955
+     ],
+     "moment": [
+      -6.134278059038724,
+      -8.929841310337768,
+      238.24094051966821
+     ]
+    }
+   ],
+   "reaktion_summe": [
+    -7320.386658566636,
+    -28550.72155507456,
+    -6594.159896462955
+   ],
+   "messpunkte": [
+    {
+     "name": "Von-Mises innen (Umfang 10°–80°): Mittel über 36 Punkte",
+     "feld": "svm",
+     "soll": 107.69230769230768,
+     "wert": 107.55662861614472,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises innen (Umfang 10°–80°): größte Abweichung",
+     "feld": "svm",
+     "soll": 107.69230769230768,
+     "wert": 106.61333925149326,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises an der Einspannung (Umfang 10°–80°): Mittel über 36 Punkte",
+     "feld": "svm",
+     "soll": 30.769230769230774,
+     "wert": 30.527545828391624,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises an der Einspannung (Umfang 10°–80°): größte Abweichung",
+     "feld": "svm",
+     "soll": 30.769230769230774,
+     "wert": 30.403251257803213,
+     "tol": 0.05
+    }
+   ],
+   "skalen": {
+    "u": 0.011043970465156242,
+    "s": 118.44524383544922,
+    "F": 151287.04101218499,
+    "M": 9868676.80226553,
+    "E": 210000.0,
+    "L": 65.23147479281246
+   },
+   "wand_zeit": 8.794861078262329
+  },
+  "H5_Duennwandrohr_Innendruck": {
+   "id": "H5_Duennwandrohr_Innendruck",
+   "projekt": "validation/cases/H5_Duennwandrohr_Innendruck.json",
+   "resolution": 300,
+   "voxel": 562800,
+   "zeit": 10.741222620010376,
+   "art": "rechnung",
+   "iterationen": 48,
+   "konvergiert": true,
+   "rel_residuum": 8.792787779649094e-07,
+   "umax": 0.09326041829059394,
+   "umax_ort": [
+    -38.0,
+    -31.323594166682316,
+    199.33333333333331
+   ],
+   "vmmax": 593.4297485351562,
+   "vmmax_ort": [
+    -28.666666666666668,
+    39.98756702129657,
+    0.0
+   ],
+   "u_L2": 61.39705986394887,
+   "vm_L2": 216380.87008373946,
+   "sha_u": "b386b1c66aa4719ebe38dcec9745ed83cf10b5bf",
+   "sha_vm": "d870fe45ed2c5cf17c205706f8be08f2267bcee6",
+   "n_knoten": 748888,
+   "reaktionen": [
+    {
+     "art": "Fest (XYZ gesperrt)",
+     "kraft": [
+      -0.00010166369318417551,
+      6.123705395820666e-05,
+      -0.0014160111079251285
+     ],
+     "moment": [
+      -0.018760985584196754,
+      0.005147115595776949,
+      -0.0552075751348539
+     ]
+    }
+   ],
+   "reaktion_summe": [
+    -0.00010166369318417551,
+    6.123705395820666e-05,
+    -0.0014160111079251285
+   ],
+   "messpunkte": [
+    {
+     "name": "Von-Mises innen (Rohrmitte, Umfang): Mittel über 72 Punkte",
+     "feld": "svm",
+     "soll": 260.2421756822761,
+     "wert": 260.06107628706235,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises innen (Rohrmitte, Umfang): größte Abweichung",
+     "feld": "svm",
+     "soll": 260.2421756822761,
+     "wert": 269.0975952148381,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises außen (Rohrmitte, Umfang): Mittel über 72 Punkte",
+     "feld": "svm",
+     "soll": 245.09803921568627,
+     "wert": 245.50056851037914,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises außen (Rohrmitte, Umfang): größte Abweichung",
+     "feld": "svm",
+     "soll": 245.09803921568627,
+     "wert": 235.14263916015605,
+     "tol": 0.05
+    }
+   ],
+   "skalen": {
+    "u": 0.09326041829059394,
+    "s": 593.4297485351562,
+    "F": 4861788.891311128,
+    "M": 1206911818.8426297,
+    "E": 210000.0,
+    "L": 248.2443902489459
+   },
+   "wand_zeit": 18.3831467628479
+  },
+  "H6A_Kragbalken_schraeg_ausgerichtet": {
+   "id": "H6A_Kragbalken_schraeg_ausgerichtet",
+   "projekt": "validation/cases/H6A_Kragbalken_schraeg_ausgerichtet.json",
+   "resolution": 200,
+   "voxel": 80000,
+   "zeit": 1.2124159336090088,
+   "art": "rechnung",
+   "iterationen": 7,
+   "konvergiert": true,
+   "rel_residuum": 5.15408345788621e-07,
+   "umax": 0.9557383268437033,
+   "umax_ort": [
+    199.99999999999997,
+    0.0,
+    10.0
+   ],
+   "vmmax": 171.9739990234375,
+   "vmmax_ort": [
+    -9.094947017729282e-13,
+    10.0,
+    10.0
+   ],
+   "u_L2": 138.4772720635949,
+   "vm_L2": 15538.011689467947,
+   "sha_u": "2c9378f4d4af8c6a3ec3601305d28bd3a27a17d0",
+   "sha_vm": "da89be598396a1e1f0555d4c0cab880f779e2db3",
+   "n_knoten": 88641,
+   "reaktionen": [
+    {
+     "art": "Fest (XYZ gesperrt)",
+     "kraft": [
+      390.7311329152713,
+      -269.1295742059505,
+      880.2831779802152
+     ],
+     "moment": [
+      35128.121189494304,
+      -183387.39309588785,
+      -71659.46533262507
+     ]
+    }
+   ],
+   "reaktion_summe": [
+    390.7311329152713,
+    -269.1295742059505,
+    880.2831779802152
+   ],
+   "messpunkte": [
+    {
+     "name": "Von-Mises Oberseite bei x = 0,1 L (eine Balkenhöhe vor der Einspannung): Mittel über 9 Punkte",
+     "feld": "svm",
+     "soll": 135.0,
+     "wert": 135.05916382154155,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises Oberseite bei x = 0,1 L (eine Balkenhöhe vor der Einspannung): größte Abweichung",
+     "feld": "svm",
+     "soll": 135.0,
+     "wert": 135.29725649247086,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises Oberseite bei L/2: Mittel über 9 Punkte",
+     "feld": "svm",
+     "soll": 75.0,
+     "wert": 74.99625531323817,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises Oberseite bei L/2: größte Abweichung",
+     "feld": "svm",
+     "soll": 75.0,
+     "wert": 74.99499400229305,
+     "tol": 0.05
+    },
+    {
+     "name": "Biegespannung n·σ·n entlang der gedrehten Balkenachse (Modellsystem) bei x = 0,1 L: Mittel über 9 Punkte",
+     "feld": "sproj",
+     "soll": 135.0,
+     "wert": 135.08716234492897,
+     "tol": 0.05
+    },
+    {
+     "name": "Biegespannung n·σ·n entlang der gedrehten Balkenachse (Modellsystem) bei x = 0,1 L: größte Abweichung",
+     "feld": "sproj",
+     "soll": 135.0,
+     "wert": 135.36463804080623,
+     "tol": 0.05
+    },
+    {
+     "name": "Biegespannung n·σ·n entlang der gedrehten Balkenachse (Modellsystem) bei L/2: Mittel über 9 Punkte",
+     "feld": "sproj",
+     "soll": 75.0,
+     "wert": 74.99482647706584,
+     "tol": 0.05
+    },
+    {
+     "name": "Biegespannung n·σ·n entlang der gedrehten Balkenachse (Modellsystem) bei L/2: größte Abweichung",
+     "feld": "sproj",
+     "soll": 75.0,
+     "wert": 74.99474301863752,
+     "tol": 0.05
+    }
+   ],
+   "skalen": {
+    "u": 0.9557383268437033,
+    "s": 171.9739990234375,
+    "F": 40540432.59730771,
+    "M": 8188765984.396918,
+    "E": 210000.0,
+    "L": 201.99009876724242
+   },
+   "wand_zeit": 7.858672380447388
+  },
+  "H6_Kragbalken_schraeg": {
+   "id": "H6_Kragbalken_schraeg",
+   "projekt": "validation/cases/H6_Kragbalken_schraeg.json",
+   "resolution": 200,
+   "voxel": 98928,
+   "zeit": 1.541271448135376,
+   "art": "rechnung",
+   "iterationen": 21,
+   "konvergiert": true,
+   "rel_residuum": 8.148622013483003e-07,
+   "umax": 0.9686818058880102,
+   "umax_ort": [
+    185.42200291633606,
+    56.36836075228314,
+    -54.51631590036246
+   ],
+   "vmmax": 186.210693359375,
+   "vmmax_ort": [
+    6.81926947593689,
+    -11.860665321350098,
+    5.6955930269681545
+   ],
+   "u_L2": 158.05986847528393,
+   "vm_L2": 18530.0539395347,
+   "sha_u": "29f822bd221d0ac2a999d341d2ad57996f31e112",
+   "sha_vm": "c7ecb5fd6768c06dc90550a470c264e8083c9b79",
+   "n_knoten": 113320,
+   "reaktionen": [
+    {
+     "art": "Fest (XYZ gesperrt)",
+     "kraft": [
+      390.73113960007834,
+      -269.12956486130656,
+      880.2831036483285
+     ],
+     "moment": [
+      35127.33539767059,
+      -183383.87189547814,
+      -71658.03981224971
+     ]
+    }
+   ],
+   "reaktion_summe": [
+    390.73113960007834,
+    -269.12956486130656,
+    880.2831036483285
+   ],
+   "messpunkte": [
+    {
+     "name": "Von-Mises Oberseite bei x = 0,1 L (eine Balkenhöhe vor der Einspannung): Mittel über 9 Punkte",
+     "feld": "svm",
+     "soll": 135.0,
+     "wert": 134.54438196921447,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises Oberseite bei x = 0,1 L (eine Balkenhöhe vor der Einspannung): größte Abweichung",
+     "feld": "svm",
+     "soll": 135.0,
+     "wert": 134.11065413312895,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises Oberseite bei L/2: Mittel über 9 Punkte",
+     "feld": "svm",
+     "soll": 75.0,
+     "wert": 74.78207340686285,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises Oberseite bei L/2: größte Abweichung",
+     "feld": "svm",
+     "soll": 75.0,
+     "wert": 74.66919063480105,
+     "tol": 0.05
+    }
+   ],
+   "skalen": {
+    "u": 0.9686818058880102,
+    "s": 186.210693359375,
+    "F": 46063504.01143881,
+    "M": 10430701210.038433,
+    "E": 210000.0,
+    "L": 226.44176629394516
+   },
+   "wand_zeit": 8.359784603118896
+  },
+  "H7_Block_Bettung": {
+   "id": "H7_Block_Bettung",
+   "projekt": "validation/cases/H7_Block_Bettung.json",
+   "resolution": 80,
+   "voxel": 256000,
+   "zeit": 2.2881104946136475,
+   "art": "rechnung",
+   "iterationen": 14,
+   "konvergiert": true,
+   "rel_residuum": 7.689654112147925e-08,
+   "umax": 0.10095544994603163,
+   "umax_ort": [
+    -19.0,
+    -19.0,
+    20.0
+   ],
+   "vmmax": 10.088786125183105,
+   "vmmax_ort": [
+    -19.0,
+    -19.0,
+    1.0
+   ],
+   "u_L2": 52.11242579702541,
+   "vm_L2": 5180.996561894693,
+   "sha_u": "5815199eb20a1f3adf41790e7ed45c8843fa4199",
+   "sha_vm": "f0b52dcd24d11844f45fc37d1d57ed96f7ca0e09",
+   "n_knoten": 269001,
+   "reaktionen": [],
+   "messpunkte": [
+    {
+     "name": "Setzung + Stauchung u_z oben (Mitte)",
+     "feld": "uz",
+     "soll": -0.10095238095238096,
+     "wert": -0.10094979531617433,
+     "tol": 0.03
+    },
+    {
+     "name": "σzz in der Mitte",
+     "feld": "szz",
+     "soll": -10.0,
+     "wert": -10.008822441101074,
+     "tol": 0.03
+    }
+   ],
+   "skalen": {
+    "u": 0.10095544994603163,
+    "s": 10.088786125183105,
+    "F": 1272038.6693199985,
+    "M": 76322320.15919991,
+    "E": 210000.0,
+    "L": 60.0
+   },
+   "wand_zeit": 8.972675561904907
+  },
+  "H8A_Wuerfel_Gleitlager_schraeg_ausgerichtet": {
+   "id": "H8A_Wuerfel_Gleitlager_schraeg_ausgerichtet",
+   "projekt": "validation/cases/H8A_Wuerfel_Gleitlager_schraeg_ausgerichtet.json",
+   "resolution": 60,
+   "voxel": 216000,
+   "zeit": 1.9685783386230469,
+   "art": "rechnung",
+   "iterationen": 6,
+   "konvergiert": true,
+   "rel_residuum": 1.8506983328602384e-07,
+   "umax": 0.0010341486240018527,
+   "umax_ort": [
+    20.0,
+    20.0,
+    20.0
+   ],
+   "vmmax": 10.120100975036621,
+   "vmmax_ort": [
+    0.6666666666666645,
+    0.6666666666666641,
+    0.3333333333333324
+   ],
+   "u_L2": 0.28574963692409605,
+   "vm_L2": 4764.131945907702,
+   "sha_u": "a00157ff1ba86f1e97c4f2134304dddf472f0342",
+   "sha_vm": "433cec01414788f8e753e5bf8a9116fc31aa5907",
+   "n_knoten": 226981,
+   "reaktionen": [],
+   "messpunkte": [
+    {
+     "name": "Von-Mises auf der schrägen Gleitfläche (Unterseite): Mittel über 9 Punkte",
+     "feld": "svm",
+     "soll": 10.0,
+     "wert": 9.999015066453092,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises auf der schrägen Gleitfläche (Unterseite): größte Abweichung",
+     "feld": "svm",
+     "soll": 10.0,
+     "wert": 9.998866081246806,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises im Inneren (Mitte): Mittel über 3 Punkte",
+     "feld": "svm",
+     "soll": 10.0,
+     "wert": 10.000036239629413,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises im Inneren (Mitte): größte Abweichung",
+     "feld": "svm",
+     "soll": 10.0,
+     "wert": 10.000071525573123,
+     "tol": 0.05
+    },
+    {
+     "name": "Normalspannung n·σ·n entlang der gedrehten Druckrichtung (Modellsystem), Unterseite: Mittel über 9 Punkte",
+     "feld": "sproj",
+     "soll": -10.0,
+     "wert": -9.998482206307763,
+     "tol": 0.05
+    },
+    {
+     "name": "Normalspannung n·σ·n entlang der gedrehten Druckrichtung (Modellsystem), Unterseite: größte Abweichung",
+     "feld": "sproj",
+     "soll": -10.0,
+     "wert": -9.997940125360026,
+     "tol": 0.05
+    },
+    {
+     "name": "Normalspannung n·σ·n entlang der gedrehten Druckrichtung (Modellsystem), Inneres: Mittel über 3 Punkte",
+     "feld": "sproj",
+     "soll": -10.0,
+     "wert": -10.000034273117016,
+     "tol": 0.05
+    },
+    {
+     "name": "Normalspannung n·σ·n entlang der gedrehten Druckrichtung (Modellsystem), Inneres: größte Abweichung",
+     "feld": "sproj",
+     "soll": -10.0,
+     "wert": -10.000059996834276,
+     "tol": 0.05
+    }
+   ],
+   "skalen": {
+    "u": 0.0010341486240018527,
+    "s": 10.120100975036621,
+    "F": 7523.03142926434,
+    "M": 260605.45324846692,
+    "E": 210000.0,
+    "L": 34.64101615137755
+   },
+   "wand_zeit": 8.647598505020142
+  },
+  "H8_Wuerfel_Gleitlager_schraeg": {
+   "id": "H8_Wuerfel_Gleitlager_schraeg",
+   "projekt": "validation/cases/H8_Wuerfel_Gleitlager_schraeg.json",
+   "resolution": 60,
+   "voxel": 61764,
+   "zeit": 1.5928876399993896,
+   "art": "rechnung",
+   "iterationen": 10,
+   "konvergiert": true,
+   "rel_residuum": 8.911834374601514e-07,
+   "umax": 0.0012458353196439413,
+   "umax_ort": [
+    14.023604518488835,
+    -3.823982941476922,
+    14.957564020156862
+   ],
+   "vmmax": 12.686797142028809,
+   "vmmax_ort": [
+    14.023604518488835,
+    24.23096656799316,
+    0.4947590351104738
+   ],
+   "u_L2": 0.160871000689502,
+   "vm_L2": 2627.972699650242,
+   "sha_u": "c94b8fba7b19a5e51ea618e2336d136885454ba0",
+   "sha_vm": "c6dd25e579e4fa0b59ae73981c3dc9bf5020c86f",
+   "n_knoten": 68834,
+   "reaktionen": [],
+   "messpunkte": [
+    {
+     "name": "Von-Mises auf der schrägen Gleitfläche (Unterseite): Mittel über 9 Punkte",
+     "feld": "svm",
+     "soll": 10.0,
+     "wert": 9.980899130724302,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises auf der schrägen Gleitfläche (Unterseite): größte Abweichung",
+     "feld": "svm",
+     "soll": 10.0,
+     "wert": 9.906944837836761,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises im Inneren (Mitte): Mittel über 3 Punkte",
+     "feld": "svm",
+     "soll": 10.0,
+     "wert": 10.000899893127272,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises im Inneren (Mitte): größte Abweichung",
+     "feld": "svm",
+     "soll": 10.0,
+     "wert": 10.001753433786417,
+     "tol": 0.05
+    }
+   ],
+   "skalen": {
+    "u": 0.0012458353196439413,
+    "s": 12.686797142028809,
+    "F": 13598.90535599749,
+    "M": 706851.1496834419,
+    "E": 210000.0,
+    "L": 51.97853291711462
+   },
+   "wand_zeit": 8.164351463317871
+  },
+  "H9_Balken_Gelenk": {
+   "id": "H9_Balken_Gelenk",
+   "projekt": "validation/cases/H9_Balken_Gelenk.json",
+   "resolution": 400,
+   "voxel": 160000,
+   "zeit": 1.9786787033081055,
+   "art": "rechnung",
+   "iterationen": 27,
+   "konvergiert": true,
+   "rel_residuum": 1.3714570176069417e-07,
+   "umax": 0.5015444054226179,
+   "umax_ort": [
+    115.5,
+    0.0,
+    5.0
+   ],
+   "vmmax": 350.0963134765625,
+   "vmmax_ort": [
+    0.0,
+    10.0,
+    10.0
+   ],
+   "u_L2": 140.8788648756309,
+   "vm_L2": 34271.256966097586,
+   "sha_u": "5129cb8888a913b47a72fafc07eec25593270a07",
+   "sha_vm": "2d2896fe09f29f9b82e06df5e94ebb543f404f1e",
+   "n_knoten": 176841,
+   "reaktionen": [
+    {
+     "art": "Fest (XYZ gesperrt)",
+     "kraft": [
+      14.868678650156859,
+      0.0027129551978308797,
+      1250.1584960412224
+     ],
+     "moment": [
+      -0.0035619479849913205,
+      -50034.78791018841,
+      0.008409361164325446
+     ]
+    },
+    {
+     "art": "Gelenk Punkt (Translation gesperrt, Drehung frei)",
+     "kraft": [
+      -14.866242207554372,
+      0.002166684654609674,
+      749.8607243962031
+     ],
+     "moment": [
+      -2.2220003614847883e-11,
+      4.161648803346907e-11,
+      2.7073454589299217e-11
+     ]
+    }
+   ],
+   "reaktion_summe": [
+    0.002436442602487432,
+    0.004879639852440554,
+    2000.0192204374255
+   ],
+   "messpunkte": [
+    {
+     "name": "Durchbiegung u_z bei x = 40 (Schwerachse)",
+     "feld": "uz",
+     "soll": -0.15847619047619046,
+     "wert": -0.16224383173459983,
+     "tol": 0.05
+    },
+    {
+     "name": "Durchbiegung u_z bei x = 84.3 (Schwerachse)",
+     "feld": "uz",
+     "soll": -0.42226915861928566,
+     "wert": -0.4280001944231557,
+     "tol": 0.05
+    },
+    {
+     "name": "Durchbiegung u_z bei x = 120 (Schwerachse)",
+     "feld": "uz",
+     "soll": -0.4937142857142857,
+     "wert": -0.4993900116487746,
+     "tol": 0.05
+    },
+    {
+     "name": "Durchbiegung u_z bei x = 160 (Schwerachse)",
+     "feld": "uz",
+     "soll": -0.3413333333333333,
+     "wert": -0.34514358268775275,
+     "tol": 0.05
+    },
+    {
+     "name": "Gelenkkraft F_z (Auflagerkraft)",
+     "feld": "reaction_force",
+     "soll": 750.0,
+     "wert": 749.8607243962031,
+     "tol": 0.05
+    },
+    {
+     "name": "Einspannkraft F_z",
+     "feld": "reaction_force",
+     "soll": 1250.0,
+     "wert": 1250.1584960412224,
+     "tol": 0.05
+    },
+    {
+     "name": "Einspannmoment M_y",
+     "feld": "reaction_moment",
+     "soll": -50000.0,
+     "wert": -50034.78791018841,
+     "tol": 0.05
+    },
+    {
+     "name": "Biegemoment am Gelenk = 0 (M_y, bezogen auf das Einspannmoment q L²/8)",
+     "feld": "reaction_moment",
+     "soll": 0.0,
+     "wert": 4.161648803346907e-11,
+     "tol": 0.01
+    },
+    {
+     "name": "Biegespannung σxx unten bei x = 60",
+     "feld": "sxx",
+     "soll": 42.0,
+     "wert": 41.92839050292969,
+     "tol": 0.05
+    },
+    {
+     "name": "Biegespannung σxx unten bei x = 120",
+     "feld": "sxx",
+     "soll": 168.0,
+     "wert": 167.9828643798828,
+     "tol": 0.05
+    },
+    {
+     "name": "Biegespannung σxx unten bei x = 180",
+     "feld": "sxx",
+     "soll": 78.0,
+     "wert": 78.05219268798828,
+     "tol": 0.05
+    }
+   ],
+   "skalen": {
+    "u": 0.5015444054226179,
+    "s": 350.0963134765625,
+    "F": 21117461.526672885,
+    "M": 4234037870.5777397,
+    "E": 210000.0,
+    "L": 200.4993765576342
+   },
+   "wand_zeit": 8.785953283309937
+  },
+  "K1_Lochplatte": {
+   "id": "K1_Lochplatte",
+   "projekt": "validation/cases/K1_Lochplatte.json",
+   "resolution": 400,
+   "voxel": 1270208,
+   "zeit": 7.402386426925659,
+   "art": "rechnung",
+   "iterationen": 5,
+   "konvergiert": true,
+   "rel_residuum": 4.309020614225033e-07,
+   "umax": 0.002504240381759388,
+   "umax_ort": [
+    50.0,
+    0.12499999999999939,
+    0.875
+   ],
+   "vmmax": 32.13988494873047,
+   "vmmax_ort": [
+    0.375,
+    4.874999999999999,
+    0.0
+   ],
+   "u_L2": 1.7944675568388608,
+   "vm_L2": 12179.62689374937,
+   "sha_u": "c61096b1ad2af48a97ad51bcc493e97acf2c0597",
+   "sha_vm": "788d50360b1e363dec78e24c32790d6b4ae53755",
+   "n_knoten": 1436193,
+   "reaktionen": [],
+   "messpunkte": [
+    {
+     "name": "Kerbspannung σxx am Lochscheitel",
+     "feld": "sxx",
+     "soll": 30.32222222222222,
+     "wert": 30.097591400146477,
+     "tol": 0.04
+    },
+    {
+     "name": "Nennspannung σxx weit weg",
+     "feld": "sxx",
+     "soll": 10.0,
+     "wert": 10.002378463745117,
+     "tol": 0.03
+    }
+   ],
+   "skalen": {
+    "u": 0.002504240381759388,
+    "s": 32.13988494873047,
+    "F": 37189.79089026341,
+    "M": 2629978.291327527,
+    "E": 210000.0,
+    "L": 70.71774883294857
+   },
+   "wand_zeit": 15.1710045337677
+  },
+  "K2_Hohlkugel_Innendruck": {
+   "id": "K2_Hohlkugel_Innendruck",
+   "projekt": "validation/cases/K2_Hohlkugel_Innendruck.json",
+   "resolution": 200,
+   "voxel": 3694684,
+   "zeit": 14.25711965560913,
+   "art": "rechnung",
+   "iterationen": 5,
+   "konvergiert": true,
+   "rel_residuum": 5.926761316694332e-07,
+   "umax": 0.008809798598918055,
+   "umax_ort": [
+    1.0,
+    5.3999999999999915,
+    18.999999999999243
+   ],
+   "vmmax": 180.46409606933594,
+   "vmmax_ort": [
+    3.4000000000000004,
+    1.9999999999999907,
+    19.399999999999256
+   ],
+   "u_L2": 7.913452417783071,
+   "vm_L2": 119210.84547482585,
+   "sha_u": "2e329041327720af56878508349587bc8b16625d",
+   "sha_vm": "21c7d2c3a273992a76357fd529a0320ce481a952",
+   "n_knoten": 3789915,
+   "reaktionen": [],
+   "messpunkte": [
+    {
+     "name": "Von-Mises innen (Raumdiagonale)",
+     "feld": "svm",
+     "soll": 171.42857142857144,
+     "wert": 171.24007460714128,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises außen (Raumdiagonale)",
+     "feld": "svm",
+     "soll": 21.428571428571427,
+     "wert": 20.744254241154753,
+     "tol": 0.05
+    },
+    {
+     "name": "Tangentialspannung innen (σyy auf der x-Achse)",
+     "feld": "syy",
+     "soll": 71.42857142857143,
+     "wert": 73.03723144531932,
+     "tol": 0.05
+    },
+    {
+     "name": "Radialspannung innen (σxx auf der x-Achse) ¹",
+     "feld": "sxx",
+     "soll": -100.0,
+     "wert": -99.7918243408187,
+     "tol": 0.05
+    },
+    {
+     "name": "Radialverschiebung innen (u_x auf der x-Achse)",
+     "feld": "ux",
+     "soll": 0.00761904761904762,
+     "wert": 0.007605879028789528,
+     "tol": 0.03
+    },
+    {
+     "name": "Radialverschiebung innen, Diagonale (u_x = u/√3)",
+     "feld": "ux",
+     "soll": 0.004398859193825721,
+     "wert": 0.004394214809642324,
+     "tol": 0.03
+    }
+   ],
+   "skalen": {
+    "u": 0.008809798598918055,
+    "s": 180.46409606933594,
+    "F": 128175.75773331305,
+    "M": 8880276.987709612,
+    "E": 210000.0,
+    "L": 69.28203230275592
+   },
+   "wand_zeit": 24.407145738601685
+  },
+  "K3_Kontakt_Bloecke_Druck": {
+   "id": "K3_Kontakt_Bloecke_Druck",
+   "projekt": "validation/cases/K3_Kontakt_Bloecke_Druck.json",
+   "resolution": 80,
+   "voxel": 128000,
+   "zeit": 1.776087999343872,
+   "art": "rechnung",
+   "iterationen": 20,
+   "konvergiert": true,
+   "rel_residuum": 5.326242159778765e-09,
+   "umax": 0.01946509158867161,
+   "umax_ort": [
+    20.0,
+    20.0,
+    40.0
+   ],
+   "vmmax": 100.57605743408203,
+   "vmmax_ort": [
+    10.0,
+    0.5,
+    20.0
+   ],
+   "u_L2": 4.181074418812619,
+   "vm_L2": 37125.822214470725,
+   "sha_u": "96ebf4fe0aa973d42e0a284a266025a9cd1d68fc",
+   "sha_vm": "8a059278f275421b3b0b23eef422fa19394f96c3",
+   "n_knoten": 137842,
+   "reaktionen": [],
+   "kontakt": [
+    {
+     "normal_force": 39999.99999994023,
+     "friction_force": 0.0,
+     "max_pressure": 101.19062795366497
+    }
+   ],
+   "kontakt_iterationen": 2,
+   "messpunkte": [
+    {
+     "name": "Kontakt-Normalkraft",
+     "feld": "contact_force",
+     "soll": 40000.0,
+     "wert": 39999.99999994023,
+     "tol": 0.01
+    },
+    {
+     "name": "Kontaktdruck (Maximum)",
+     "feld": "contact_pmax",
+     "soll": 100.0,
+     "wert": 101.19062795366497,
+     "tol": 0.05
+    },
+    {
+     "name": "σzz in A",
+     "feld": "szz",
+     "soll": -100.0,
+     "wert": -99.99920654296875,
+     "tol": 0.02
+    },
+    {
+     "name": "σzz in B",
+     "feld": "szz",
+     "soll": -100.0,
+     "wert": -100.00025939941406,
+     "tol": 0.02
+    },
+    {
+     "name": "Stauchung u_z oben",
+     "feld": "uz",
+     "soll": -0.01904761904761905,
+     "wert": -0.01904396246495274,
+     "tol": 0.02
+    }
+   ],
+   "skalen": {
+    "u": 0.01946509158867161,
+    "s": 100.57605743408203,
+    "F": 200254.07719290213,
+    "M": 9810406.16069049,
+    "E": 210000.0,
+    "L": 48.98979485566356
+   },
+   "wand_zeit": 8.517170190811157
+  },
+  "K4_Hertz_Zylinder": {
+   "id": "K4_Hertz_Zylinder",
+   "projekt": "validation/cases/K4_Hertz_Zylinder.json",
+   "resolution": 900,
+   "voxel": 6341460,
+   "zeit": 54.242143869400024,
+   "art": "rechnung",
+   "iterationen": 93,
+   "konvergiert": true,
+   "rel_residuum": 5.971844062297695e-09,
+   "umax": 0.4471155099222384,
+   "umax_ort": [
+    20.0,
+    1.8666666666666667,
+    20.0
+   ],
+   "vmmax": 3330.578857421875,
+   "vmmax_ort": [
+    0.0,
+    0.0,
+    -1.4666666666666686
+   ],
+   "u_L2": 206.76144710416978,
+   "vm_L2": 741806.6373186626,
+   "sha_u": "ef576e073276be61c46b18821b3909e01a6fb36f",
+   "sha_vm": "a3c2bd3fdf9ebb9735e8203b5b72e2d69eb430bf",
+   "n_knoten": 6790656,
+   "reaktionen": [],
+   "kontakt": [
+    {
+     "normal_force": 18124.578914072386,
+     "friction_force": 0.0,
+     "max_pressure": 5890.179343758232
+    }
+   ],
+   "kontakt_iterationen": 9,
+   "messpunkte": [
+    {
+     "name": "Kontakt-Normalkraft",
+     "feld": "contact_force",
+     "soll": 18124.573001479574,
+     "wert": 18124.578914072386,
+     "tol": 0.01
+    },
+    {
+     "name": "Hertz-Pressung p₀ (Maximum)",
+     "feld": "contact_pmax",
+     "soll": 5769.230769230769,
+     "wert": 5890.179343758232,
+     "tol": 0.05
+    },
+    {
+     "name": "σzz unter der Mitte, Tiefe b",
+     "feld": "szz",
+     "soll": -4079.462199153158,
+     "wert": -4090.1479492189637,
+     "tol": 0.05
+    },
+    {
+     "name": "σzz unter der Mitte, Tiefe 2b",
+     "feld": "szz",
+     "soll": -2580.07843557668,
+     "wert": -2583.7000732422916,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises-Maximum unter der Oberfläche (Tiefe 0,70·b)",
+     "feld": "svm",
+     "soll": 3216.3461538461534,
+     "wert": 3329.336489257809,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises an der Oberfläche (Kontaktmitte)",
+     "feld": "svm",
+     "soll": 2307.6923076923076,
+     "wert": 2293.3704681396953,
+     "tol": 0.05
+    }
+   ],
+   "skalen": {
+    "u": 0.4471155099222384,
+    "s": 3330.578857421875,
+    "F": 13542924.351947594,
+    "M": 1953376124.3686721,
+    "E": 210000.0,
+    "L": 144.23591785682234
+   },
+   "wand_zeit": 68.06938052177429
+  },
+  "K5_Reibung_Gleiten": {
+   "id": "K5_Reibung_Gleiten",
+   "projekt": "validation/cases/K5_Reibung_Gleiten.json",
+   "resolution": 40,
+   "voxel": 16000,
+   "zeit": 5.568323373794556,
+   "art": "rechnung",
+   "iterationen": 77,
+   "konvergiert": true,
+   "rel_residuum": 7.370977175583683e-09,
+   "umax": 0.05132594289778363,
+   "umax_ort": [
+    7.0,
+    10.0,
+    20.0
+   ],
+   "vmmax": 278.9670715332031,
+   "vmmax_ort": [
+    10.0,
+    10.0,
+    0.0
+   ],
+   "u_L2": 4.785694885961299,
+   "vm_L2": 14778.648567120876,
+   "sha_u": "ad12b7d150b41cf62f7c7ae56a43dc6f8c7baf87",
+   "sha_vm": "ed9fd96846a10b320a062c57c1b517d370da4b86",
+   "n_knoten": 18522,
+   "reaktionen": [
+    {
+     "art": "Fest (XYZ gesperrt)",
+     "kraft": [
+      -2007.3150566097263,
+      -10.481670039376139,
+      9999.999983722246
+     ],
+     "moment": [
+      641.6714160203007,
+      -17074.437465275994,
+      127.24420121349792
+     ]
+    }
+   ],
+   "reaktion_summe": [
+    -2007.3150566097263,
+    -10.481670039376139,
+    9999.999983722246
+   ],
+   "kontakt": [
+    {
+     "normal_force": 9999.999962678463,
+     "friction_force": 1999.9535018562124,
+     "max_pressure": 117.21988175715444
+    }
+   ],
+   "kontakt_iterationen": 17,
+   "messpunkte": [
+    {
+     "name": "Kontakt-Normalkraft",
+     "feld": "contact_force",
+     "soll": 10000.0,
+     "wert": 9999.999962678463,
+     "tol": 0.01
+    },
+    {
+     "name": "Reibkraft beim Gleiten",
+     "feld": "friction_force",
+     "soll": 2000.0,
+     "wert": 1999.9535018562124,
+     "tol": 0.02
+    },
+    {
+     "name": "Reibkraft aus der Lagerreaktion (Gleichgewicht)",
+     "feld": "reaction_force",
+     "soll": 2000.0,
+     "wert": 2007.3150566097263,
+     "tol": 0.02
+    }
+   ],
+   "skalen": {
+    "u": 0.05132594289778363,
+    "s": 278.9670715332031,
+    "F": 264016.97840027185,
+    "M": 6467068.805120737,
+    "E": 210000.0,
+    "L": 24.49489742783178
+   },
+   "wand_zeit": 12.252384662628174
+  },
+  "K6_Reibung_Haften": {
+   "id": "K6_Reibung_Haften",
+   "projekt": "validation/cases/K6_Reibung_Haften.json",
+   "resolution": 40,
+   "voxel": 16000,
+   "zeit": 1.6419377326965332,
+   "art": "rechnung",
+   "iterationen": 24,
+   "konvergiert": true,
+   "rel_residuum": 5.96859610229028e-09,
+   "umax": 0.028687331331295397,
+   "umax_ort": [
+    10.0,
+    10.0,
+    20.0
+   ],
+   "vmmax": 371.1817626953125,
+   "vmmax_ort": [
+    10.0,
+    10.0,
+    0.0
+   ],
+   "u_L2": 1.88333871312659,
+   "vm_L2": 15341.354029602227,
+   "sha_u": "1267158ddaa7b68ab139cf60aec980dc3e71a3fc",
+   "sha_vm": "2b93fefff85bd6ef08f2a281acb07f4686bd037c",
+   "n_knoten": 18522,
+   "reaktionen": [
+    {
+     "art": "Fest (XYZ gesperrt)",
+     "kraft": [
+      -2000.0000003382422,
+      -222.50618992139866,
+      10000.00000036534
+     ],
+     "moment": [
+      1825.5212895604413,
+      -29999.99982895682,
+      -298.8547774854134
+     ]
+    }
+   ],
+   "reaktion_summe": [
+    -2000.0000003382422,
+    -222.50618992139866,
+    10000.00000036534
+   ],
+   "kontakt": [
+    {
+     "normal_force": 10000.000000317767,
+     "friction_force": 2012.3380367208265,
+     "max_pressure": 177.04575231186323
+    }
+   ],
+   "kontakt_iterationen": 3,
+   "messpunkte": [
+    {
+     "name": "Kontakt-Normalkraft",
+     "feld": "contact_force",
+     "soll": 10000.0,
+     "wert": 10000.000000317767,
+     "tol": 0.01
+    },
+    {
+     "name": "Reibkraft (Haften)",
+     "feld": "friction_force",
+     "soll": 2000.0,
+     "wert": 2012.3380367208265,
+     "tol": 0.03
+    }
+   ],
+   "skalen": {
+    "u": 0.028687331331295397,
+    "s": 371.1817626953125,
+    "F": 147565.5800720442,
+    "M": 3614603.74774322,
+    "E": 210000.0,
+    "L": 24.49489742783178
+   },
+   "wand_zeit": 8.304009199142456
+  },
+  "T01_Zugstab_Kraft": {
+   "id": "T01_Zugstab_Kraft",
+   "projekt": "validation/cases/T01_Zugstab_Kraft.json",
+   "resolution": 200,
+   "voxel": 80000,
+   "zeit": 1.098701000213623,
+   "art": "rechnung",
+   "iterationen": 5,
+   "konvergiert": true,
+   "rel_residuum": 2.3385602382330404e-07,
+   "umax": 0.04765633603384217,
+   "umax_ort": [
+    100.0,
+    9.5,
+    10.0
+   ],
+   "vmmax": 100.20821380615234,
+   "vmmax_ort": [
+    99.0,
+    9.0,
+    9.0
+   ],
+   "u_L2": 8.202955275420793,
+   "vm_L2": 29771.47859116484,
+   "sha_u": "516ae86e80f2dd028378894f7688f3fb61b3a749",
+   "sha_vm": "e85183d2980f121f42c45aebafd41ca3398e508c",
+   "n_knoten": 88641,
+   "reaktionen": [],
+   "messpunkte": [
+    {
+     "name": "σxx in Stabmitte",
+     "feld": "sxx",
+     "soll": 100.0,
+     "wert": 99.99812316894531,
+     "tol": 0.03
+    },
+    {
+     "name": "Verlängerung u_x am Ende",
+     "feld": "ux",
+     "soll": 0.047619047619047616,
+     "wert": 0.047614753220262956,
+     "tol": 0.03
+    },
+    {
+     "name": "Querkontraktion u_y an y = 10",
+     "feld": "uy",
+     "soll": -0.0014285714285714288,
+     "wert": -0.0014285442880428102,
+     "tol": 0.05
+    }
+   ],
+   "skalen": {
+    "u": 0.04765633603384217,
+    "s": 100.20821380615234,
+    "F": 1010741.3423478665,
+    "M": 102079871.78448993,
+    "E": 210000.0,
+    "L": 100.99504938362078
+   },
+   "wand_zeit": 7.72272801399231
+  },
+  "T02_Kragbalken_KraftVektor": {
+   "id": "T02_Kragbalken_KraftVektor",
+   "projekt": "validation/cases/T02_Kragbalken_KraftVektor.json",
+   "resolution": 200,
+   "voxel": 80000,
+   "zeit": 1.1569111347198486,
+   "art": "rechnung",
+   "iterationen": 7,
+   "konvergiert": true,
+   "rel_residuum": 5.144910716491659e-07,
+   "umax": 0.955738326790595,
+   "umax_ort": [
+    200.0,
+    0.0,
+    10.0
+   ],
+   "vmmax": 171.97398376464844,
+   "vmmax_ort": [
+    0.0,
+    10.0,
+    10.0
+   ],
+   "u_L2": 138.47727205361832,
+   "vm_L2": 15537.964376409727,
+   "sha_u": "08c46dda821a0a36bdbbc2ed2e992e5b7e6ae9c2",
+   "sha_vm": "82202aa54fa6996920d5cbb14c1b9aa504e0e25e",
+   "n_knoten": 88641,
+   "reaktionen": [
+    {
+     "art": "Fest (XYZ gesperrt)",
+     "kraft": [
+      1.4234774852184273e-06,
+      1.6844534869164818e-06,
+      1000.0000086270493
+     ],
+     "moment": [
+      -3.2655253221491876e-06,
+      -199999.99950925147,
+      6.200290431479516e-05
+     ]
+    }
+   ],
+   "reaktion_summe": [
+    1.4234774852184273e-06,
+    1.6844534869164818e-06,
+    1000.0000086270493
+   ],
+   "messpunkte": [
+    {
+     "name": "Durchbiegung u_z am Ende",
+     "feld": "uz",
+     "soll": -0.9598095238095238,
+     "wert": -0.9529753352029583,
+     "tol": 0.03
+    },
+    {
+     "name": "Biegespannung σxx oben bei L/2",
+     "feld": "sxx",
+     "soll": 75.0,
+     "wert": 74.99482727050781,
+     "tol": 0.05
+    },
+    {
+     "name": "Biegespannung σxx unten bei L/2",
+     "feld": "sxx",
+     "soll": -75.0,
+     "wert": -74.99493408203125,
+     "tol": 0.05
+    }
+   ],
+   "skalen": {
+    "u": 0.955738326790595,
+    "s": 171.97398376464844,
+    "F": 40540432.5950548,
+    "M": 8188765983.941818,
+    "E": 210000.0,
+    "L": 201.99009876724156
+   },
+   "wand_zeit": 7.6847145557403564
+  },
+  "T03_Rohr_Innendruck": {
+   "id": "T03_Rohr_Innendruck",
+   "projekt": "validation/cases/T03_Rohr_Innendruck.json",
+   "resolution": 120,
+   "voxel": 516420,
+   "zeit": 3.139439582824707,
+   "art": "rechnung",
+   "iterationen": 5,
+   "konvergiert": true,
+   "rel_residuum": 1.4838055001273945e-07,
+   "umax": 0.020014618727599253,
+   "umax_ort": [
+    5.000000000000282,
+    18.999999999999993,
+    19.666666666666664
+   ],
+   "vmmax": 240.6820831298828,
+   "vmmax_ort": [
+    3.6666666666669596,
+    19.333333333333325,
+    4.333333333333333
+   ],
+   "u_L2": 10.73513980622705,
+   "vm_L2": 89121.0381171261,
+   "sha_u": "9a0547b51ad982a07df4ac201268abd1d7cab96e",
+   "sha_vm": "7c9e64f9a57389c9546acd2cbec29f858bdef942",
+   "n_knoten": 539728,
+   "reaktionen": [],
+   "messpunkte": [
+    {
+     "name": "Tangentialspannung σθ innen (= σxx bei x = 0)",
+     "feld": "sxx",
+     "soll": 166.66666666666669,
+     "wert": 163.45309448242173,
+     "tol": 0.05
+    },
+    {
+     "name": "Radialspannung σr innen (= σyy bei x = 0) ¹",
+     "feld": "syy",
+     "soll": -100.0,
+     "wert": -99.84123229980435,
+     "tol": 0.05
+    },
+    {
+     "name": "Tangentialspannung σθ außen",
+     "feld": "sxx",
+     "soll": 66.66666666666667,
+     "wert": 66.6841049194336,
+     "tol": 0.05
+    },
+    {
+     "name": "Von-Mises innen",
+     "feld": "svm",
+     "soll": 233.33333333333334,
+     "wert": 230.6245117187496,
+     "tol": 0.05
+    },
+    {
+     "name": "Radialverschiebung innen (u_y bei x = 0)",
+     "feld": "uy",
+     "soll": 0.018730158730158732,
+     "wert": 0.018723585998427442,
+     "tol": 0.03
+    }
+   ],
+   "skalen": {
+    "u": 0.020014618727599253,
+    "s": 240.6820831298828,
+    "F": 252184.1959677497,
+    "M": 15131051.75806493,
+    "E": 210000.0,
+    "L": 59.999999999999794
+   },
+   "wand_zeit": 10.078465223312378
+  },
+  "T04_Welle_Torsion": {
+   "id": "T04_Welle_Torsion",
+   "projekt": "validation/cases/T04_Welle_Torsion.json",
+   "resolution": 300,
+   "voxel": 222000,
+   "zeit": 1.8914463520050049,
+   "art": "rechnung",
+   "iterationen": 6,
+   "konvergiert": true,
+   "rel_residuum": 5.782519429738821e-07,
+   "umax": 0.16967360584091204,
+   "umax_ort": [
+    -5.333333333333334,
+    9.330432510375978,
+    200.0
+   ],
+   "vmmax": 120.61717987060547,
+   "vmmax_ort": [
+    5.333333333333332,
+    9.330432510375978,
+    200.0
+   ],
+   "u_L2": 33.718697005149465,
+   "vm_L2": 40842.64973984208,
+   "sha_u": "b3003f23150fb30fcaad762f2dfc011e1cfdded7",
+   "sha_vm": "fc9c44453759acdb7cf1e03cf0a822a9fa0668bf",
+   "n_knoten": 241101,
+   "reaktionen": [
+    {
+     "art": "Fest (XYZ gesperrt)",
+     "kraft": [
+      -0.00025118099213639056,
+      -0.0002579415469008417,
+      4.907505738605683e-06
+     ],
+     "moment": [
+      0.0005135991959071134,
+      0.0008532865699931308,
+      -99999.87467593589
+     ]
+    }
+   ],
+   "reaktion_summe": [
+    -0.00025118099213639056,
+    -0.0002579415469008417,
+    4.907505738605683e-06
+   ],
+   "messpunkte": [
+    {
+     "name": "Von-Mises an der Oberfläche (z = 100)",
+     "feld": "svm",
+     "soll": 110.2657790843584,
+     "wert": 110.23789978027344,
+     "tol": 0.05
+    },
+    {
+     "name": "Verdrehung: u_y(z=150) − u_y(z=50) bei r = 10",
+     "feld": "uy_diff",
+     "soll": 0.0788195908645577,
+     "wert": 0.07894608478280135,
+     "tol": 0.03
+    }
+   ],
+   "skalen": {
+    "u": 0.16967360584091204,
+    "s": 120.61717987060547,
+    "F": 7197179.637324494,
+    "M": 1453754596.746068,
+    "E": 210000.0,
+    "L": 201.98948338136688
+   },
+   "wand_zeit": 12.154320478439331
+  },
+  "T05_Zugstab_VerschiebungNormal": {
+   "id": "T05_Zugstab_VerschiebungNormal",
+   "projekt": "validation/cases/T05_Zugstab_VerschiebungNormal.json",
+   "resolution": 200,
+   "voxel": 80000,
+   "zeit": 1.0831692218780518,
+   "art": "rechnung",
+   "iterationen": 4,
+   "konvergiert": true,
+   "rel_residuum": 5.273719976799688e-07,
+   "umax": 0.05004497756390859,
+   "umax_ort": [
+    100.0,
+    10.0,
+    10.0
+   ],
+   "vmmax": 105.00536346435547,
+   "vmmax_ort": [
+    74.0,
+    10.0,
+    10.0
+   ],
+   "u_L2": 8.613274273981842,
+   "vm_L2": 31261.018238164674,
+   "sha_u": "0dd7875870755b9e48fd4f0bbf189e89ccad17eb",
+   "sha_vm": "e83b9333bdb4255ce0ba5dc53d23695bc192b056",
+   "n_knoten": 88641,
+   "reaktionen": [],
+   "messpunkte": [
+    {
+     "name": "σxx in Stabmitte",
+     "feld": "sxx",
+     "soll": 105.0,
+     "wert": 105.00015258789062,
+     "tol": 0.03
+    },
+    {
+     "name": "u_x am Ende",
+     "feld": "ux",
+     "soll": 0.05,
+     "wert": 0.05,
+     "tol": 0.01
+    },
+    {
+     "name": "u_x in Stabmitte",
+     "feld": "ux",
+     "soll": 0.025,
+     "wert": 0.025000000000022653,
+     "tol": 0.02
+    }
+   ],
+   "skalen": {
+    "u": 0.05004497756390859,
+    "s": 105.00536346435547,
+    "F": 1061401.9458985198,
+    "M": 107196341.9418922,
+    "E": 210000.0,
+    "L": 100.99504938362078
+   },
+   "wand_zeit": 7.50161075592041
+  },
+  "T06_Balken_VerschiebungVektor": {
+   "id": "T06_Balken_VerschiebungVektor",
+   "projekt": "validation/cases/T06_Balken_VerschiebungVektor.json",
+   "resolution": 200,
+   "voxel": 80000,
+   "zeit": 1.1327025890350342,
+   "art": "rechnung",
+   "iterationen": 5,
+   "konvergiert": true,
+   "rel_residuum": 3.225417615444874e-07,
+   "umax": 0.5001773564042963,
+   "umax_ort": [
+    198.0,
+    -10.0,
+    0.0
+   ],
+   "vmmax": 179.49530029296875,
+   "vmmax_ort": [
+    0.0,
+    10.0,
+    10.0
+   ],
+   "u_L2": 90.83224471305758,
+   "vm_L2": 16137.842540114225,
+   "sha_u": "3b80d3430163c305309e305c5f0eb634665fb3ae",
+   "sha_vm": "0558234ee2c6a6c8cc87621c8720e22dacc5a2f2",
+   "n_knoten": 88641,
+   "reaktionen": [
+    {
+     "art": "Fest (XYZ gesperrt)",
+     "kraft": [
+      -0.004020699675635342,
+      0.00019217953569139468,
+      2065.5095090365166
+     ],
+     "moment": [
+      0.03128848610512591,
+      -206552.65643059323,
+      0.011767925605568053
+     ]
+    }
+   ],
+   "reaktion_summe": [
+    -0.004020699675635342,
+    0.00019217953569139468,
+    2065.5095090365166
+   ],
+   "messpunkte": [
+    {
+     "name": "σxx oben bei L/4",
+     "feld": "sxx",
+     "soll": 76.36733902249806,
+     "wert": 77.45082092285156,
+     "tol": 0.05
+    },
+    {
+     "name": "σxx oben bei 3L/4",
+     "feld": "sxx",
+     "soll": -76.36733902249806,
+     "wert": -77.44967651367188,
+     "tol": 0.05
+    },
+    {
+     "name": "u_z in Balkenmitte",
+     "feld": "uz",
+     "soll": -0.25,
+     "wert": -0.2499999999918616,
+     "tol": 0.03
+    }
+   ],
+   "skalen": {
+    "u": 0.5001773564042963,
+    "s": 179.49530029296875,
+    "F": 21216483.460460734,
+    "M": 4285519589.6720104,
+    "E": 210000.0,
+    "L": 201.99009876724156
+   },
+   "wand_zeit": 7.622938871383667
+  },
+  "T07_Stab_Schwerkraft": {
+   "id": "T07_Stab_Schwerkraft",
+   "projekt": "validation/cases/T07_Stab_Schwerkraft.json",
+   "resolution": 500,
+   "voxel": 50000,
+   "zeit": 0.8907208442687988,
+   "art": "rechnung",
+   "iterationen": 5,
+   "konvergiert": true,
+   "rel_residuum": 1.782530887486558e-07,
+   "umax": 0.00018336161303012115,
+   "umax_ort": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "vmmax": 0.07698675245046616,
+   "vmmax_ort": [
+    0.0,
+    0.0,
+    1000.0
+   ],
+   "u_L2": 0.03296621380402998,
+   "vm_L2": 10.951612297704695,
+   "sha_u": "a1a3ff8220dc595a880ddd0028e191a082389fa3",
+   "sha_vm": "76e75f17ab7203605440d7f1ea8e1183d5ee9bf6",
+   "n_knoten": 60621,
+   "reaktionen": [],
+   "messpunkte": [
+    {
+     "name": "σzz bei halber Höhe",
+     "feld": "szz",
+     "soll": 0.038504250000000004,
+     "wert": 0.03850287199020386,
+     "tol": 0.03
+    },
+    {
+     "name": "σzz knapp unter der Aufhängung (z = 900)",
+     "feld": "szz",
+     "soll": 0.06930765000000001,
+     "wert": 0.0693051666021347,
+     "tol": 0.03
+    },
+    {
+     "name": "Absenkung des unteren Endes",
+     "feld": "uz",
+     "soll": -0.00018335357142857146,
+     "wert": -0.00018335063158101425,
+     "tol": 0.03
+    }
+   ],
+   "skalen": {
+    "u": 0.00018336161303012115,
+    "s": 0.07698675245046616,
+    "F": 38521.338032576445,
+    "M": 38536743.4873145,
+    "E": 210000.0,
+    "L": 1000.399920031984
+   },
+   "wand_zeit": 7.315835952758789
+  },
+  "T08_Schraube_Vorspannung": {
+   "id": "T08_Schraube_Vorspannung",
+   "projekt": "validation/cases/T08_Schraube_Vorspannung.json",
+   "resolution": 240,
+   "voxel": 1176960,
+   "zeit": 13.218860626220703,
+   "art": "rechnung",
+   "iterationen": 46,
+   "konvergiert": true,
+   "rel_residuum": 0.0,
+   "umax": 0.021210737178796592,
+   "umax_ort": [
+    0.0,
+    0.0,
+    60.0
+   ],
+   "vmmax": 882.1791381835938,
+   "vmmax_ort": [
+    3.5,
+    2.4992229541142787,
+    0.0
+   ],
+   "u_L2": 9.218068631585338,
+   "vm_L2": 108034.73071688328,
+   "sha_u": "c96eeaa3c05dade533ec653c87ff535a77b0a5ec",
+   "sha_vm": "5e2e4b3a4f87ab31f99d77b831fc1abb6c63eb48",
+   "n_knoten": 1264985,
+   "reaktionen": [
+    {
+     "art": "Fest (XYZ gesperrt)",
+     "kraft": [
+      4.8933718834243134e-05,
+      1.1440386199379482e-05,
+      -0.08941281017111136
+     ],
+     "moment": [
+      0.3659516586982683,
+      -0.34492466077879413,
+      0.5589745728886979
+     ]
+    }
+   ],
+   "reaktion_summe": [
+    4.8933718834243134e-05,
+    1.1440386199379482e-05,
+    -0.08941281017111136
+   ],
+   "kontakt": [
+    {
+     "normal_force": 5123.474168330664,
+     "friction_force": 0.9619938010061762,
+     "max_pressure": 108.03790505054053
+    }
+   ],
+   "kontakt_iterationen": 1,
+   "schraubenkraefte": [
+    10000.0
+   ],
+   "messpunkte": [
+    {
+     "name": "σzz in der Hülse (Mitte)",
+     "feld": "szz",
+     "soll": -49.735919716217296,
+     "wert": -49.769317626953125,
+     "tol": 0.05
+    },
+    {
+     "name": "σzz im Schraubenschaft (Mitte)",
+     "feld": "szz",
+     "soll": 198.94367886486918,
+     "wert": 199.0480499267578,
+     "tol": 0.05
+    },
+    {
+     "name": "erreichte Schraubenkraft",
+     "feld": "bolt_force",
+     "soll": 10000.0,
+     "wert": 10000.0,
+     "tol": 0.02
+    }
+   ],
+   "skalen": {
+    "u": 0.021210737178796592,
+    "s": 882.1791381835938,
+    "F": 307041.38280198985,
+    "M": 21165024.190627716,
+    "E": 210000.0,
+    "L": 68.93215499969587
+   },
+   "wand_zeit": 22.357428073883057
+  },
+  "T09_Rohr_Aussen_Eingespannt": {
+   "id": "T09_Rohr_Aussen_Eingespannt",
+   "projekt": "validation/cases/T09_Rohr_Aussen_Eingespannt.json",
+   "resolution": 120,
+   "voxel": 258210,
+   "zeit": 2.4844167232513428,
+   "art": "rechnung",
+   "iterationen": 7,
+   "konvergiert": true,
+   "rel_residuum": 4.0168681238892944e-07,
+   "umax": 0.007528184865018775,
+   "umax_ort": [
+    5.000000000000001,
+    18.999999999999993,
+    8.333333333333332
+   ],
+   "vmmax": 112.37200927734375,
+   "vmmax_ort": [
+    19.0,
+    4.999999999999991,
+    9.0
+   ],
+   "u_L2": 1.4014032824790368,
+   "vm_L2": 29390.533580840143,
+   "sha_u": "bb4a8257a4eddca2da399b3c96ab8a009032b345",
+   "sha_vm": "c23b9f4b21ed9a941669129c23f8b9ccaaccbe4e",
+   "n_knoten": 274288,
+   "reaktionen": [
+    {
+     "art": "Fest (XYZ gesperrt)",
+     "kraft": [
+      -21442.80554522264,
+      -21442.806996042782,
+      -0.012304306854912572
+     ],
+     "moment": [
+      -0.36646928109942906,
+      -0.2978395532843702,
+      -0.01595417654612863
+     ]
+    }
+   ],
+   "reaktion_summe": [
+    -21442.80554522264,
+    -21442.806996042782,
+    -0.012304306854912572
+   ],
+   "messpunkte": [
+    {
+     "name": "Radialspannung σr an der Einspannung (= σyy bei x = 0, r = 40)",
+     "feld": "syy",
+     "soll": -53.846153846153854,
+     "wert": -55.12759780883789,
+     "tol": 0.05
+    },
+    {
+     "name": "Tangentialspannung σθ an der Einspannung (= σxx bei x = 0, r = 40)",
+     "feld": "sxx",
+     "soll": -23.07692307692308,
+     "wert": -23.647626876831055,
+     "tol": 0.05
+    },
+    {
+     "name": "Tangentialspannung σθ innen",
+     "feld": "sxx",
+     "soll": 23.076923076923073,
+     "wert": 22.81508064270006,
+     "tol": 0.05
+    },
+    {
+     "name": "Radialspannung σr innen",
+     "feld": "syy",
+     "soll": -100.0,
+     "wert": -99.92599487304672,
+     "tol": 0.05
+    },
+    {
+     "name": "Radialverschiebung innen (u_y bei x = 0)",
+     "feld": "uy",
+     "soll": 0.005714285714285715,
+     "wert": 0.0057344521838542505,
+     "tol": 0.03
+    }
+   ],
+   "skalen": {
+    "u": 0.007528184865018775,
+    "s": 112.37200927734375,
+    "F": 90816.87210082155,
+    "M": 5217032.111458012,
+    "E": 210000.0,
+    "L": 57.44562646538029
+   },
+   "wand_zeit": 9.219067573547363
+  },
+  "T10_Schraube_Kopf_Vorspannung": {
+   "id": "T10_Schraube_Kopf_Vorspannung",
+   "projekt": "validation/cases/T10_Schraube_Kopf_Vorspannung.json",
+   "resolution": 240,
+   "voxel": 782080,
+   "zeit": 9.373827934265137,
+   "art": "rechnung",
+   "iterationen": 48,
+   "konvergiert": true,
+   "rel_residuum": 0.0,
+   "umax": 0.02145663635842972,
+   "umax_ort": [
+    0.0,
+    0.0,
+    66.0
+   ],
+   "vmmax": 403.7556457519531,
+   "vmmax_ort": [
+    -4.2,
+    0.8997202634811412,
+    0.5999999999999996
+   ],
+   "u_L2": 7.997115287963001,
+   "vm_L2": 84602.15272828759,
+   "sha_u": "53a53c34939ce00574c5bb6f68f35ab45f2c65c3",
+   "sha_vm": "81fd0f3887fca1f1d30824101e1665e7f7b0e69d",
+   "n_knoten": 852137,
+   "reaktionen": [
+    {
+     "art": "Fest (XYZ gesperrt)",
+     "kraft": [
+      -0.0003452089021097615,
+      -0.0005583779541709077,
+      -0.09995446657185303
+     ],
+     "moment": [
+      -44.53314353456755,
+      7.886329474702155,
+      -0.9089382612766452
+     ]
+    }
+   ],
+   "reaktion_summe": [
+    -0.0003452089021097615,
+    -0.0005583779541709077,
+    -0.09995446657185303
+   ],
+   "kontakt": [
+    {
+     "normal_force": 11594.224863002542,
+     "friction_force": 487.77753538972917,
+     "max_pressure": 1410.4752484225723
+    }
+   ],
+   "kontakt_iterationen": 1,
+   "schraubenkraefte": [
+    10000.0
+   ],
+   "messpunkte": [
+    {
+     "name": "σzz in der Hülse (Mitte)",
+     "feld": "szz",
+     "soll": -49.735919716217296,
+     "wert": -49.74796040852865,
+     "tol": 0.05
+    },
+    {
+     "name": "σzz im Schraubenschaft (Mitte)",
+     "feld": "szz",
+     "soll": 198.94367886486918,
+     "wert": 199.0437774658203,
+     "tol": 0.05
+    },
+    {
+     "name": "erreichte Schraubenkraft",
+     "feld": "bolt_force",
+     "soll": 10000.0,
+     "wert": 10000.0,
+     "tol": 0.02
+    }
+   ],
+   "skalen": {
+    "u": 0.02145663635842972,
+    "s": 403.7556457519531,
+    "F": 358654.4717306225,
+    "M": 28547728.93116842,
+    "E": 210000.0,
+    "L": 79.59674612006508
+   },
+   "wand_zeit": 17.952863931655884
+  },
+  "PROJ_Lochplatte": {
+   "id": "PROJ_Lochplatte",
+   "projekt": "tests/Lochplatte.json",
+   "resolution": 796,
+   "voxel": 5030112,
+   "zeit": 37.21814155578613,
+   "art": "rechnung",
+   "iterationen": 95,
+   "konvergiert": true,
+   "rel_residuum": 8.407855713868416e-07,
+   "umax": 0.00494685081080114,
+   "umax_ort": [
+    -50.0,
+    1.005025125628137,
+    0.0
+   ],
+   "vmmax": 32.51713562011719,
+   "vmmax_ort": [
+    -0.3768844221105567,
+    4.899497487437181,
+    0.75
+   ],
+   "u_L2": 6.832309184277714,
+   "vm_L2": 24208.925443297165,
+   "sha_u": "3c02ac6f2f420bb9ee3c1b011938a8bed71e1a33",
+   "sha_vm": "884b87508b801d073802d410d1c5abe97972e068",
+   "n_knoten": 5674608,
+   "reaktionen": [],
+   "skalen": {
+    "u": 0.00494685081080114,
+    "s": 32.51713562011719,
+    "F": 146917.64646452965,
+    "M": 20777812.244035054,
+    "E": 210000.0,
+    "L": 141.42489172702236
+   },
+   "wand_zeit": 46.924302101135254
+  },
+  "PROJ_Testfile_Komplex": {
+   "id": "PROJ_Testfile_Komplex",
+   "projekt": "tests/Testfile_Komplex.json",
+   "resolution": 272,
+   "voxel": 1028318,
+   "zeit": 6.0460474491119385,
+   "art": "rechnung",
+   "iterationen": 16,
+   "konvergiert": true,
+   "rel_residuum": 6.249102658530387e-07,
+   "umax": 0.27172488801543787,
+   "umax_ort": [
+    36.224971771240234,
+    -75.88235294117646,
+    -4.264705882352941
+   ],
+   "vmmax": 385.2756652832031,
+   "vmmax_ort": [
+    4.123167518677747,
+    -72.05882352941177,
+    -7.5
+   ],
+   "u_L2": 73.50560682511083,
+   "vm_L2": 89417.96523671229,
+   "sha_u": "e54eb08f61eed064276811cb38fc1d1ce8225e82",
+   "sha_vm": "ed054ec6bbeab1715b5c031ebc22f28586f0e432",
+   "n_knoten": 1099894,
+   "reaktionen": [
+    {
+     "art": "Fest (XYZ gesperrt)",
+     "kraft": [
+      -3.153827545498977e-05,
+      -6.926996207301528e-06,
+      2.229593373792582e-05
+     ],
+     "moment": [
+      -8.254083508774102e-05,
+      -99999.99968920446,
+      6.565503787925309e-05
+     ]
+    }
+   ],
+   "reaktion_summe": [
+    -3.153827545498977e-05,
+    -6.926996207301528e-06,
+    2.229593373792582e-05
+   ],
+   "skalen": {
+    "u": 0.27172488801543787,
+    "s": 385.2756652832031,
+    "F": 6217948.656005221,
+    "M": 677556553.1091161,
+    "E": 210000.0,
+    "L": 108.96785911133891
+   },
+   "wand_zeit": 14.077331304550171
+  },
+  "TOPO_Kragtraeger": {
+   "id": "TOPO_Kragtraeger",
+   "projekt": "tests/Topologie_Kragtraeger.json",
+   "art": "topologie",
+   "zeit": 18.064261198043823,
+   "iterationen": 65,
+   "konvergiert": true,
+   "endnachgiebigkeit": 51.39697619621667,
+   "endvolumen": 0.39995,
+   "nachgiebigkeit_anfang": 242.93772664244597,
+   "sha_dichte": "4256cbacc78846995f569481d1792e615869dea0",
+   "n_zellen": 8000,
+   "kontrolle": {
+    "loose_parts": 0.0,
+    "loads_detached": 0.0
+   },
+   "wand_zeit": 24.301676273345947
+  }
+ }
+}

@@ -1,0 +1,108 @@
+{
+    "cad_path": "T01_Zugstab_Kraft.stp",
+    "material": {
+        "E": 210000.0,
+        "nu": 0.3,
+        "rho": 7.85,
+        "Re": 235.0,
+        "verhalten": "elastisch_plastisch",
+        "kennlinie": [
+            [
+                235.0,
+                0.0
+            ],
+            [
+                300.0,
+                0.01
+            ],
+            [
+                360.0,
+                0.04
+            ],
+            [
+                420.0,
+                0.1
+            ],
+            [
+                450.0,
+                0.2
+            ]
+        ],
+        "quelle": "Prüfkennlinie (wahre Spannung über plastischer Dehnung) – keine Werkstoffangabe"
+    },
+    "material_units": "MPa",
+    "pitch": 1.0,
+    "res_preset_index": 2,
+    "resolution": 200,
+    "cut_cells": true,
+    "gravity": {
+        "enabled": false,
+        "vector": [
+            "0",
+            "0",
+            "-9.81"
+        ]
+    },
+    "bcs": [
+        {
+            "type": "support",
+            "art": "gleitend",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_100.000_0.000_5.000_5.000"
+            ],
+            "key": "bc_0_PLANE_100.000_0.000_5.000_5.000",
+            "display": "Symmetrie x",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "art": "gleitend",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_1000.000_50.000_0.000_5.000"
+            ],
+            "key": "bc_1_PLANE_1000.000_50.000_0.000_5.000",
+            "display": "Symmetrie y",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "art": "gleitend",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_1000.000_50.000_5.000_0.000"
+            ],
+            "key": "bc_2_PLANE_1000.000_50.000_5.000_0.000",
+            "display": "Symmetrie z",
+            "torque_center": null
+        },
+        {
+            "type": "displacement",
+            "art": "verschiebung_vektor",
+            "subtype": "Verschiebung Vektor (mm)",
+            "value": [
+                5.0,
+                null,
+                null
+            ],
+            "hashes": [
+                "PLANE_100.000_100.000_5.000_5.000"
+            ],
+            "key": "bc_3_PLANE_100.000_100.000_5.000_5.000",
+            "display": "Zug 5 mm",
+            "torque_center": null,
+            "schritte": {
+                "1": 0.2,
+                "2": 0.5,
+                "3": 1.0
+            }
+        }
+    ],
+    "praezise": {
+        "grosse_verformung": true
+    }
+}

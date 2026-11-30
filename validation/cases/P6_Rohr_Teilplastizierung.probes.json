@@ -1,0 +1,63 @@
+{
+    "id": "P6_Rohr_Teilplastizierung",
+    "title": "Präzisionsmodus nichtlinear: dickwandiges Rohr elastisch-plastisch, Teilplastizierung (Hill), ebene Dehnung",
+    "probes": [
+        {
+            "name": "Schritt 1 (elastisch): σθ innen",
+            "field": "sxx",
+            "point": [
+                0,
+                20.0,
+                10
+            ],
+            "schritt": 1,
+            "expected": 173.20508075688775,
+            "tol": 0.02,
+            "formula": "Lamé"
+        },
+        {
+            "name": "Schritt 2: σθ außen (elastischer Bereich, c = 30 mm)",
+            "field": "sxx",
+            "point": [
+                0,
+                40.0,
+                10
+            ],
+            "schritt": 2,
+            "expected": 194.85571585149873,
+            "tol": 0.02,
+            "formula": "σθ(b) = 2k·c²/b² (Hill 1950)"
+        },
+        {
+            "name": "Schritt 2: σθ innen (plastischer Bereich)",
+            "field": "sxx",
+            "point": [
+                0,
+                20.0,
+                10
+            ],
+            "schritt": 2,
+            "expected": 130.17570509468743,
+            "tol": 0.02,
+            "formula": "σθ(a) = −p + 2k (Hill 1950)"
+        },
+        {
+            "name": "Schritt 2: σr an der Fließgrenze r = c",
+            "field": "syy",
+            "point": [
+                0,
+                30.0,
+                10
+            ],
+            "schritt": 2,
+            "expected": -75.77722283113839,
+            "tol": 0.02,
+            "formula": "σr(c) = −k·(1 − c²/b²) (Hill 1950)"
+        }
+    ],
+    "parts": 1,
+    "modus": "praezise",
+    "netz": {
+        "h_max": 2.0
+    }
+}

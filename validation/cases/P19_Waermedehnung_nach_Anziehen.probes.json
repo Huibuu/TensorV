@@ -1,0 +1,51 @@
+{
+ "id": "P19_Waermedehnung_nach_Anziehen",
+ "title": "Präzisionsmodus Schraube: Stahlschraube in Aluminiumhülse, Erwärmung um 100 K nach dem Anziehen (Gegenrechnung LS7)",
+ "probes": [
+  {
+   "name": "Schraubenkraft nach dem Anziehen (Schritt 1)",
+   "field": "bolt_force",
+   "point": [
+    0,
+    0,
+    20
+   ],
+   "schritt": 1,
+   "expected": 10000.0,
+   "tol": 0.02,
+   "formula": "kraftgesteuert: F_S = F_V (ΔT wirkt erst in Schritt 2)"
+  },
+  {
+   "name": "Schraubenkraft nach der Erwärmung (Schritt 2), mit Kopf-/Mutternnachgiebigkeit",
+   "field": "bolt_force",
+   "point": [
+    0,
+    0,
+    20
+   ],
+   "schritt": 2,
+   "expected": 16450.736915371042,
+   "tol": 0.05,
+   "formula": "ΔF_S = (α_P − α_S)·ΔT·L / (δ_S + δ_SK + δ_P), δ_SK = 2·0,4·d/(E_S·A_N) nach VDI 2230 (Kopf + Mutter), ΔF_S = 6451 N"
+  },
+  {
+   "name": "Schraubenkraft nach der Erwärmung (Schritt 2), Kopf/Mutter starr",
+   "field": "bolt_force",
+   "point": [
+    0,
+    0,
+    20
+   ],
+   "schritt": 2,
+   "expected": 17080.077102236508,
+   "tol": 0.05,
+   "formula": "ΔF_S = (α_P − α_S)·ΔT·L / (δ_S + δ_P) = 7080 N (Kopf/Mutter starr; die FE-Rechnung enthält ihre Nachgiebigkeit, Doku 48 § 7.4)"
+  }
+ ],
+ "parts": 2,
+ "modus": "praezise",
+ "netz": {
+  "h_max": 2.0
+ },
+ "vergleich": "LS7_Waermedehnung_nach_Anziehen"
+}

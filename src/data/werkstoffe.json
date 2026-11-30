@@ -1,0 +1,553 @@
+{
+ "kategorien": {
+  "Metalle": {
+   "Baustahl (S235JR)": {
+    "E": 210000.0,
+    "nu": 0.3,
+    "rho": 7.85,
+    "Re": 235.0,
+    "alpha": 1.2e-05,
+    "alpha_quelle": "DIN EN 1993-1-1, 3.2.6 (α = 12·10⁻⁶/K)",
+    "lam": 54.0,
+    "c": 440.0,
+    "lam_quelle": "DIN EN 1993-1-2, 3.4.1 (Kohlenstoffstahl bei 20 °C: λ ≈ 54 W/(m·K), c ≈ 440 J/(kg·K))",
+    "t_max": 400.0,
+    "t_max_quelle": "DIN EN 1993-1-2, 3.2.1 (Streckgrenze fällt ab 400 °C ab; bis dahin gelten die Kennwerte bei 20 °C näherungsweise)"
+   },
+   "Werkzeugstahl": {
+    "E": 210000.0,
+    "nu": 0.3,
+    "rho": 7.85,
+    "Re": 700.0,
+    "alpha": 1.1e-05,
+    "alpha_quelle": "Richtwert 20–100 °C, Dubbel – Taschenbuch für den Maschinenbau (Werkstofftabellen)",
+    "lam": 28.0,
+    "c": 460.0,
+    "lam_quelle": "Richtwert 20 °C, Dubbel – Taschenbuch für den Maschinenbau (Werkstofftabellen)",
+    "t_max": 300.0,
+    "t_max_quelle": "Richtwert: unter der Anlasstemperatur des vergüteten Stahls, Dubbel – Taschenbuch für den Maschinenbau",
+    "hinweis": "Streckgrenze sortenabhängig (hier 700 MPa als Richtwert für einen vergüteten Stahl) – bitte im Datenblatt der verwendeten Sorte prüfen."
+   },
+   "Edelstahl (V2A/V4A)": {
+    "E": 200000.0,
+    "nu": 0.3,
+    "rho": 7.9,
+    "Re": 210.0,
+    "alpha": 1.6e-05,
+    "alpha_quelle": "DIN EN 10088-1, Anhang (1.4301/1.4401, 20–100 °C: 16·10⁻⁶/K)",
+    "lam": 15.0,
+    "c": 500.0,
+    "lam_quelle": "DIN EN 10088-1, Anhang (1.4301/1.4401, 20 °C: 15 W/(m·K), 500 J/(kg·K))",
+    "t_max": 400.0,
+    "t_max_quelle": "DIN EN 10088-1, Anhang (Warmstreckgrenze fällt ab ≈ 400 °C deutlich ab, Richtwert)"
+   },
+   "Aluminium (Standard)": {
+    "E": 70000.0,
+    "nu": 0.34,
+    "rho": 2.7,
+    "Re": 160.0,
+    "alpha": 2.3e-05,
+    "alpha_quelle": "DIN EN 1999-1-1, 3.2.5 (α = 23·10⁻⁶/K)",
+    "lam": 190.0,
+    "c": 910.0,
+    "lam_quelle": "DIN EN 1999-1-2, 3.3 (Aluminiumlegierung bei 20 °C: λ ≈ 190 W/(m·K), c ≈ 910 J/(kg·K))",
+    "t_max": 150.0,
+    "t_max_quelle": "DIN EN 1999-1-2, 3.2 (Festigkeit fällt ab ≈ 100 °C ab; Richtwert für Dauerbetrieb 100–150 °C)"
+   },
+   "Aluminium (Hochfest 7075)": {
+    "E": 72000.0,
+    "nu": 0.33,
+    "rho": 2.81,
+    "Re": 430.0,
+    "alpha": 2.34e-05,
+    "alpha_quelle": "Richtwert 20–100 °C, Dubbel – Taschenbuch für den Maschinenbau (Werkstofftabellen)",
+    "lam": 130.0,
+    "c": 960.0,
+    "lam_quelle": "Richtwert 20 °C, Dubbel – Taschenbuch für den Maschinenbau (Werkstofftabellen)",
+    "t_max": 120.0,
+    "t_max_quelle": "Richtwert: ausgehärteter Zustand überaltert ab ≈ 120 °C, Dubbel – Taschenbuch für den Maschinenbau"
+   },
+   "Titan (Ti-6Al-4V)": {
+    "E": 114000.0,
+    "nu": 0.34,
+    "rho": 4.43,
+    "Re": 830.0,
+    "alpha": 8.6e-06,
+    "alpha_quelle": "Richtwert 20–100 °C, Dubbel – Taschenbuch für den Maschinenbau (Werkstofftabellen)",
+    "lam": 6.7,
+    "c": 526.0,
+    "lam_quelle": "Richtwert 20 °C, Dubbel – Taschenbuch für den Maschinenbau (Werkstofftabellen)",
+    "t_max": 300.0,
+    "t_max_quelle": "Richtwert Dauerbetrieb, Dubbel – Taschenbuch für den Maschinenbau"
+   },
+   "Kupfer": {
+    "E": 110000.0,
+    "nu": 0.34,
+    "rho": 8.96,
+    "Re": 60.0,
+    "alpha": 1.7e-05,
+    "alpha_quelle": "Richtwert 20–100 °C, Dubbel – Taschenbuch für den Maschinenbau (Werkstofftabellen)",
+    "lam": 390.0,
+    "c": 385.0,
+    "lam_quelle": "Richtwert 20 °C, Dubbel – Taschenbuch für den Maschinenbau (Werkstofftabellen)",
+    "t_max": 200.0,
+    "t_max_quelle": "Richtwert: kaltverfestigter Zustand entfestigt ab ≈ 200 °C, Dubbel – Taschenbuch für den Maschinenbau"
+   },
+   "Messing": {
+    "E": 100000.0,
+    "nu": 0.34,
+    "rho": 8.5,
+    "Re": 200.0,
+    "alpha": 2e-05,
+    "alpha_quelle": "Richtwert 20–100 °C, Dubbel – Taschenbuch für den Maschinenbau (Werkstofftabellen)",
+    "lam": 120.0,
+    "c": 380.0,
+    "lam_quelle": "Richtwert 20 °C, Dubbel – Taschenbuch für den Maschinenbau (Werkstofftabellen)",
+    "t_max": 200.0,
+    "t_max_quelle": "Richtwert Dauerbetrieb, Dubbel – Taschenbuch für den Maschinenbau"
+   },
+   "Grauguss": {
+    "E": 100000.0,
+    "nu": 0.26,
+    "rho": 7.2,
+    "Rm": 200.0,
+    "sprod": true,
+    "alpha": 1.1e-05,
+    "alpha_quelle": "Richtwert 20–100 °C, Dubbel – Taschenbuch für den Maschinenbau (Werkstofftabellen)",
+    "lam": 50.0,
+    "c": 460.0,
+    "lam_quelle": "Richtwert 20 °C, Dubbel – Taschenbuch für den Maschinenbau (Werkstofftabellen)",
+    "t_max": 300.0,
+    "t_max_quelle": "Richtwert Dauerbetrieb, Dubbel – Taschenbuch für den Maschinenbau"
+   }
+  },
+  "Kunststoffe": {
+   "ABS (Acrylnitril-Butadien-Styrol)": {
+    "E": 2200.0,
+    "nu": 0.35,
+    "rho": 1.04,
+    "Re": 40.0,
+    "alpha": 9e-05,
+    "alpha_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); stark temperaturabhängig",
+    "verhalten": "elastisch_plastisch",
+    "temperatur_daten": [
+     {
+      "T": 23.0,
+      "E": 2200.0,
+      "nu": 0.35,
+      "sigma_y": 45.0,
+      "eps_y": 0.025,
+      "quelle": "Richtwert (Bandmitte typischer Werte, Zugversuch ISO 527-2, 23 °C) nach Saechtling Kunststoff-Taschenbuch, 31. Ausg., Hanser 2013, und Domininghaus, Die Kunststoffe und ihre Eigenschaften, 6. Aufl., Springer 2005; Kennlinie aus E, σ_Y, ε_Y nach Formansatz Doku 52 § 2 – vor Nutzung mit dem Datenblatt der Type prüfen"
+     }
+    ],
+    "hinweis": "Kennlinie nur im Exact-Modus wirksam; Rapid-Modus rechnet linear mit E. Nach dem Streckpunkt ideal-plastisch (Einschnürung/Kriechen nicht abgebildet). Weitere Temperaturen nur mit eigener Quelle ergänzen.",
+    "lam": 0.18,
+    "c": 1400.0,
+    "lam_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); streut je nach Typ und Füllstoff",
+    "t_max": 80.0,
+    "t_max_quelle": "Richtwert Dauergebrauchstemperatur, Saechtling Kunststoff-Taschenbuch (je nach Typ und Belastung abweichend)"
+   },
+   "PC (Polycarbonat)": {
+    "E": 2300.0,
+    "nu": 0.37,
+    "rho": 1.2,
+    "Re": 60.0,
+    "alpha": 7e-05,
+    "alpha_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); stark temperaturabhängig",
+    "verhalten": "elastisch_plastisch",
+    "temperatur_daten": [
+     {
+      "T": 23.0,
+      "E": 2300.0,
+      "nu": 0.37,
+      "sigma_y": 63.0,
+      "eps_y": 0.06,
+      "quelle": "Richtwert (Bandmitte typischer Werte, Zugversuch ISO 527-2, 23 °C) nach Saechtling Kunststoff-Taschenbuch, 31. Ausg., Hanser 2013, und Domininghaus, Die Kunststoffe und ihre Eigenschaften, 6. Aufl., Springer 2005; Kennlinie aus E, σ_Y, ε_Y nach Formansatz Doku 52 § 2 – vor Nutzung mit dem Datenblatt der Type prüfen"
+     }
+    ],
+    "hinweis": "Kennlinie nur im Exact-Modus wirksam; Rapid-Modus rechnet linear mit E. Nach dem Streckpunkt ideal-plastisch (Einschnürung/Kriechen nicht abgebildet). Weitere Temperaturen nur mit eigener Quelle ergänzen.",
+    "lam": 0.21,
+    "c": 1200.0,
+    "lam_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); streut je nach Typ und Füllstoff",
+    "t_max": 120.0,
+    "t_max_quelle": "Richtwert Dauergebrauchstemperatur, Saechtling Kunststoff-Taschenbuch (je nach Typ und Belastung abweichend)"
+   },
+   "POM (Polyoxymethylen / Delrin)": {
+    "E": 3000.0,
+    "nu": 0.35,
+    "rho": 1.41,
+    "Re": 65.0,
+    "alpha": 0.00011,
+    "alpha_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); stark temperaturabhängig",
+    "verhalten": "elastisch_plastisch",
+    "temperatur_daten": [
+     {
+      "T": 23.0,
+      "E": 3000.0,
+      "nu": 0.35,
+      "sigma_y": 65.0,
+      "eps_y": 0.09,
+      "quelle": "Richtwert (Bandmitte typischer Werte, Zugversuch ISO 527-2, 23 °C) nach Saechtling Kunststoff-Taschenbuch, 31. Ausg., Hanser 2013, und Domininghaus, Die Kunststoffe und ihre Eigenschaften, 6. Aufl., Springer 2005; Kennlinie aus E, σ_Y, ε_Y nach Formansatz Doku 52 § 2 – vor Nutzung mit dem Datenblatt der Type prüfen"
+     }
+    ],
+    "hinweis": "Kennlinie nur im Exact-Modus wirksam; Rapid-Modus rechnet linear mit E. Nach dem Streckpunkt ideal-plastisch (Einschnürung/Kriechen nicht abgebildet). Weitere Temperaturen nur mit eigener Quelle ergänzen.",
+    "lam": 0.31,
+    "c": 1500.0,
+    "lam_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); streut je nach Typ und Füllstoff",
+    "t_max": 100.0,
+    "t_max_quelle": "Richtwert Dauergebrauchstemperatur, Saechtling Kunststoff-Taschenbuch (je nach Typ und Belastung abweichend)"
+   },
+   "PA6 (Polyamid 6)": {
+    "E": 3000.0,
+    "nu": 0.39,
+    "rho": 1.13,
+    "Re": 50.0,
+    "alpha": 8e-05,
+    "alpha_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); stark temperaturabhängig",
+    "verhalten": "elastisch_plastisch",
+    "temperatur_daten": [
+     {
+      "T": 23.0,
+      "E": 3000.0,
+      "nu": 0.39,
+      "sigma_y": 80.0,
+      "eps_y": 0.045,
+      "quelle": "Richtwert (Bandmitte typischer Werte, Zugversuch ISO 527-2, 23 °C, trocken (spritzfrisch)) nach Saechtling Kunststoff-Taschenbuch, 31. Ausg., Hanser 2013, und Domininghaus, Die Kunststoffe und ihre Eigenschaften, 6. Aufl., Springer 2005; Kennlinie aus E, σ_Y, ε_Y nach Formansatz Doku 52 § 2 – vor Nutzung mit dem Datenblatt der Type prüfen",
+      "zustand": "trocken"
+     },
+     {
+      "T": 23.0,
+      "E": 1000.0,
+      "nu": 0.39,
+      "sigma_y": 40.0,
+      "eps_y": 0.2,
+      "quelle": "Richtwert (Bandmitte typischer Werte, Zugversuch ISO 527-2, 23 °C, konditioniert nach ISO 1110 (Normklima 23 °C/50 % r. F.)) nach Saechtling Kunststoff-Taschenbuch, 31. Ausg., Hanser 2013, und Domininghaus, Die Kunststoffe und ihre Eigenschaften, 6. Aufl., Springer 2005; Kennlinie aus E, σ_Y, ε_Y nach Formansatz Doku 52 § 2 – vor Nutzung mit dem Datenblatt der Type prüfen",
+      "zustand": "konditioniert"
+     }
+    ],
+    "hinweis": "Kennlinie nur im Exact-Modus wirksam; Rapid-Modus rechnet linear mit E. Nach dem Streckpunkt ideal-plastisch (Einschnürung/Kriechen nicht abgebildet). Weitere Temperaturen nur mit eigener Quelle ergänzen.",
+    "lam": 0.29,
+    "c": 1700.0,
+    "lam_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); streut je nach Typ und Füllstoff",
+    "t_max": 100.0,
+    "t_max_quelle": "Richtwert Dauergebrauchstemperatur, Saechtling Kunststoff-Taschenbuch (je nach Typ und Belastung abweichend)"
+   },
+   "PA66 (Polyamid 66)": {
+    "E": 3200.0,
+    "nu": 0.39,
+    "rho": 1.14,
+    "Re": 55.0,
+    "alpha": 8e-05,
+    "alpha_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); stark temperaturabhängig",
+    "verhalten": "elastisch_plastisch",
+    "temperatur_daten": [
+     {
+      "T": 23.0,
+      "E": 3200.0,
+      "nu": 0.39,
+      "sigma_y": 85.0,
+      "eps_y": 0.045,
+      "quelle": "Richtwert (Bandmitte typischer Werte, Zugversuch ISO 527-2, 23 °C, trocken (spritzfrisch)) nach Saechtling Kunststoff-Taschenbuch, 31. Ausg., Hanser 2013, und Domininghaus, Die Kunststoffe und ihre Eigenschaften, 6. Aufl., Springer 2005; Kennlinie aus E, σ_Y, ε_Y nach Formansatz Doku 52 § 2 – vor Nutzung mit dem Datenblatt der Type prüfen",
+      "zustand": "trocken"
+     },
+     {
+      "T": 23.0,
+      "E": 1400.0,
+      "nu": 0.39,
+      "sigma_y": 55.0,
+      "eps_y": 0.2,
+      "quelle": "Richtwert (Bandmitte typischer Werte, Zugversuch ISO 527-2, 23 °C, konditioniert nach ISO 1110 (Normklima 23 °C/50 % r. F.)) nach Saechtling Kunststoff-Taschenbuch, 31. Ausg., Hanser 2013, und Domininghaus, Die Kunststoffe und ihre Eigenschaften, 6. Aufl., Springer 2005; Kennlinie aus E, σ_Y, ε_Y nach Formansatz Doku 52 § 2 – vor Nutzung mit dem Datenblatt der Type prüfen",
+      "zustand": "konditioniert"
+     }
+    ],
+    "hinweis": "Kennlinie nur im Exact-Modus wirksam; Rapid-Modus rechnet linear mit E. Nach dem Streckpunkt ideal-plastisch (Einschnürung/Kriechen nicht abgebildet). Weitere Temperaturen nur mit eigener Quelle ergänzen.",
+    "lam": 0.25,
+    "c": 1700.0,
+    "lam_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); streut je nach Typ und Füllstoff",
+    "t_max": 100.0,
+    "t_max_quelle": "Richtwert Dauergebrauchstemperatur, Saechtling Kunststoff-Taschenbuch (je nach Typ und Belastung abweichend)"
+   },
+   "PEEK (Polyetheretherketon)": {
+    "E": 3600.0,
+    "nu": 0.38,
+    "rho": 1.32,
+    "Re": 95.0,
+    "alpha": 4.7e-05,
+    "alpha_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); stark temperaturabhängig",
+    "verhalten": "elastisch_plastisch",
+    "temperatur_daten": [
+     {
+      "T": 23.0,
+      "E": 3600.0,
+      "nu": 0.38,
+      "sigma_y": 100.0,
+      "eps_y": 0.05,
+      "quelle": "Richtwert (Bandmitte typischer Werte, Zugversuch ISO 527-2, 23 °C) nach Saechtling Kunststoff-Taschenbuch, 31. Ausg., Hanser 2013, und Domininghaus, Die Kunststoffe und ihre Eigenschaften, 6. Aufl., Springer 2005; Kennlinie aus E, σ_Y, ε_Y nach Formansatz Doku 52 § 2 – vor Nutzung mit dem Datenblatt der Type prüfen"
+     }
+    ],
+    "hinweis": "Kennlinie nur im Exact-Modus wirksam; Rapid-Modus rechnet linear mit E. Nach dem Streckpunkt ideal-plastisch (Einschnürung/Kriechen nicht abgebildet). Weitere Temperaturen nur mit eigener Quelle ergänzen.",
+    "lam": 0.25,
+    "c": 1340.0,
+    "lam_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); streut je nach Typ und Füllstoff",
+    "t_max": 250.0,
+    "t_max_quelle": "Richtwert Dauergebrauchstemperatur, Saechtling Kunststoff-Taschenbuch (je nach Typ und Belastung abweichend)"
+   },
+   "PET (Polyethylenterephthalat)": {
+    "E": 2900.0,
+    "nu": 0.4,
+    "rho": 1.38,
+    "Re": 55.0,
+    "alpha": 7e-05,
+    "alpha_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); stark temperaturabhängig",
+    "lam": 0.29,
+    "c": 1100.0,
+    "lam_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); streut je nach Typ und Füllstoff",
+    "t_max": 100.0,
+    "t_max_quelle": "Richtwert Dauergebrauchstemperatur, Saechtling Kunststoff-Taschenbuch (je nach Typ und Belastung abweichend)"
+   },
+   "PTFE (Teflon)": {
+    "E": 500.0,
+    "nu": 0.46,
+    "rho": 2.2,
+    "Re": 10.0,
+    "alpha": 0.00012,
+    "alpha_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); stark temperaturabhängig",
+    "lam": 0.25,
+    "c": 1000.0,
+    "lam_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); streut je nach Typ und Füllstoff",
+    "t_max": 260.0,
+    "t_max_quelle": "Richtwert Dauergebrauchstemperatur, Saechtling Kunststoff-Taschenbuch (je nach Typ und Belastung abweichend)"
+   },
+   "PVC (Polyvinylchlorid, hart)": {
+    "E": 3000.0,
+    "nu": 0.38,
+    "rho": 1.38,
+    "Re": 45.0,
+    "alpha": 8e-05,
+    "alpha_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); stark temperaturabhängig",
+    "lam": 0.17,
+    "c": 900.0,
+    "lam_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); streut je nach Typ und Füllstoff",
+    "t_max": 60.0,
+    "t_max_quelle": "Richtwert Dauergebrauchstemperatur, Saechtling Kunststoff-Taschenbuch (je nach Typ und Belastung abweichend)"
+   },
+   "PP (Polypropylen)": {
+    "E": 1300.0,
+    "nu": 0.42,
+    "rho": 0.9,
+    "Re": 25.0,
+    "alpha": 0.00015,
+    "alpha_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); stark temperaturabhängig",
+    "verhalten": "elastisch_plastisch",
+    "temperatur_daten": [
+     {
+      "T": 23.0,
+      "E": 1300.0,
+      "nu": 0.42,
+      "sigma_y": 32.0,
+      "eps_y": 0.09,
+      "quelle": "Richtwert (Bandmitte typischer Werte, Zugversuch ISO 527-2, 23 °C) nach Saechtling Kunststoff-Taschenbuch, 31. Ausg., Hanser 2013, und Domininghaus, Die Kunststoffe und ihre Eigenschaften, 6. Aufl., Springer 2005; Kennlinie aus E, σ_Y, ε_Y nach Formansatz Doku 52 § 2 – vor Nutzung mit dem Datenblatt der Type prüfen"
+     }
+    ],
+    "hinweis": "Kennlinie nur im Exact-Modus wirksam; Rapid-Modus rechnet linear mit E. Nach dem Streckpunkt ideal-plastisch (Einschnürung/Kriechen nicht abgebildet). Weitere Temperaturen nur mit eigener Quelle ergänzen.",
+    "lam": 0.22,
+    "c": 1700.0,
+    "lam_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); streut je nach Typ und Füllstoff",
+    "t_max": 100.0,
+    "t_max_quelle": "Richtwert Dauergebrauchstemperatur, Saechtling Kunststoff-Taschenbuch (je nach Typ und Belastung abweichend)"
+   },
+   "PE-HD (Polyethylen)": {
+    "E": 800.0,
+    "nu": 0.42,
+    "rho": 0.95,
+    "Re": 20.0,
+    "alpha": 0.0002,
+    "alpha_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); stark temperaturabhängig",
+    "verhalten": "elastisch_plastisch",
+    "temperatur_daten": [
+     {
+      "T": 23.0,
+      "E": 800.0,
+      "nu": 0.42,
+      "sigma_y": 25.0,
+      "eps_y": 0.09,
+      "quelle": "Richtwert (Bandmitte typischer Werte, Zugversuch ISO 527-2, 23 °C) nach Saechtling Kunststoff-Taschenbuch, 31. Ausg., Hanser 2013, und Domininghaus, Die Kunststoffe und ihre Eigenschaften, 6. Aufl., Springer 2005; Kennlinie aus E, σ_Y, ε_Y nach Formansatz Doku 52 § 2 – vor Nutzung mit dem Datenblatt der Type prüfen"
+     }
+    ],
+    "hinweis": "Kennlinie nur im Exact-Modus wirksam; Rapid-Modus rechnet linear mit E. Nach dem Streckpunkt ideal-plastisch (Einschnürung/Kriechen nicht abgebildet). Weitere Temperaturen nur mit eigener Quelle ergänzen.",
+    "lam": 0.45,
+    "c": 1900.0,
+    "lam_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); streut je nach Typ und Füllstoff",
+    "t_max": 80.0,
+    "t_max_quelle": "Richtwert Dauergebrauchstemperatur, Saechtling Kunststoff-Taschenbuch (je nach Typ und Belastung abweichend)"
+   },
+   "Acryl (PMMA)": {
+    "E": 3300.0,
+    "nu": 0.35,
+    "rho": 1.18,
+    "Re": 60.0,
+    "alpha": 7e-05,
+    "alpha_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); stark temperaturabhängig",
+    "hinweis": "Bei 23 °C spröde (Bruch ohne Streckgrenze, ε_B ≈ 2–5 %): keine Fließkennlinie, linear-elastisch rechnen; Re ist hier ein Festigkeitskennwert.",
+    "lam": 0.19,
+    "c": 1450.0,
+    "lam_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); streut je nach Typ und Füllstoff",
+    "t_max": 80.0,
+    "t_max_quelle": "Richtwert Dauergebrauchstemperatur, Saechtling Kunststoff-Taschenbuch (je nach Typ und Belastung abweichend)"
+   },
+   "Epoxidharz": {
+    "E": 3500.0,
+    "nu": 0.35,
+    "rho": 1.2,
+    "Re": 50.0,
+    "alpha": 6e-05,
+    "alpha_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); stark temperaturabhängig",
+    "lam": 0.2,
+    "c": 1100.0,
+    "lam_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); streut je nach Typ und Füllstoff",
+    "t_max": 120.0,
+    "t_max_quelle": "Richtwert Dauergebrauchstemperatur, Saechtling Kunststoff-Taschenbuch (je nach Typ und Belastung abweichend)"
+   },
+   "PA66-GF30 (Polyamid 66, 30 % Glasfaser)": {
+    "E": 10000.0,
+    "nu": 0.35,
+    "rho": 1.36,
+    "Re": 190.0,
+    "temperatur_daten": [
+     {
+      "T": 23.0,
+      "zustand": "trocken",
+      "E": 10000.0,
+      "nu": 0.35,
+      "Re": 190.0,
+      "quelle": "Richtwert (Bandmitte typischer Werte, Zugversuch ISO 527-2, 23 °C, trocken (spritzfrisch)) nach Saechtling Kunststoff-Taschenbuch, 31. Ausg., Hanser 2013, und Domininghaus, Die Kunststoffe und ihre Eigenschaften, 6. Aufl., Springer 2005"
+     },
+     {
+      "T": 23.0,
+      "zustand": "konditioniert",
+      "E": 7200.0,
+      "nu": 0.35,
+      "Re": 130.0,
+      "quelle": "Richtwert (Bandmitte typischer Werte, Zugversuch ISO 527-2, 23 °C, konditioniert nach ISO 1110 (Normklima 23 °C/50 % r. F.)) nach Saechtling Kunststoff-Taschenbuch, 31. Ausg., Hanser 2013, und Domininghaus, Die Kunststoffe und ihre Eigenschaften, 6. Aufl., Springer 2005"
+     }
+    ],
+    "quelle": "Re = Bruchspannung (kein ausgeprägtes Fließen); Richtwert (Bandmitte typischer Werte, Zugversuch ISO 527-2, 23 °C, trocken (spritzfrisch)) nach Saechtling Kunststoff-Taschenbuch, 31. Ausg., Hanser 2013, und Domininghaus, Die Kunststoffe und ihre Eigenschaften, 6. Aufl., Springer 2005",
+    "hinweis": "Nur linear-isotrop als Näherung: faserverstärkt und richtungsabhängig (Faserorientierung aus dem Spritzguss, quer zur Faser deutlich weicher und schwächer); orthotrop folgt später.",
+    "lam": 0.35,
+    "c": 1500.0,
+    "lam_quelle": "Richtwert um 23 °C, Saechtling Kunststoff-Taschenbuch (Werkstofftabellen); streut je nach Typ und Füllstoff",
+    "t_max": 120.0,
+    "t_max_quelle": "Richtwert Dauergebrauchstemperatur, Saechtling Kunststoff-Taschenbuch (je nach Typ und Belastung abweichend)",
+    "alpha": 3e-05,
+    "alpha_quelle": "Richtwert, richtungsabhängig (Faserorientierung): längs zur Faser ≈ 2–3·10⁻⁵ 1/K, quer ≈ 8·10⁻⁵ 1/K; hier der Wert längs. Saechtling Kunststoff-Taschenbuch, 31. Ausg., Hanser 2013, und Domininghaus, Die Kunststoffe und ihre Eigenschaften, 6. Aufl., Springer 2005"
+   }
+  },
+  "Elastomere": {
+   "NR (Naturkautschuk)": {
+    "E": 3.6051,
+    "nu": 0.49,
+    "rho": 1.1,
+    "verhalten": "hyperelastisch",
+    "hyper_modell": "neo_hooke",
+    "hyper_parameter": {
+     "C10": 0.60085,
+     "D1": 0.001
+    },
+    "shore_a": 60.0,
+    "quelle": "E aus der Shore-A-Härte nach Gent, A. N.: On the relation between indentation hardness and Young's modulus. Trans. Inst. Rubber Ind. 34 (1958) 46–57: E = 0,0981·(56 + 7,62336·S)/(0,137505·(254 − 2,54·S)) MPa; Neo-Hooke C10 = E/6 (inkompressibel, G = E/3); D1 = 2/K mit K ≈ 2000 MPa (Kompressionsmodul gefüllter Gummimischungen, Gent (Hrsg.): Engineering with Rubber, 3. Aufl., Hanser 2012, Kap. 3); Dichte Richtwert der gefüllten Mischung nach Röthemeyer/Sommer: Kautschuktechnologie, 3. Aufl., Hanser 2013",
+    "hinweis": "Hyperelastisch nur im Exact-Modus wirksam; der Rapid-Modus rechnet linear mit E (Anfangsmodul) und ν = 0,49 – nur für kleine Verformungen. Shore-Härte ist eine Nennhärte (übliche Dichtungsqualität), Gent-Beziehung etwa ±20 %; für genaue Rechnungen Versuchsdaten der Mischung anpassen (Kurvenanpassung).",
+    "lam": 0.13,
+    "c": 1900.0,
+    "lam_quelle": "Richtwert um 23 °C, Elastomer-Datenblätter/Handbuch (Werkstofftabellen); streut je nach Mischung",
+    "t_max": 70.0,
+    "t_max_quelle": "Richtwert Dauergebrauchstemperatur, Elastomer-Datenblätter/Handbuch (je nach Mischung abweichend)",
+    "alpha": 0.00022,
+    "alpha_quelle": "Richtwert (Bereich ≈ 1,5–2,5·10⁻⁴ 1/K, mischungsabhängig), Röthemeyer/Sommer: Kautschuktechnologie, 3. Aufl., Hanser 2013, und Gent (Hrsg.): Engineering with Rubber, 3. Aufl., Hanser 2012"
+   },
+   "EPDM (Ethylen-Propylen-Dien-Kautschuk)": {
+    "E": 5.5205,
+    "nu": 0.49,
+    "rho": 1.15,
+    "verhalten": "hyperelastisch",
+    "hyper_modell": "neo_hooke",
+    "hyper_parameter": {
+     "C10": 0.92008,
+     "D1": 0.001
+    },
+    "shore_a": 70.0,
+    "quelle": "E aus der Shore-A-Härte nach Gent, A. N.: On the relation between indentation hardness and Young's modulus. Trans. Inst. Rubber Ind. 34 (1958) 46–57: E = 0,0981·(56 + 7,62336·S)/(0,137505·(254 − 2,54·S)) MPa; Neo-Hooke C10 = E/6 (inkompressibel, G = E/3); D1 = 2/K mit K ≈ 2000 MPa (Kompressionsmodul gefüllter Gummimischungen, Gent (Hrsg.): Engineering with Rubber, 3. Aufl., Hanser 2012, Kap. 3); Dichte Richtwert der gefüllten Mischung nach Röthemeyer/Sommer: Kautschuktechnologie, 3. Aufl., Hanser 2013",
+    "hinweis": "Hyperelastisch nur im Exact-Modus wirksam; der Rapid-Modus rechnet linear mit E (Anfangsmodul) und ν = 0,49 – nur für kleine Verformungen. Shore-Härte ist eine Nennhärte (übliche Dichtungsqualität), Gent-Beziehung etwa ±20 %; für genaue Rechnungen Versuchsdaten der Mischung anpassen (Kurvenanpassung).",
+    "lam": 0.25,
+    "c": 2000.0,
+    "lam_quelle": "Richtwert um 23 °C, Elastomer-Datenblätter/Handbuch (Werkstofftabellen); streut je nach Mischung",
+    "t_max": 120.0,
+    "t_max_quelle": "Richtwert Dauergebrauchstemperatur, Elastomer-Datenblätter/Handbuch (je nach Mischung abweichend)",
+    "alpha": 0.00016,
+    "alpha_quelle": "Richtwert (Bereich ≈ 1,5–2,5·10⁻⁴ 1/K, mischungsabhängig), Röthemeyer/Sommer: Kautschuktechnologie, 3. Aufl., Hanser 2013, und Gent (Hrsg.): Engineering with Rubber, 3. Aufl., Hanser 2012"
+   },
+   "NBR (Nitrilkautschuk)": {
+    "E": 5.5205,
+    "nu": 0.49,
+    "rho": 1.25,
+    "verhalten": "hyperelastisch",
+    "hyper_modell": "neo_hooke",
+    "hyper_parameter": {
+     "C10": 0.92008,
+     "D1": 0.001
+    },
+    "shore_a": 70.0,
+    "quelle": "E aus der Shore-A-Härte nach Gent, A. N.: On the relation between indentation hardness and Young's modulus. Trans. Inst. Rubber Ind. 34 (1958) 46–57: E = 0,0981·(56 + 7,62336·S)/(0,137505·(254 − 2,54·S)) MPa; Neo-Hooke C10 = E/6 (inkompressibel, G = E/3); D1 = 2/K mit K ≈ 2000 MPa (Kompressionsmodul gefüllter Gummimischungen, Gent (Hrsg.): Engineering with Rubber, 3. Aufl., Hanser 2012, Kap. 3); Dichte Richtwert der gefüllten Mischung nach Röthemeyer/Sommer: Kautschuktechnologie, 3. Aufl., Hanser 2013",
+    "hinweis": "Hyperelastisch nur im Exact-Modus wirksam; der Rapid-Modus rechnet linear mit E (Anfangsmodul) und ν = 0,49 – nur für kleine Verformungen. Shore-Härte ist eine Nennhärte (übliche Dichtungsqualität), Gent-Beziehung etwa ±20 %; für genaue Rechnungen Versuchsdaten der Mischung anpassen (Kurvenanpassung).",
+    "lam": 0.25,
+    "c": 1900.0,
+    "lam_quelle": "Richtwert um 23 °C, Elastomer-Datenblätter/Handbuch (Werkstofftabellen); streut je nach Mischung",
+    "t_max": 100.0,
+    "t_max_quelle": "Richtwert Dauergebrauchstemperatur, Elastomer-Datenblätter/Handbuch (je nach Mischung abweichend)",
+    "alpha": 0.0002,
+    "alpha_quelle": "Richtwert (Bereich ≈ 1,5–2,5·10⁻⁴ 1/K, mischungsabhängig), Röthemeyer/Sommer: Kautschuktechnologie, 3. Aufl., Hanser 2013, und Gent (Hrsg.): Engineering with Rubber, 3. Aufl., Hanser 2012"
+   },
+   "FKM (Fluorkautschuk)": {
+    "E": 7.0529,
+    "nu": 0.49,
+    "rho": 1.9,
+    "verhalten": "hyperelastisch",
+    "hyper_modell": "neo_hooke",
+    "hyper_parameter": {
+     "C10": 1.17548,
+     "D1": 0.001
+    },
+    "shore_a": 75.0,
+    "quelle": "E aus der Shore-A-Härte nach Gent, A. N.: On the relation between indentation hardness and Young's modulus. Trans. Inst. Rubber Ind. 34 (1958) 46–57: E = 0,0981·(56 + 7,62336·S)/(0,137505·(254 − 2,54·S)) MPa; Neo-Hooke C10 = E/6 (inkompressibel, G = E/3); D1 = 2/K mit K ≈ 2000 MPa (Kompressionsmodul gefüllter Gummimischungen, Gent (Hrsg.): Engineering with Rubber, 3. Aufl., Hanser 2012, Kap. 3); Dichte Richtwert der gefüllten Mischung nach Röthemeyer/Sommer: Kautschuktechnologie, 3. Aufl., Hanser 2013",
+    "hinweis": "Hyperelastisch nur im Exact-Modus wirksam; der Rapid-Modus rechnet linear mit E (Anfangsmodul) und ν = 0,49 – nur für kleine Verformungen. Shore-Härte ist eine Nennhärte (übliche Dichtungsqualität), Gent-Beziehung etwa ±20 %; für genaue Rechnungen Versuchsdaten der Mischung anpassen (Kurvenanpassung).",
+    "lam": 0.2,
+    "c": 1500.0,
+    "lam_quelle": "Richtwert um 23 °C, Elastomer-Datenblätter/Handbuch (Werkstofftabellen); streut je nach Mischung",
+    "t_max": 200.0,
+    "t_max_quelle": "Richtwert Dauergebrauchstemperatur, Elastomer-Datenblätter/Handbuch (je nach Mischung abweichend)",
+    "alpha": 0.00016,
+    "alpha_quelle": "Richtwert (Bereich ≈ 1,5–2,5·10⁻⁴ 1/K, mischungsabhängig), Röthemeyer/Sommer: Kautschuktechnologie, 3. Aufl., Hanser 2013, und Gent (Hrsg.): Engineering with Rubber, 3. Aufl., Hanser 2012"
+   },
+   "VMQ (Silikonkautschuk)": {
+    "E": 3.6051,
+    "nu": 0.49,
+    "rho": 1.2,
+    "verhalten": "hyperelastisch",
+    "hyper_modell": "neo_hooke",
+    "hyper_parameter": {
+     "C10": 0.60085,
+     "D1": 0.001
+    },
+    "shore_a": 60.0,
+    "quelle": "E aus der Shore-A-Härte nach Gent, A. N.: On the relation between indentation hardness and Young's modulus. Trans. Inst. Rubber Ind. 34 (1958) 46–57: E = 0,0981·(56 + 7,62336·S)/(0,137505·(254 − 2,54·S)) MPa; Neo-Hooke C10 = E/6 (inkompressibel, G = E/3); D1 = 2/K mit K ≈ 2000 MPa (Kompressionsmodul gefüllter Gummimischungen, Gent (Hrsg.): Engineering with Rubber, 3. Aufl., Hanser 2012, Kap. 3); Dichte Richtwert der gefüllten Mischung nach Röthemeyer/Sommer: Kautschuktechnologie, 3. Aufl., Hanser 2013",
+    "hinweis": "Hyperelastisch nur im Exact-Modus wirksam; der Rapid-Modus rechnet linear mit E (Anfangsmodul) und ν = 0,49 – nur für kleine Verformungen. Shore-Härte ist eine Nennhärte (übliche Dichtungsqualität), Gent-Beziehung etwa ±20 %; für genaue Rechnungen Versuchsdaten der Mischung anpassen (Kurvenanpassung).",
+    "lam": 0.2,
+    "c": 1300.0,
+    "lam_quelle": "Richtwert um 23 °C, Elastomer-Datenblätter/Handbuch (Werkstofftabellen); streut je nach Mischung",
+    "t_max": 200.0,
+    "t_max_quelle": "Richtwert Dauergebrauchstemperatur, Elastomer-Datenblätter/Handbuch (je nach Mischung abweichend)",
+    "alpha": 0.00025,
+    "alpha_quelle": "Richtwert (Bereich ≈ 1,5–2,5·10⁻⁴ 1/K, mischungsabhängig), Röthemeyer/Sommer: Kautschuktechnologie, 3. Aufl., Hanser 2013, und Gent (Hrsg.): Engineering with Rubber, 3. Aufl., Hanser 2012"
+   }
+  }
+ }
+}

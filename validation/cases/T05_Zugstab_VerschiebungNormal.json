@@ -1,0 +1,67 @@
+{
+    "cad_path": "T05_Zugstab_VerschiebungNormal.stp",
+    "material": {
+        "E": 210000.0,
+        "nu": 0.3,
+        "rho": 7.85
+    },
+    "material_units": "MPa",
+    "pitch": 1.0,
+    "res_preset_index": 2,
+    "resolution": 200,
+    "cut_cells": true,
+    "gravity": {
+        "enabled": false,
+        "vector": [
+            "0",
+            "0",
+            "-9.81"
+        ]
+    },
+    "bcs": [
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_100.000_0.000_5.000_5.000"
+            ],
+            "key": "bc_0_PLANE_100.000_0.000_5.000_5.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_1000.000_50.000_0.000_5.000"
+            ],
+            "key": "bc_1_PLANE_1000.000_50.000_0.000_5.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_1000.000_50.000_5.000_0.000"
+            ],
+            "key": "bc_2_PLANE_1000.000_50.000_5.000_0.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "displacement",
+            "subtype": "Verschiebung Normal (mm)",
+            "value": -0.05,
+            "hashes": [
+                "PLANE_100.000_100.000_5.000_5.000"
+            ],
+            "key": "bc_3_PLANE_100.000_100.000_5.000_5.000",
+            "display": "-0.05 mm",
+            "torque_center": null
+        }
+    ]
+}

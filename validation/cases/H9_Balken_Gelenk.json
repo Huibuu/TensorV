@@ -1,0 +1,61 @@
+{
+    "cad_path": "H9_Balken_Gelenk.stp",
+    "material": {
+        "E": 210000.0,
+        "nu": 0.3,
+        "rho": 7.85
+    },
+    "material_units": "MPa",
+    "pitch": 1.0,
+    "res_preset_index": 2,
+    "resolution": 400,
+    "cut_cells": true,
+    "gravity": {
+        "enabled": false,
+        "vector": [
+            "0",
+            "0",
+            "-9.81"
+        ]
+    },
+    "bcs": [
+        {
+            "type": "support",
+            "subtype": "Fest (XYZ gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_100.000_0.000_5.000_5.000"
+            ],
+            "key": "bc_0_PLANE_100.000_0.000_5.000_5.000",
+            "display": "Fest (XYZ gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "subtype": "Gelenk Punkt (Translation gesperrt, Drehung frei)",
+            "value": "",
+            "hashes": [
+                "PLANE_100.000_200.000_5.000_5.000"
+            ],
+            "key": "bc_1_PLANE_100.000_200.000_5.000_5.000",
+            "display": "Gelenk Punkt (Translation gesperrt, Drehung frei)",
+            "torque_center": null,
+            "hinge_point": [
+                200.0,
+                5.0,
+                5.0
+            ]
+        },
+        {
+            "type": "force",
+            "subtype": "Druck (MPa)",
+            "value": 1.0,
+            "hashes": [
+                "PLANE_2000.000_100.000_5.000_10.000"
+            ],
+            "key": "bc_2_PLANE_2000.000_100.000_5.000_10.000",
+            "display": "1.0 MPa",
+            "torque_center": null
+        }
+    ]
+}

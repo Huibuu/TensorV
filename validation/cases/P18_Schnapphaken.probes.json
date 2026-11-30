@@ -1,0 +1,109 @@
+{
+ "id": "P18_Schnapphaken",
+ "title": "Präzisionsmodus Kontakt: Schnapphaken – Fügen über die Schräge, Gleiten auf der Rastfläche, Einrasten und Rückstellung (Reibung μ = 0,2, großes Gleiten)",
+ "probes": [
+  {
+   "name": "Schräge (Schritt 1): Fügekraft/Auslenkkraft R_x/R_z an der Wurzel",
+   "field": "reaction_ratio",
+   "support": 0,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "dir2": [
+    0,
+    0,
+    1
+   ],
+   "schritt": 1,
+   "expected": 0.8788286621187946,
+   "tol": 0.05,
+   "formula": "W/P = (μ + tan α)/(1 − μ·tan α), α = 30°, μ = 0,2 (ohne Drehung des Arms; mit Drehung θ ≈ 1,5·y/l wird α_eff = α + θ)"
+  },
+  {
+   "name": "Schräge (Schritt 1): Reibschub/Kontaktdruck ∫|τ|/∫p (Gleiten)",
+   "field": "friction_mu",
+   "schritt": 1,
+   "point": [
+    20.0,
+    0,
+    0
+   ],
+   "expected": 0.2,
+   "tol": 0.01,
+   "formula": "Coulomb: Gleiten bei τ = μ·p"
+  },
+  {
+   "name": "Rastfläche (Schritt 2): Fügekraft/Auslenkkraft R_x/R_z an der Wurzel",
+   "field": "reaction_ratio",
+   "support": 0,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "dir2": [
+    0,
+    0,
+    1
+   ],
+   "schritt": 2,
+   "expected": 0.2,
+   "tol": 0.02,
+   "formula": "auf der Rastfläche nur Reibung: W/P = μ"
+  },
+  {
+   "name": "Rastfläche (Schritt 2): Auslenkkraft P = R_z an der Wurzel",
+   "field": "reaction_force",
+   "support": 0,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "schritt": 2,
+   "expected": 3.2192617564625166,
+   "tol": 0.05,
+   "formula": "P = E·I·δ/(l²·(l/3 − μ·e/2)), l = L − a − c, e = y_u + h/2 (Kragarm, Einzelkraft + Reibmoment)"
+  },
+  {
+   "name": "eingerastet (Schritt 3): Arm zurück in der Ausgangslage, u_z der Nase (Bezug δ)",
+   "field": "uz",
+   "point": [
+    17.76794919243112,
+    2.0,
+    1.0
+   ],
+   "schritt": 3,
+   "expected": 0.0,
+   "ref": 0.8,
+   "tol": 0.01,
+   "formula": "Rückstellung: elastisch, kein Kontakt mehr → u_z = 0"
+  },
+  {
+   "name": "eingerastet (Schritt 3): Kraft an der Wurzel R_z (Bezug P)",
+   "field": "reaction_force",
+   "support": 0,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "schritt": 3,
+   "expected": 0.0,
+   "ref": 3.2192617564625166,
+   "tol": 0.01,
+   "formula": "Kontakt offen → keine Kraft"
+  }
+ ],
+ "parts": 2,
+ "modus": "praezise",
+ "netz": {
+  "h_max": 1.0,
+  "kontakt_h": 0.3
+ },
+ "optionen": {
+  "inkremente": "alle"
+ }
+}

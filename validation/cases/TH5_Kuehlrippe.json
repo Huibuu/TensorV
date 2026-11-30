@@ -1,0 +1,66 @@
+{
+ "cad_path": "TH5_Kuehlrippe.stp",
+ "material": {
+  "E": 70000.0,
+  "nu": 0.33,
+  "rho": 2.7,
+  "alpha": 2.3e-05,
+  "lam": 200.0,
+  "c": 900.0,
+  "name": "Aluminium (λ 200)"
+ },
+ "material_units": "MPa",
+ "pitch": 1.0,
+ "res_preset_index": 2,
+ "resolution": 200,
+ "cut_cells": true,
+ "gravity": {
+  "enabled": false,
+  "vector": [
+   "0",
+   "0",
+   "-9.81"
+  ]
+ },
+ "bcs": [
+  {
+   "type": "thermal",
+   "art": "temp_flaeche",
+   "subtype": "Temperatur auf Fläche (°C)",
+   "value": 100.0,
+   "hashes": [
+    "PLANE_40.000_0.000_10.000_1.000"
+   ],
+   "key": "w_9_PLANE_40.000_0.000_10.000_1.000",
+   "display": "T Fuß = 100 °C",
+   "torque_center": null
+  },
+  {
+   "type": "thermal",
+   "art": "konvektion",
+   "subtype": "Konvektion (h, Umgebungstemperatur)",
+   "value": 0.05,
+   "hashes": [
+    "PLANE_100.000_25.000_0.000_1.000",
+    "PLANE_100.000_25.000_20.000_1.000",
+    "PLANE_1000.000_25.000_10.000_0.000",
+    "PLANE_1000.000_25.000_10.000_2.000"
+   ],
+   "key": "w_10_PLANE_100.000_25.000_0.000_1.000",
+   "display": "h = 50 W/(m²·K), T∞ = 20 °C",
+   "torque_center": null,
+   "t_umgebung": 20.0
+  }
+ ],
+ "contacts": [],
+ "waerme": {
+  "bezugstemperatur": 23.0,
+  "anfangstemperatur": {},
+  "luft": {
+   "aktiv": false,
+   "h": 7.5,
+   "t_umgebung": null,
+   "ausnahmen": []
+  }
+ }
+}

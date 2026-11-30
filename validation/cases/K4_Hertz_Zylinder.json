@@ -1,0 +1,105 @@
+{
+    "cad_path": "K4_Hertz_Zylinder.stp",
+    "material": {
+        "E": 210000.0,
+        "nu": 0.3,
+        "rho": 7.85
+    },
+    "material_units": "MPa",
+    "pitch": 1.0,
+    "res_preset_index": 2,
+    "resolution": 900,
+    "cut_cells": true,
+    "gravity": {
+        "enabled": false,
+        "vector": [
+            "0",
+            "0",
+            "-9.81"
+        ]
+    },
+    "bcs": [
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_240.000_60.000_1.000_-60.000"
+            ],
+            "key": "bc_0_PLANE_240.000_60.000_1.000_-60.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_120.000_0.000_1.000_-30.000"
+            ],
+            "key": "bc_1_PLANE_120.000_0.000_1.000_-30.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_7200.000_60.000_0.000_-30.000",
+                "PLANE_7200.000_60.000_2.000_-30.000"
+            ],
+            "key": "bc_2_PLANE_7200.000_60.000_0.000_-30.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_40.000_0.000_1.000_10.000"
+            ],
+            "key": "bc_3_PLANE_40.000_0.000_1.000_10.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_314.159_8.488_2.000_11.512",
+                "PLANE_314.159_8.488_0.000_11.512"
+            ],
+            "key": "bc_4_PLANE_314.159_8.488_2.000_11.512",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "force",
+            "subtype": "Kraft Vektor X,Y,Z (N)",
+            "value": [
+                0.0,
+                0.0,
+                -18124.573
+            ],
+            "hashes": [
+                "PLANE_40.000_10.000_1.000_20.000"
+            ],
+            "key": "bc_5_PLANE_40.000_10.000_1.000_20.000",
+            "display": "Vektor [0.0, 0.0, -18124.573] N",
+            "torque_center": null
+        }
+    ],
+    "contacts": [
+        {
+            "part_a": 0,
+            "part_b": 1,
+            "type": "frictionless",
+            "mu": 0.2,
+            "search": 0.5,
+            "close_gap": 0.001
+        }
+    ]
+}

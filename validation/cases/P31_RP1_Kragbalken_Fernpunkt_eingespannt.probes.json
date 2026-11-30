@@ -1,0 +1,72 @@
+{
+  "id": "P31_RP1_Kragbalken_Fernpunkt_eingespannt",
+  "title": "Exact-Modus: Kragbalken eingespannt über einen Fernpunkt außerhalb (RP1), Tet10 – Kreuzprüfung zum Voxelfall RP1_Kragbalken_Fernpunkt_eingespannt",
+  "probes": [
+    {
+      "name": "Durchbiegung u_z am Ende",
+      "field": "uz",
+      "point": [
+        200,
+        0,
+        0
+      ],
+      "expected": -0.9598095238095238,
+      "tol": 0.03,
+      "formula": "w = F·L³/(3EI) + F·L/(κ·G·A), κ = 5/6 (Timoshenko)"
+    },
+    {
+      "name": "Biegespannung σxx oben bei L/2",
+      "field": "sxx",
+      "point": [
+        100,
+        0,
+        10
+      ],
+      "expected": 75.0,
+      "tol": 0.05,
+      "formula": "σ = M·c/I, M = F·L/2"
+    },
+    {
+      "name": "Biegespannung σxx unten bei L/2",
+      "field": "sxx",
+      "point": [
+        100,
+        0,
+        -10
+      ],
+      "expected": -75.0,
+      "tol": 0.05,
+      "formula": "σ = −M·c/I"
+    },
+    {
+      "name": "Lagerkraft F_z am Fernpunkt",
+      "field": "reaction_force",
+      "support": 0,
+      "dir": [
+        0,
+        0,
+        1
+      ],
+      "expected": 1000.0,
+      "tol": 0.05,
+      "formula": "F = 1000 N (Gleichgewicht)"
+    },
+    {
+      "name": "Lagermoment M_y um den Fernpunkt (−50, 0, 0)",
+      "field": "reaction_moment",
+      "support": 0,
+      "dir": [
+        0,
+        1,
+        0
+      ],
+      "expected": -250000.0,
+      "tol": 0.05,
+      "formula": "M = −F · (L + 50 mm) (Reaktion auf den Balken, Hebelarm bis zum Fernpunkt)"
+    }
+  ],
+  "parts": 1,
+  "modus": "praezise",
+  "vergleich": "RP1_Kragbalken_Fernpunkt_eingespannt",
+  "netz": {}
+}

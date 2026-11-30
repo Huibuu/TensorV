@@ -1,0 +1,43 @@
+{
+    "id": "T06_Balken_VerschiebungVektor",
+    "title": "Balken \u2013 Ende per Verschiebungsvektor gef\u00fchrt",
+    "probes": [
+        {
+            "name": "\u03c3xx oben bei L/4",
+            "field": "sxx",
+            "point": [
+                50,
+                0,
+                10
+            ],
+            "expected": 76.36733902249806,
+            "tol": 0.05,
+            "formula": "M(x) = F\u00b7(L/2 \u2212 x), F = \u03b4 / (L\u00b3/(12EI) + L/(\u03baGA))"
+        },
+        {
+            "name": "\u03c3xx oben bei 3L/4",
+            "field": "sxx",
+            "point": [
+                150,
+                0,
+                10
+            ],
+            "expected": -76.36733902249806,
+            "tol": 0.05,
+            "formula": "Wendepunkt in Balkenmitte"
+        },
+        {
+            "name": "u_z in Balkenmitte",
+            "field": "uz",
+            "point": [
+                100,
+                0,
+                0
+            ],
+            "expected": -0.25,
+            "tol": 0.03,
+            "formula": "Symmetrie: \u03b4/2"
+        }
+    ],
+    "parts": 1
+}

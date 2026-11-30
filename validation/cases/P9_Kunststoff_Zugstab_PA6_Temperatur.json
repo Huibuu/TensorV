@@ -1,0 +1,280 @@
+{
+    "cad_path": "T01_Zugstab_Kraft.stp",
+    "material": {
+        "E": 3000.0,
+        "nu": 0.39,
+        "rho": 1.13,
+        "Re": 50.0,
+        "alpha": 8e-05,
+        "verhalten": "elastisch_plastisch",
+        "temperatur_daten": [
+            {
+                "T": 23.0,
+                "E": 3000.0,
+                "nu": 0.39,
+                "sigma_y": 80.0,
+                "eps_y": 0.045,
+                "zustand": "trocken",
+                "quelle": "Richtwert (Bandmitte typischer Werte, Zugversuch ISO 527-2, 23 °C, trocken (spritzfrisch)) nach Saechtling Kunststoff-Taschenbuch, 31. Ausg., Hanser 2013, und Domininghaus, Die Kunststoffe und ihre Eigenschaften, 6. Aufl., Springer 2005; Kennlinie aus E, σ_Y, ε_Y nach Formansatz Doku 52 § 2 – vor Nutzung mit dem Datenblatt der Type prüfen",
+                "kennlinie": [
+                    [
+                        12.8058,
+                        0.0
+                    ],
+                    [
+                        15.1336,
+                        9.18e-05
+                    ],
+                    [
+                        17.8505,
+                        0.000221
+                    ],
+                    [
+                        21.0078,
+                        0.0004026
+                    ],
+                    [
+                        24.6581,
+                        0.0006569
+                    ],
+                    [
+                        28.8525,
+                        0.0010122
+                    ],
+                    [
+                        33.6369,
+                        0.0015065
+                    ],
+                    [
+                        39.0474,
+                        0.0021912
+                    ],
+                    [
+                        45.1034,
+                        0.0031349
+                    ],
+                    [
+                        51.7999,
+                        0.0044276
+                    ],
+                    [
+                        59.0996,
+                        0.0061861
+                    ],
+                    [
+                        66.9242,
+                        0.008559
+                    ],
+                    [
+                        75.1487,
+                        0.0117315
+                    ],
+                    [
+                        83.6,
+                        0.0159289
+                    ],
+                    [
+                        83.6,
+                        0.5
+                    ]
+                ]
+            },
+            {
+                "T": 80.0,
+                "zustand": "trocken",
+                "E": 1000.0,
+                "nu": 0.39,
+                "sigma_y": 45.0,
+                "eps_y": 0.08,
+                "quelle": "Prüfdatensatz für die Validierung (Annahme, keine Werkstoffangabe): belegte Werte für PA6 bei 80 °C fehlen (Doku 52 § 3)",
+                "kennlinie": [
+                    [
+                        5.3978,
+                        0.0
+                    ],
+                    [
+                        6.3954,
+                        8.35e-05
+                    ],
+                    [
+                        7.5667,
+                        0.0002013
+                    ],
+                    [
+                        8.9374,
+                        0.0003674
+                    ],
+                    [
+                        10.5352,
+                        0.0006009
+                    ],
+                    [
+                        12.3896,
+                        0.0009285
+                    ],
+                    [
+                        14.53,
+                        0.0013866
+                    ],
+                    [
+                        16.9847,
+                        0.0020251
+                    ],
+                    [
+                        19.7788,
+                        0.0029112
+                    ],
+                    [
+                        22.9305,
+                        0.004135
+                    ],
+                    [
+                        26.4485,
+                        0.0058157
+                    ],
+                    [
+                        30.3266,
+                        0.0081082
+                    ],
+                    [
+                        34.5403,
+                        0.0112115
+                    ],
+                    [
+                        39.0423,
+                        0.0153748
+                    ],
+                    [
+                        43.7606,
+                        0.0209035
+                    ],
+                    [
+                        48.6,
+                        0.0281609
+                    ],
+                    [
+                        48.6,
+                        0.5
+                    ]
+                ]
+            }
+        ],
+        "temperatur": 23.0,
+        "zustand": "trocken",
+        "quelle": "PA6 trocken 23 °C: Bibliothek (Saechtling/Domininghaus, Doku 52); 80 °C: Prüfdatensatz"
+    },
+    "material_units": "MPa",
+    "pitch": 1.0,
+    "res_preset_index": 2,
+    "resolution": 200,
+    "cut_cells": true,
+    "gravity": {
+        "enabled": false,
+        "vector": [
+            "0",
+            "0",
+            "-9.81"
+        ]
+    },
+    "bcs": [
+        {
+            "type": "support",
+            "art": "gleitend",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_100.000_0.000_5.000_5.000"
+            ],
+            "key": "bc_0_PLANE_100.000_0.000_5.000_5.000",
+            "display": "Symmetrie x",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "art": "gleitend",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_1000.000_50.000_0.000_5.000"
+            ],
+            "key": "bc_1_PLANE_1000.000_50.000_0.000_5.000",
+            "display": "Symmetrie y",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "art": "gleitend",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_1000.000_50.000_5.000_0.000"
+            ],
+            "key": "bc_2_PLANE_1000.000_50.000_5.000_0.000",
+            "display": "Symmetrie z",
+            "torque_center": null
+        },
+        {
+            "type": "displacement",
+            "art": "verschiebung_vektor",
+            "subtype": "Verschiebung Vektor (mm)",
+            "value": [
+                6.0,
+                null,
+                null
+            ],
+            "hashes": [
+                "PLANE_100.000_100.000_5.000_5.000"
+            ],
+            "key": "bc_3_PLANE_100.000_100.000_5.000_5.000",
+            "display": "Zug 6 mm",
+            "torque_center": null,
+            "schritte": {
+                "1": 0.5,
+                "2": 1.0
+            },
+            "load_cases": {
+                "1": [
+                    6.0,
+                    null,
+                    null
+                ],
+                "2": [
+                    6.0,
+                    null,
+                    null
+                ],
+                "3": [
+                    6.0,
+                    null,
+                    null
+                ]
+            }
+        },
+        {
+            "type": "temperature",
+            "art": "temperatur",
+            "subtype": "Temperaturänderung ΔT (K)",
+            "value": 57.0,
+            "key": "temperatur_alle",
+            "display": "ΔT = 57 K (alle Bauteile)",
+            "active": true,
+            "load_cases": {
+                "1": 0.0,
+                "2": 57.0,
+                "3": 28.5
+            },
+            "schritte": {
+                "1": 1.0,
+                "2": 1.0
+            }
+        }
+    ],
+    "praezise": {
+        "grosse_verformung": true
+    },
+    "load_case_names": {
+        "1": "23 °C",
+        "2": "80 °C",
+        "3": "51,5 °C"
+    }
+}

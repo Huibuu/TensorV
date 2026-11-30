@@ -1,0 +1,43 @@
+{
+    "id": "C1_Welle_Biegung_Torsion",
+    "title": "Kombiniert: Rundwelle mit Querkraft und Drehmoment",
+    "probes": [
+        {
+            "name": "Von-Mises bei z = 100, x = +10 (Druckseite)",
+            "field": "svm",
+            "point": [
+                10.0,
+                0,
+                100
+            ],
+            "expected": 168.43375973911697,
+            "tol": 0.05,
+            "formula": "\u03c3v = \u221a(\u03c3b\u00b2 + 3\u03c4\u00b2), \u03c3b = F\u00b7(L\u2212z)\u00b7r/I, \u03c4 = T\u00b7r/J"
+        },
+        {
+            "name": "Von-Mises bei z = 100, x = \u221210 (Zugseite)",
+            "field": "svm",
+            "point": [
+                -10.0,
+                0,
+                100
+            ],
+            "expected": 168.43375973911697,
+            "tol": 0.05,
+            "formula": "wie oben"
+        },
+        {
+            "name": "Biegespannung \u03c3zz bei z = 100, x = \u221210",
+            "field": "szz",
+            "point": [
+                -10.0,
+                0,
+                100
+            ],
+            "expected": 127.32395447351627,
+            "tol": 0.05,
+            "formula": "Kraft in +x biegt die Welle nach +x \u2192 Zug auf der Seite x = \u221210"
+        }
+    ],
+    "parts": 1
+}

@@ -1,0 +1,67 @@
+{
+    "cad_path": "H3_Lochplatte_kleines_Loch.stp",
+    "material": {
+        "E": 210000.0,
+        "nu": 0.3,
+        "rho": 7.85
+    },
+    "material_units": "MPa",
+    "pitch": 1.0,
+    "res_preset_index": 2,
+    "resolution": 400,
+    "cut_cells": true,
+    "gravity": {
+        "enabled": false,
+        "vector": [
+            "0",
+            "0",
+            "-9.81"
+        ]
+    },
+    "bcs": [
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_49.500_0.000_25.250_0.500"
+            ],
+            "key": "bc_0_PLANE_49.500_0.000_25.250_0.500",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_49.500_25.250_0.000_0.500"
+            ],
+            "key": "bc_1_PLANE_49.500_25.250_0.000_0.500",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_2499.804_25.002_25.002_0.000"
+            ],
+            "key": "bc_2_PLANE_2499.804_25.002_25.002_0.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "force",
+            "subtype": "Kraft Normal (N)",
+            "value": -500.0,
+            "hashes": [
+                "PLANE_50.000_50.000_25.000_0.500"
+            ],
+            "key": "bc_3_PLANE_50.000_50.000_25.000_0.500",
+            "display": "-500.0 N",
+            "torque_center": null
+        }
+    ]
+}

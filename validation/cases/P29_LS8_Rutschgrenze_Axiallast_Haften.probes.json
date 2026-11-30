@@ -1,0 +1,54 @@
+{
+  "id": "P29_LS8_Rutschgrenze_Axiallast_Haften",
+  "title": "Präzisionsmodus: Rutschgrenze mit Axiallast, Querlast unter μ·F_K (LS8), Tet10 – Kreuzprüfung zum Voxelfall LS8_Rutschgrenze_Axiallast_Haften",
+  "probes": [
+    {
+      "name": "Klemmkraft in der Fuge (Schritt 2)",
+      "field": "contact_force",
+      "contact": 2,
+      "point": [
+        0,
+        0,
+        20
+      ],
+      "schritt": 2,
+      "expected": 5879.120879120879,
+      "tol": 0.02,
+      "formula": "F_K = F_V − (1 − Φ)·F_A = 5 879 N"
+    },
+    {
+      "name": "Schraubenkraft (Schritt 2)",
+      "field": "bolt_force",
+      "point": [
+        0,
+        0,
+        20
+      ],
+      "schritt": 2,
+      "expected": 10879.12087912088,
+      "tol": 0.02,
+      "formula": "F_S = F_V + Φ·F_A = 10 879 N"
+    },
+    {
+      "name": "Reibkraft in der Fuge = Querlast (Haften, Schritt 2)",
+      "field": "friction_force",
+      "contact": 2,
+      "point": [
+        0,
+        0,
+        20
+      ],
+      "schritt": 2,
+      "expected": 1100.0,
+      "tol": 0.05,
+      "formula": "Haften: Reibkraft ≈ F_Q = 1 100 N (Gleichgewicht der oberen Hülse; die Schraube trägt über den Kopf einen kleinen Rest, gemessen 3,9 %); Gleiten gäbe μ·F_K = 1 176 N (+6,9 %)"
+    }
+  ],
+  "parts": 3,
+  "modus": "praezise",
+  "vergleich": "LS8_Rutschgrenze_Axiallast_Haften",
+  "netz": {
+    "h_max": 4.0,
+    "kontakt_h": 2.5
+  }
+}

@@ -1,0 +1,49 @@
+{
+    "cad_path": "H6_Kragbalken_schraeg.stp",
+    "material": {
+        "E": 210000.0,
+        "nu": 0.3,
+        "rho": 7.85
+    },
+    "material_units": "MPa",
+    "pitch": 1.0,
+    "res_preset_index": 2,
+    "resolution": 200,
+    "cut_cells": true,
+    "gravity": {
+        "enabled": false,
+        "vector": [
+            "0",
+            "0",
+            "-9.81"
+        ]
+    },
+    "bcs": [
+        {
+            "type": "support",
+            "subtype": "Fest (XYZ gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_400.000_-0.000_-0.000_-0.000"
+            ],
+            "key": "bc_0_PLANE_400.000_-0.000_-0.000_-0.000",
+            "display": "Fest (XYZ gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "force",
+            "subtype": "Kraft Vektor X,Y,Z (N)",
+            "value": [
+                -390.731128,
+                269.129573,
+                -880.283169
+            ],
+            "hashes": [
+                "PLANE_400.000_180.719_58.922_-62.201"
+            ],
+            "key": "bc_1_PLANE_400.000_180.719_58.922_-62.201",
+            "display": "Vektor [-390.731128, 269.129573, -880.283169] N",
+            "torque_center": null
+        }
+    ]
+}

@@ -1,0 +1,65 @@
+{
+ "cad_path": "TH11_Stab_Waermequelle.stp",
+ "material": {
+  "E": 210000.0,
+  "nu": 0.3,
+  "rho": 7.85,
+  "alpha": 1.2e-05,
+  "lam": 50.0,
+  "c": 440.0,
+  "name": "Stahl (λ 50)"
+ },
+ "material_units": "MPa",
+ "pitch": 1.0,
+ "res_preset_index": 2,
+ "resolution": 200,
+ "cut_cells": true,
+ "gravity": {
+  "enabled": false,
+  "vector": [
+   "0",
+   "0",
+   "-9.81"
+  ]
+ },
+ "bcs": [
+  {
+   "type": "thermal",
+   "art": "temp_flaeche",
+   "subtype": "Temperatur auf Fläche (°C)",
+   "value": 20.0,
+   "hashes": [
+    "PLANE_100.000_0.000_5.000_5.000"
+   ],
+   "key": "w_3_PLANE_100.000_0.000_5.000_5.000",
+   "display": "T = 20 °C",
+   "torque_center": null
+  },
+  {
+   "type": "thermal",
+   "art": "temp_flaeche",
+   "subtype": "Temperatur auf Fläche (°C)",
+   "value": 20.0,
+   "hashes": [
+    "PLANE_100.000_100.000_5.000_5.000"
+   ],
+   "key": "w_4_PLANE_100.000_100.000_5.000_5.000",
+   "display": "T = 20 °C",
+   "torque_center": null
+  }
+ ],
+ "contacts": [],
+ "waerme": {
+  "bezugstemperatur": 23.0,
+  "anfangstemperatur": {},
+  "quellen": {
+   "0": 5000.0
+  },
+  "luft": {
+   "aktiv": false,
+   "h": 7.5,
+   "t_umgebung": null,
+   "ausnahmen": []
+  }
+ }
+}

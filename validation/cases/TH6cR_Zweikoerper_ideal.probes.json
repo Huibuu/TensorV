@@ -1,0 +1,83 @@
+{
+ "id": "TH6cR_Zweikoerper_ideal",
+ "title": "Rapid-Modus Wärme: zwei Stahlblöcke 50 mm, Kontakt reibungsfrei mit Wärme ideal (h_c leer) – wie ein Körper, Fuge 50 °C (Doku 60 V1)",
+ "probes": [
+  {
+   "name": "T bei x = 25",
+   "field": "temp",
+   "point": [
+    25.0,
+    5.0,
+    5.0
+   ],
+   "expected": 75.0,
+   "tol": 0.01,
+   "formula": "T(x) = 100 − x (linear)"
+  },
+  {
+   "name": "T bei x = 75",
+   "field": "temp",
+   "point": [
+    75.0,
+    5.0,
+    5.0
+   ],
+   "expected": 25.0,
+   "tol": 0.01,
+   "formula": "T(x) = 100 − x"
+  },
+  {
+   "name": "Fugentemperatur Seite A",
+   "field": "fuge_ta",
+   "fuge": 0,
+   "point": [
+    50.0,
+    5.0,
+    5.0
+   ],
+   "expected": 50.0,
+   "tol": 0.01,
+   "formula": "T = 50 °C (ideal)"
+  },
+  {
+   "name": "Fugentemperatur Seite B",
+   "field": "fuge_tb",
+   "fuge": 0,
+   "point": [
+    50.0,
+    5.0,
+    5.0
+   ],
+   "expected": 50.0,
+   "tol": 0.01,
+   "formula": "T = 50 °C (ideal)"
+  },
+  {
+   "name": "Wärmestrom über die Fuge",
+   "field": "fuge_watt",
+   "fuge": 0,
+   "point": [
+    50.0,
+    5.0,
+    5.0
+   ],
+   "expected": 5.0,
+   "tol": 0.01,
+   "formula": "Q = λ·ΔT/(2L)·A = 5 W"
+  },
+  {
+   "name": "Wärmebilanz zugeführt = abgeführt",
+   "field": "bilanz",
+   "point": [
+    0,
+    5,
+    5
+   ],
+   "expected": 1.0,
+   "ref": 1.0,
+   "tol": 0.01,
+   "formula": "abgeführt/zugeführt = 1 (stationär)"
+  }
+ ],
+ "parts": 2
+}

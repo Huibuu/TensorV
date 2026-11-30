@@ -1,0 +1,81 @@
+{
+ "id": "TH1R_Stab_Waermeleitung",
+ "title": "Rapid-Modus Wärme: Stab 100 mm, λ 50 W/(m·K), 100 °C / 20 °C an den Enden (linearer Verlauf, Doku 60 V1)",
+ "probes": [
+  {
+   "name": "T bei x = 25",
+   "field": "temp",
+   "point": [
+    25,
+    5.0,
+    5.0
+   ],
+   "expected": 80.0,
+   "tol": 0.02,
+   "formula": "T(x) = 100 − 80·x/L"
+  },
+  {
+   "name": "T bei x = 50 (Mitte)",
+   "field": "temp",
+   "point": [
+    50,
+    5.0,
+    5.0
+   ],
+   "expected": 60.0,
+   "tol": 0.02,
+   "formula": "T(L/2) = 60 °C"
+  },
+  {
+   "name": "T bei x = 75",
+   "field": "temp",
+   "point": [
+    75,
+    5.0,
+    5.0
+   ],
+   "expected": 40.0,
+   "tol": 0.02,
+   "formula": "T(x) = 100 − 80·x/L"
+  },
+  {
+   "name": "Wärmestromdichte Mitte",
+   "field": "hfl",
+   "point": [
+    50,
+    5.0,
+    5.0
+   ],
+   "expected": 40000.0,
+   "tol": 0.02,
+   "formula": "q = λ·ΔT/L = 50·80/100 mW/mm² = 40 kW/m²"
+  },
+  {
+   "name": "Wärmestrom über die heiße Fläche",
+   "field": "waermestrom",
+   "zeile": 0,
+   "point": [
+    0,
+    5,
+    5
+   ],
+   "expected": 4.0,
+   "tol": 0.02,
+   "formula": "Q = q·A = 40 kW/m²·100 mm² = 4 W"
+  },
+  {
+   "name": "Wärmebilanz zugeführt = abgeführt",
+   "field": "bilanz",
+   "point": [
+    0,
+    5,
+    5
+   ],
+   "expected": 1.0,
+   "ref": 1.0,
+   "tol": 0.02,
+   "formula": "abgeführt/zugeführt = 1 (stationär)"
+  }
+ ],
+ "parts": 1
+}

@@ -1,0 +1,65 @@
+name: Fehler melden
+description: Etwas funktioniert nicht oder ein Ergebnis scheint falsch zu sein.
+title: "[Fehler] "
+labels: ["fehler"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke für die Meldung! Bitte füllen Sie die Felder aus, so gut es geht. **Hängen Sie keine vertraulichen Modelle oder Daten an.**
+  - type: input
+    id: version
+    attributes:
+      label: Programmversion
+      description: Einstellungen → Über TensorV (zum Beispiel 5.3.142).
+    validations:
+      required: true
+  - type: dropdown
+    id: modus
+    attributes:
+      label: Rechenart
+      options:
+        - Rapid
+        - Exact
+        - beide / nicht zutreffend
+    validations:
+      required: true
+  - type: textarea
+    id: schritte
+    attributes:
+      label: Schritte zum Nachstellen
+      description: Was haben Sie nacheinander getan? Je genauer, desto besser.
+      placeholder: |
+        1. Beispiel „Kragbalken“ öffnen
+        2. Modus Exact wählen
+        3. Rechnen
+    validations:
+      required: true
+  - type: textarea
+    id: erwartet
+    attributes:
+      label: Was haben Sie erwartet?
+    validations:
+      required: true
+  - type: textarea
+    id: erhalten
+    attributes:
+      label: Was ist stattdessen passiert?
+      description: Meldungstext, Zahlen, Abweichung zur Handrechnung.
+    validations:
+      required: true
+  - type: textarea
+    id: bild
+    attributes:
+      label: Bild oder Fehlerbericht
+      description: Ein Bildschirmfoto hilft sehr. Fehlerbericht: Hilfe (?) → Fehlerbericht speichern, Datei hier hineinziehen.
+  - type: textarea
+    id: modell
+    attributes:
+      label: Beispielmodell
+      description: Wenn möglich ein kleines Modell, das den Fehler zeigt, **ohne vertrauliche Daten** (Projektordner als ZIP).
+  - type: input
+    id: umgebung
+    attributes:
+      label: Rechner
+      description: Windows-Version, Grafikkarte mit Treiber, Arbeitsspeicher.

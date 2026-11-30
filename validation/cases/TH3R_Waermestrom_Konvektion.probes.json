@@ -1,0 +1,44 @@
+{
+ "id": "TH3R_Waermestrom_Konvektion",
+ "title": "Rapid-Modus Wärme: Stab 100 mm, Wärmestromdichte 500 W/m² an einem Ende, Konvektion h 50 W/(m²·K) an 20 °C am anderen (Doku 60 V6)",
+ "probes": [
+  {
+   "name": "T an der beheizten Fläche x = 0",
+   "field": "temp",
+   "point": [
+    0,
+    5.0,
+    5.0
+   ],
+   "expected": 31.0,
+   "tol": 0.02,
+   "formula": "T(0) = T∞ + q/h + q·L/λ = 20 + 10 + 1"
+  },
+  {
+   "name": "T an der Konvektionsfläche x = L",
+   "field": "temp",
+   "point": [
+    100.0,
+    5.0,
+    5.0
+   ],
+   "expected": 30.0,
+   "tol": 0.02,
+   "formula": "T(L) = T∞ + q/h = 30 °C"
+  },
+  {
+   "name": "Wärmebilanz zugeführt = abgeführt",
+   "field": "bilanz",
+   "point": [
+    0,
+    5,
+    5
+   ],
+   "expected": 1.0,
+   "ref": 1.0,
+   "tol": 0.02,
+   "formula": "abgeführt/zugeführt = 1 (stationär)"
+  }
+ ],
+ "parts": 1
+}

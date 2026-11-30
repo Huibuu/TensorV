@@ -1,0 +1,61 @@
+{
+ "id": "TH7_Stab_frei_Temperaturfeld",
+ "title": "Exact-Modus Wärmedehnung aus dem berechneten Temperaturfeld: freier Stab 100 mm, ΔT(x) = 100·(1 − x/100) K – Verlängerung α·∫ΔT dx, spannungsfrei (Doku 60 V7)",
+ "probes": [
+  {
+   "name": "Temperatur in der Mitte",
+   "field": "temp",
+   "point": [
+    50.0,
+    5.0,
+    5.0
+   ],
+   "expected": 73.0,
+   "tol": 0.01,
+   "formula": "T = 23 + 100·(1 − 50/100)"
+  },
+  {
+   "name": "Verschiebung u_x am Ende (x = 100, Mitte)",
+   "field": "ux",
+   "point": [
+    100.0,
+    5.0,
+    5.0
+   ],
+   "expected": 0.0599,
+   "tol": 0.01,
+   "formula": "u_x = α·∫ΔT dx − α·b·(⟨y²+z²⟩ − y²−z²)/2 = 0,0599 mm"
+  },
+  {
+   "name": "Von-Mises-Spannung in der Mitte",
+   "field": "svm",
+   "point": [
+    50.0,
+    5.0,
+    5.0
+   ],
+   "expected": 0.0,
+   "tol": 0.005,
+   "formula": "spannungsfrei (≤ 0,5 % von E·α·ΔT)",
+   "ref": 252.0
+  },
+  {
+   "name": "Von-Mises-Spannung an der Stirnkante",
+   "field": "svm",
+   "point": [
+    100.0,
+    10.0,
+    10.0
+   ],
+   "expected": 0.0,
+   "tol": 0.005,
+   "formula": "spannungsfrei (≤ 0,5 % von E·α·ΔT)",
+   "ref": 252.0
+  }
+ ],
+ "parts": 1,
+ "modus": "praezise",
+ "netz": {
+  "h_max": 5.0
+ }
+}

@@ -1,0 +1,35 @@
+{
+    "id": "LS8G_Rutschgrenze_Axiallast_Gleiten",
+    "title": "Lastschritte \u2013 Rutschgrenze mit Axiallast: Querlast 1 300 N \u00fcber \u03bc\u00b7F_K (gleitet)",
+    "probes": [
+        {
+            "name": "Klemmkraft in der Fuge (Schritt 2)",
+            "field": "contact_force",
+            "contact": 2,
+            "point": [
+                0,
+                0,
+                20
+            ],
+            "schritt": 2,
+            "expected": 5879.120879120879,
+            "tol": 0.02,
+            "formula": "F_K = F_V \u2212 (1 \u2212 \u03a6)\u00b7F_A = 5 879 N"
+        },
+        {
+            "name": "Reibkraft in der Fuge (Schritt 2)",
+            "field": "friction_force",
+            "contact": 2,
+            "point": [
+                0,
+                0,
+                20
+            ],
+            "schritt": 2,
+            "expected": 1175.8241758241759,
+            "tol": 0.05,
+            "formula": "Gleiten: Reibkraft = \u03bc\u00b7F_K = 1 176 N"
+        }
+    ],
+    "parts": 3
+}

@@ -1,0 +1,53 @@
+{
+    "id": "P7_Biegebalken_plastisches_Gelenk",
+    "title": "Präzisionsmodus nichtlinear: Vier-Punkt-Biegung, plastisches Gelenk (M_pl), Viertelmodell",
+    "probes": [
+        {
+            "name": "Biegemoment in der Mitte, Schritt 2 (κ = 3·κ_F)",
+            "field": "reaction_moment",
+            "support": 0,
+            "dir": [
+                0,
+                1,
+                0
+            ],
+            "schritt": 2,
+            "expected": 115555.55555555556,
+            "tol": 0.03,
+            "formula": "M = M_F·3/2·(1 − (κ_F/κ)²/3), M_pl = σ_F·b·h²/4 (Viertel: b/2)"
+        },
+        {
+            "name": "Biegemoment in der Mitte, Schritt 3 (κ = 10·κ_F)",
+            "field": "reaction_moment",
+            "support": 0,
+            "dir": [
+                0,
+                1,
+                0
+            ],
+            "schritt": 3,
+            "expected": 119600.0,
+            "tol": 0.03,
+            "formula": "M = M_F·3/2·(1 − (κ_F/κ)²/3), M_pl = σ_F·b·h²/4 (Viertel: b/2)"
+        },
+        {
+            "name": "Grenze plastisches Gelenk: M(Schritt 3)/M_pl",
+            "field": "reaction_moment",
+            "support": 0,
+            "dir": [
+                0,
+                1,
+                0
+            ],
+            "schritt": 3,
+            "expected": 120000.0,
+            "tol": 0.03,
+            "formula": "M_pl = σ_F·b·h²/4 (κ → ∞; bei 10·κ_F 0,33 % darunter)"
+        }
+    ],
+    "parts": 1,
+    "modus": "praezise",
+    "netz": {
+        "h_max": 2.5
+    }
+}

@@ -1,0 +1,46 @@
+{
+    "id": "LS7_Waermedehnung_nach_Anziehen",
+    "title": "Lastschritte \u2013 Stahlschraube in Aluminiumh\u00fclse: Erw\u00e4rmung um 100 K nach dem Anziehen",
+    "probes": [
+        {
+            "name": "Schraubenkraft nach dem Anziehen (Schritt 1)",
+            "field": "bolt_force",
+            "point": [
+                0,
+                0,
+                20
+            ],
+            "schritt": 1,
+            "expected": 10000.0,
+            "tol": 0.02,
+            "formula": "kraftgesteuert: F_S = F_V (\u0394T wirkt erst in Schritt 2)"
+        },
+        {
+            "name": "Schraubenkraft nach der Erw\u00e4rmung (Schritt 2), mit Kopf-/Mutternnachgiebigkeit",
+            "field": "bolt_force",
+            "point": [
+                0,
+                0,
+                20
+            ],
+            "schritt": 2,
+            "expected": 16450.736915371042,
+            "tol": 0.05,
+            "formula": "\u0394F_S = (\u03b1_P \u2212 \u03b1_S)\u00b7\u0394T\u00b7L / (\u03b4_S + \u03b4_SK + \u03b4_P), \u03b4_SK = 2\u00b70,4\u00b7d/(E_S\u00b7A_N) nach VDI 2230 (Kopf + Mutter), \u0394F_S = 6451 N"
+        },
+        {
+            "name": "Schraubenkraft nach der Erw\u00e4rmung (Schritt 2), Kopf/Mutter starr",
+            "field": "bolt_force",
+            "point": [
+                0,
+                0,
+                20
+            ],
+            "schritt": 2,
+            "expected": 17080.077102236508,
+            "tol": 0.05,
+            "formula": "\u0394F_S = (\u03b1_P \u2212 \u03b1_S)\u00b7\u0394T\u00b7L / (\u03b4_S + \u03b4_P) = 7080 N (Kopf/Mutter starr; die FE-Rechnung enth\u00e4lt ihre Nachgiebigkeit, Doku 48 \u00a7 7.4)"
+        }
+    ],
+    "parts": 2
+}

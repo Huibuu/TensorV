@@ -1,0 +1,166 @@
+{
+    "projekt_format": 2,
+    "programm_version": "5.3.100",
+    "cad_path": "Schnapphaken_model.stp",
+    "material": {
+        "E": 2500.0,
+        "nu": 0.35,
+        "rho": 1.13,
+        "name": "PA6 (Richtwert)",
+        "Re": 50.0
+    },
+    "material_units": "MPa",
+    "units": {
+        "laenge": "mm",
+        "kraft": "N",
+        "spannung": "MPa",
+        "moment": "Nm"
+    },
+    "pitch": 0.1092679500579834,
+    "res_preset_index": 5,
+    "resolution": 200,
+    "voxel_count_target": null,
+    "cut_cells": true,
+    "zwischenschritte_rechnen": null,
+    "zwischenschritte_anzahl": null,
+    "gravity": {
+        "enabled": false,
+        "vector": [
+            "0",
+            "0",
+            "-9.81"
+        ]
+    },
+    "bcs": [
+        {
+            "type": "support",
+            "art": "fest",
+            "subtype": "Fest (XYZ gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_8.000_0.000_2.000_-1.000"
+            ],
+            "face_parts": [
+                0
+            ],
+            "key": "bc_1_PLANE_8.000_0.000_2.000_-1.000",
+            "display": "Wurzel des Hakens",
+            "torque_center": [
+                0.0,
+                2.0,
+                -1.0
+            ],
+            "active": true
+        },
+        {
+            "type": "displacement",
+            "art": "verschiebung_vektor",
+            "subtype": "Verschiebung Vektor (mm)",
+            "value": [
+                -3.0,
+                0.0,
+                0.0
+            ],
+            "hashes": [
+                "PLANE_8.000_20.854_2.000_3.200"
+            ],
+            "face_parts": [
+                1
+            ],
+            "key": "bc_2_PLANE_8.000_20.854_2.000_3.200",
+            "display": "Vektor [-3.0, 0.0, 0.0] mm",
+            "torque_center": [
+                20.853589838486,
+                2.0,
+                3.2
+            ],
+            "active": true
+        }
+    ],
+    "load_case_names": {},
+    "part_materials": {
+        "0": {
+            "E": 2500.0,
+            "nu": 0.35,
+            "rho": 1.13,
+            "name": "PA6 (Richtwert)",
+            "Re": 50.0
+        },
+        "1": {
+            "E": 210000.0,
+            "nu": 0.3,
+            "rho": 7.85,
+            "name": "Stahl",
+            "Re": 235.0
+        }
+    },
+    "part_colors": {},
+    "part_names": [
+        "Bauteil_1",
+        "Bauteil_2"
+    ],
+    "contacts": [
+        {
+            "part_a": 0,
+            "part_b": 1,
+            "type": "frictional",
+            "mu": 0.2,
+            "search": 5.0,
+            "close_gap": 0.001,
+            "faces_a": [
+                "PLANE_41.866_10.369_0.000_-0.937",
+                "PLANE_69.072_8.634_2.000_0.000",
+                "PLANE_41.866_10.369_4.000_-0.937",
+                "PLANE_8.000_20.000_2.000_-1.000",
+                "PLANE_4.000_17.268_2.000_0.500",
+                "PLANE_8.000_19.134_2.000_0.500",
+                "PLANE_4.000_17.768_2.000_1.000"
+            ],
+            "faces_b": [
+                "PLANE_11.200_19.854_2.000_1.800",
+                "PLANE_5.983_20.854_0.000_1.704",
+                "CYLINDER_1.257_19.912_2.000_0.259",
+                "PLANE_5.983_20.854_4.000_1.704",
+                "PLANE_6.400_20.854_2.000_0.200",
+                "CYLINDER_1.257_21.795_2.000_0.259",
+                "PLANE_11.200_21.854_2.000_1.800"
+            ]
+        }
+    ],
+    "geloeschte_kontakte": [],
+    "topologie_baugruppe": {},
+    "views": [],
+    "parallel_ansicht": false,
+    "grid_frame": {
+        "mode": "aus",
+        "R": [
+            [
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                1.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "face": null
+    },
+    "konvergenzstudien": [],
+    "pfade": [],
+    "praezise": {
+        "feinheit": "Mittel",
+        "aus_voxel": true,
+        "stufe": 3,
+        "fhg_max": 500000,
+        "grosse_verformung": true,
+        "inkremente": "schrittende",
+        "ein_schritt": false
+    }
+}

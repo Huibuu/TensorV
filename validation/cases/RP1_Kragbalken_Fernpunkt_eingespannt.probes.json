@@ -1,0 +1,69 @@
+{
+    "id": "RP1_Kragbalken_Fernpunkt_eingespannt",
+    "title": "Kragbalken eingespannt \u00fcber einen Fernpunkt au\u00dferhalb des Bauteils (alle sechs Richtungen gesperrt)",
+    "probes": [
+        {
+            "name": "Durchbiegung u_z am Ende",
+            "field": "uz",
+            "point": [
+                200,
+                0,
+                0
+            ],
+            "expected": -0.9598095238095238,
+            "tol": 0.03,
+            "formula": "w = F\u00b7L\u00b3/(3EI) + F\u00b7L/(\u03ba\u00b7G\u00b7A), \u03ba = 5/6 (Timoshenko)"
+        },
+        {
+            "name": "Biegespannung \u03c3xx oben bei L/2",
+            "field": "sxx",
+            "point": [
+                100,
+                0,
+                10
+            ],
+            "expected": 75.0,
+            "tol": 0.05,
+            "formula": "\u03c3 = M\u00b7c/I, M = F\u00b7L/2"
+        },
+        {
+            "name": "Biegespannung \u03c3xx unten bei L/2",
+            "field": "sxx",
+            "point": [
+                100,
+                0,
+                -10
+            ],
+            "expected": -75.0,
+            "tol": 0.05,
+            "formula": "\u03c3 = \u2212M\u00b7c/I"
+        },
+        {
+            "name": "Lagerkraft F_z am Fernpunkt",
+            "field": "reaction_force",
+            "support": 0,
+            "dir": [
+                0,
+                0,
+                1
+            ],
+            "expected": 1000.0,
+            "tol": 0.05,
+            "formula": "F = 1000 N (Gleichgewicht)"
+        },
+        {
+            "name": "Lagermoment M_y um den Fernpunkt (\u221250, 0, 0)",
+            "field": "reaction_moment",
+            "support": 0,
+            "dir": [
+                0,
+                1,
+                0
+            ],
+            "expected": -250000.0,
+            "tol": 0.05,
+            "formula": "M = \u2212F \u00b7 (L + 50 mm) (Reaktion auf den Balken, Hebelarm bis zum Fernpunkt)"
+        }
+    ],
+    "parts": 1
+}

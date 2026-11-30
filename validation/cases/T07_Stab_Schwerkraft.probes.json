@@ -1,0 +1,43 @@
+{
+    "id": "T07_Stab_Schwerkraft",
+    "title": "H\u00e4ngender Stab \u2013 Eigengewicht (Schwerkraft)",
+    "probes": [
+        {
+            "name": "\u03c3zz bei halber H\u00f6he",
+            "field": "szz",
+            "point": [
+                10,
+                10,
+                500
+            ],
+            "expected": 0.038504250000000004,
+            "tol": 0.03,
+            "formula": "\u03c3(z) = \u03c1\u00b7g\u00b7z"
+        },
+        {
+            "name": "\u03c3zz knapp unter der Aufh\u00e4ngung (z = 900)",
+            "field": "szz",
+            "point": [
+                10,
+                10,
+                900
+            ],
+            "expected": 0.06930765000000001,
+            "tol": 0.03,
+            "formula": "\u03c3(z) = \u03c1\u00b7g\u00b7z"
+        },
+        {
+            "name": "Absenkung des unteren Endes",
+            "field": "uz",
+            "point": [
+                10,
+                10,
+                0
+            ],
+            "expected": -0.00018335357142857146,
+            "tol": 0.03,
+            "formula": "w = \u03c1\u00b7g\u00b7L\u00b2/(2E)"
+        }
+    ],
+    "parts": 1
+}

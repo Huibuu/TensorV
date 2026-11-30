@@ -1,0 +1,31 @@
+{
+    "id": "K6_Reibung_Haften",
+    "title": "Kontakt mit Reibung \u2013 Haften (Querkraft unter der Haftgrenze)",
+    "probes": [
+        {
+            "name": "Kontakt-Normalkraft",
+            "field": "contact_force",
+            "point": [
+                5,
+                5,
+                10
+            ],
+            "expected": 10000.0,
+            "tol": 0.01,
+            "formula": "Gleichgewicht"
+        },
+        {
+            "name": "Reibkraft (Haften)",
+            "field": "friction_force",
+            "point": [
+                5,
+                5,
+                10
+            ],
+            "expected": 2000.0,
+            "tol": 0.03,
+            "formula": "Gleichgewicht: F_R = Querkraft < \u03bc\u00b7F_N = 6 000 N"
+        }
+    ],
+    "parts": 2
+}

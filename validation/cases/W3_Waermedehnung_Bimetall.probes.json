@@ -1,0 +1,19 @@
+{
+    "id": "W3_Waermedehnung_Bimetall",
+    "title": "W\u00e4rmedehnung \u2013 Bimetallstreifen Stahl/Aluminium, einseitig eingespannt (\u0394T 100 K)",
+    "probes": [
+        {
+            "name": "Durchbiegung u_z am freien Ende (Grenzfl\u00e4che)",
+            "field": "uz",
+            "point": [
+                80.0,
+                5,
+                2.0
+            ],
+            "expected": -1.2184615384615387,
+            "tol": 0.05,
+            "formula": "u = \u2212\u03ba L\u00b2/2, \u03ba nach Timoshenko (1925) = 3,8077\u00b710\u207b\u2074 1/mm (Biegung zur Seite des kleineren \u03b1)"
+        }
+    ],
+    "parts": 2
+}

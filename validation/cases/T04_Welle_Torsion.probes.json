@@ -1,0 +1,36 @@
+{
+    "id": "T04_Welle_Torsion",
+    "title": "Rundwelle \u2013 Drehmoment (Torsion)",
+    "probes": [
+        {
+            "name": "Von-Mises an der Oberfl\u00e4che (z = 100)",
+            "field": "svm",
+            "point": [
+                10.0,
+                0,
+                100
+            ],
+            "expected": 110.2657790843584,
+            "tol": 0.05,
+            "formula": "\u03c4 = T\u00b7r/J, \u03c3v = \u221a3\u00b7\u03c4"
+        },
+        {
+            "name": "Verdrehung: u_y(z=150) \u2212 u_y(z=50) bei r = 10",
+            "field": "uy_diff",
+            "point": [
+                10.0,
+                0,
+                150
+            ],
+            "point2": [
+                10.0,
+                0,
+                50
+            ],
+            "expected": 0.0788195908645577,
+            "tol": 0.03,
+            "formula": "\u0394\u03c6 = T\u00b7\u0394l/(G\u00b7J), u = r\u00b7\u0394\u03c6"
+        }
+    ],
+    "parts": 1
+}

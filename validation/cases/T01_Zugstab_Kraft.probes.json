@@ -1,0 +1,43 @@
+{
+    "id": "T01_Zugstab_Kraft",
+    "title": "Zugstab \u2013 Kraft normal (Normalkraft)",
+    "probes": [
+        {
+            "name": "\u03c3xx in Stabmitte",
+            "field": "sxx",
+            "point": [
+                50,
+                5,
+                5
+            ],
+            "expected": 100.0,
+            "tol": 0.03,
+            "formula": "\u03c3 = F / A = 10 000 / 100"
+        },
+        {
+            "name": "Verl\u00e4ngerung u_x am Ende",
+            "field": "ux",
+            "point": [
+                100,
+                5,
+                5
+            ],
+            "expected": 0.047619047619047616,
+            "tol": 0.03,
+            "formula": "\u0394l = F\u00b7l / (E\u00b7A)"
+        },
+        {
+            "name": "Querkontraktion u_y an y = 10",
+            "field": "uy",
+            "point": [
+                50,
+                10,
+                5
+            ],
+            "expected": -0.0014285714285714288,
+            "tol": 0.05,
+            "formula": "u_y = \u2212\u03bd\u00b7\u03c3/E \u00b7 b"
+        }
+    ],
+    "parts": 1
+}

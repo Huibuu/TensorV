@@ -1,0 +1,89 @@
+{
+  "cad_path": "H4_Rohr_Aussen_Eingespannt_schraeg.stp",
+  "material": {
+    "E": 210000.0,
+    "nu": 0.3,
+    "rho": 7.85
+  },
+  "material_units": "MPa",
+  "pitch": 1.0,
+  "res_preset_index": 2,
+  "resolution": 120,
+  "cut_cells": true,
+  "gravity": {
+    "enabled": false,
+    "vector": [
+      "0",
+      "0",
+      "-9.81"
+    ]
+  },
+  "bcs": [
+    {
+      "type": "support",
+      "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+      "value": "",
+      "hashes": [
+        "PLANE_200.000_-15.451_23.931_10.656"
+      ],
+      "key": "bc_0_PLANE_200.000_-15.451_23.931_10.656",
+      "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+      "torque_center": null
+    },
+    {
+      "type": "support",
+      "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+      "value": "",
+      "hashes": [
+        "PLANE_200.000_25.715_13.930_8.348"
+      ],
+      "key": "bc_1_PLANE_200.000_25.715_13.930_8.348",
+      "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+      "torque_center": null
+    },
+    {
+      "type": "support",
+      "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+      "value": "",
+      "hashes": [
+        "PLANE_942.478_6.776_26.481_6.114"
+      ],
+      "key": "bc_2_PLANE_942.478_6.776_26.481_6.114",
+      "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+      "torque_center": null
+    },
+    {
+      "type": "support",
+      "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+      "value": "",
+      "hashes": [
+        "PLANE_942.478_6.776_24.232_15.857"
+      ],
+      "key": "bc_3_PLANE_942.478_6.776_24.232_15.857",
+      "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+      "torque_center": null
+    },
+    {
+      "type": "support",
+      "subtype": "Fest (XYZ gesperrt)",
+      "value": "",
+      "hashes": [
+        "CYLINDER_628.319_9.677_36.692_13.603"
+      ],
+      "key": "bc_4_CYLINDER_628.319_9.677_36.692_13.603",
+      "display": "Fest (XYZ gesperrt)",
+      "torque_center": null
+    },
+    {
+      "type": "force",
+      "subtype": "Druck (MPa)",
+      "value": 100.0,
+      "hashes": [
+        "CYLINDER_314.159_4.838_17.784_9.237"
+      ],
+      "key": "bc_5_CYLINDER_314.159_4.838_17.784_9.237",
+      "display": "100.0 MPa",
+      "torque_center": null
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+    "id": "H3_Lochplatte_kleines_Loch",
+    "title": "H\u00e4rtefall: Lochplatte mit kleinem Loch (Kerbradius nur 4 Voxel)",
+    "probes": [
+        {
+            "name": "Kerbspannung \u03c3xx am Lochscheitel",
+            "field": "sxx",
+            "point": [
+                0,
+                0.5,
+                0.5
+            ],
+            "expected": 30.90311080808081,
+            "tol": 0.05,
+            "formula": "Heywood 2D: Kt,net = 2 + (1 \u2212 d/W)\u00b3, \u03c3max = Kt,net\u00b7\u03c30/(1 \u2212 d/W), \u00d7 1,03 (3D in Plattenmitte, t/r = 2)"
+        }
+    ],
+    "parts": 1
+}

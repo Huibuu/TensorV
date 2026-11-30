@@ -1,0 +1,70 @@
+{
+    "cad_path": "H6A_Kragbalken_schraeg_ausgerichtet.stp",
+    "material": {
+        "E": 210000.0,
+        "nu": 0.3,
+        "rho": 7.85
+    },
+    "material_units": "MPa",
+    "pitch": 1.0,
+    "res_preset_index": 2,
+    "resolution": 200,
+    "cut_cells": true,
+    "gravity": {
+        "enabled": false,
+        "vector": [
+            "0",
+            "0",
+            "-9.81"
+        ]
+    },
+    "bcs": [
+        {
+            "type": "support",
+            "subtype": "Fest (XYZ gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_400.000_-0.000_-0.000_-0.000"
+            ],
+            "key": "bc_0_PLANE_400.000_-0.000_-0.000_-0.000",
+            "display": "Fest (XYZ gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "force",
+            "subtype": "Kraft Vektor X,Y,Z (N)",
+            "value": [
+                -390.731128,
+                269.129573,
+                -880.283169
+            ],
+            "hashes": [
+                "PLANE_400.000_200.000_-0.000_-0.000"
+            ],
+            "key": "bc_1_PLANE_400.000_200.000_-0.000_-0.000",
+            "display": "Vektor [-390.731128, 269.129573, -880.283169] N",
+            "torque_center": null
+        }
+    ],
+    "grid_frame": {
+        "mode": "auto",
+        "R": [
+            [
+                0.903592586644427,
+                0.29461138872590154,
+                -0.3110057346645388
+            ],
+            [
+                -0.17564060632717565,
+                0.9169369675486708,
+                0.358297327580977
+            ],
+            [
+                0.39073112848895963,
+                -0.2691295732089723,
+                0.880283169243909
+            ]
+        ],
+        "face": null
+    }
+}

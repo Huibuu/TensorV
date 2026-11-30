@@ -1,0 +1,115 @@
+{
+    "id": "P11_Gummi_einfache_Scherung",
+    "title": "Präzisionsmodus Gummi: einfache Scherung (γ = 1) einer langen Schicht, Neo-Hooke, Mooney-Rivlin, Yeoh, Ogden",
+    "probes": [
+        {
+            "name": "Neo-Hooke: Schubspannung τ = σxy, γ = 0.5 (σxx − σyy = 0.3005)",
+            "field": "sxy",
+            "point": [
+                50.0,
+                2.5,
+                1.0
+            ],
+            "schritt": 1,
+            "expected": 0.601,
+            "tol": 0.02,
+            "formula": "σ = Σ σi·ni·niᵀ, B = F·Fᵀ, F = [[1, γ, 0], [0, 1, 0], [0, 0, 1]]"
+        },
+        {
+            "name": "Neo-Hooke: Schubspannung τ = σxy, γ = 1 (σxx − σyy = 1.202)",
+            "field": "sxy",
+            "point": [
+                50.0,
+                2.5,
+                1.0
+            ],
+            "schritt": 2,
+            "expected": 1.201999999999999,
+            "tol": 0.02,
+            "formula": "σ = Σ σi·ni·niᵀ, B = F·Fᵀ, F = [[1, γ, 0], [0, 1, 0], [0, 0, 1]]"
+        },
+        {
+            "name": "Mooney-Rivlin: Schubspannung τ = σxy, γ = 0.5 (σxx − σyy = 0.25)",
+            "field": "sxy",
+            "point": [
+                50.0,
+                2.5,
+                11.0
+            ],
+            "schritt": 1,
+            "expected": 0.49999999999999994,
+            "tol": 0.02,
+            "formula": "σ = Σ σi·ni·niᵀ, B = F·Fᵀ, F = [[1, γ, 0], [0, 1, 0], [0, 0, 1]]"
+        },
+        {
+            "name": "Mooney-Rivlin: Schubspannung τ = σxy, γ = 1 (σxx − σyy = 1)",
+            "field": "sxy",
+            "point": [
+                50.0,
+                2.5,
+                11.0
+            ],
+            "schritt": 2,
+            "expected": 0.9999999999999992,
+            "tol": 0.02,
+            "formula": "σ = Σ σi·ni·niᵀ, B = F·Fᵀ, F = [[1, γ, 0], [0, 1, 0], [0, 0, 1]]"
+        },
+        {
+            "name": "Yeoh: Schubspannung τ = σxy, γ = 0.5 (σxx − σyy = 0.2452)",
+            "field": "sxy",
+            "point": [
+                50.0,
+                2.5,
+                21.0
+            ],
+            "schritt": 1,
+            "expected": 0.49037500000000006,
+            "tol": 0.02,
+            "formula": "σ = Σ σi·ni·niᵀ, B = F·Fᵀ, F = [[1, γ, 0], [0, 1, 0], [0, 0, 1]]"
+        },
+        {
+            "name": "Yeoh: Schubspannung τ = σxy, γ = 1 (σxx − σyy = 0.932)",
+            "field": "sxy",
+            "point": [
+                50.0,
+                2.5,
+                21.0
+            ],
+            "schritt": 2,
+            "expected": 0.9319999999999994,
+            "tol": 0.02,
+            "formula": "σ = Σ σi·ni·niᵀ, B = F·Fᵀ, F = [[1, γ, 0], [0, 1, 0], [0, 0, 1]]"
+        },
+        {
+            "name": "Ogden N=3: Schubspannung τ = σxy, γ = 0.5 (σxx − σyy = 0.1517)",
+            "field": "sxy",
+            "point": [
+                50.0,
+                2.5,
+                31.0
+            ],
+            "schritt": 1,
+            "expected": 0.30347773034509185,
+            "tol": 0.02,
+            "formula": "σ = Σ σi·ni·niᵀ, B = F·Fᵀ, F = [[1, γ, 0], [0, 1, 0], [0, 0, 1]]"
+        },
+        {
+            "name": "Ogden N=3: Schubspannung τ = σxy, γ = 1 (σxx − σyy = 0.5707)",
+            "field": "sxy",
+            "point": [
+                50.0,
+                2.5,
+                31.0
+            ],
+            "schritt": 2,
+            "expected": 0.5707471903455538,
+            "tol": 0.02,
+            "formula": "σ = Σ σi·ni·niᵀ, B = F·Fᵀ, F = [[1, γ, 0], [0, 1, 0], [0, 0, 1]]"
+        }
+    ],
+    "parts": 4,
+    "modus": "praezise",
+    "netz": {
+        "h_max": 1.25
+    }
+}

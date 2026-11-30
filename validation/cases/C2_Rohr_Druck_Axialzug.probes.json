@@ -1,0 +1,55 @@
+{
+    "id": "C2_Rohr_Druck_Axialzug",
+    "title": "Kombiniert: dickwandiges Rohr mit Innendruck und Axialzug",
+    "probes": [
+        {
+            "name": "\u03c3\u03b8 innen (\u03c3xx bei x = 0)",
+            "field": "sxx",
+            "point": [
+                0,
+                20.0,
+                10
+            ],
+            "expected": 166.66666666666669,
+            "tol": 0.05,
+            "formula": "Lam\u00e9"
+        },
+        {
+            "name": "\u03c3z (\u03c3zz) innen",
+            "field": "szz",
+            "point": [
+                0,
+                20.0,
+                10
+            ],
+            "expected": 50.0,
+            "tol": 0.05,
+            "formula": "\u03c3z = F/A"
+        },
+        {
+            "name": "Von-Mises innen",
+            "field": "svm",
+            "point": [
+                0,
+                20.0,
+                10
+            ],
+            "expected": 231.54073315749676,
+            "tol": 0.05,
+            "formula": "\u03c3v aus \u03c3\u03b8, \u03c3r, \u03c3z"
+        },
+        {
+            "name": "Radialverschiebung innen (u_y)",
+            "field": "uy",
+            "point": [
+                0,
+                20.0,
+                10
+            ],
+            "expected": 0.017301587301587304,
+            "tol": 0.04,
+            "formula": "Lam\u00e9 + Querkontraktion \u2212\u03bd\u00b7\u03c3z\u00b7r/E"
+        }
+    ],
+    "parts": 1
+}

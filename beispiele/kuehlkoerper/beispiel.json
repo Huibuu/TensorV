@@ -1,0 +1,11 @@
+{
+  "name": "Kuehlkoerper",
+  "quelle": "Eigenes Beispiel TM7, umgebaut WG1 v5.3.62 (tests/beispiel_kuehlkoerper_bauen.py): Geometrie, Randbedingungen und Rechnung über die Oberfläche; Rapid und Exact gespeichert",
+  "kurz": "Aluminium-Kühlkörper mit 7 Rippen, Leistungsbaustein mit Kupferboden und 10 W Wärmequelle, angedrückt über Wärmeleitpaste, Konvektion: Temperatur, Wärmebilanz, Spannung (Rapid und Exact gespeichert)",
+  "t_max": 81.1,
+  "erwartet": [
+    {"name": "Wärmebilanz: abgeführte Leistung", "soll": 10.0, "einheit": "W", "stellen": 3, "formel": "stationär: abgeführt = zugeführt = 10 W", "ist": 10.0},
+    {"name": "Wärmeübergang an der Fuge (Wärmeleitpaste)", "soll": 0.9665, "einheit": "K", "stellen": 3, "formel": "ΔT = Q/(h_c·A), Q = 10 W − Luft am Baustein 7,5 W/(m²·K)·770 mm²·58 K = 9,665 W, A = 500 mm², h_c = 20 000 W/(m²·K)", "ist": 0.9685},
+    {"name": "Erwärmung Kühlkörper (Mittel der Konvektionsflächen)", "soll": 55.64, "einheit": "K", "stellen": 3, "formel": "ΔT = Q/Σ(h·A) = 9,665 W / (10 W/(m²·K)·15 647 mm² + 7,5 W/(m²·K)·2 300 mm²)", "ist": 55.72}
+  ]
+}

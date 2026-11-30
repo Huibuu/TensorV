@@ -1,0 +1,84 @@
+{
+ "cad_path": "P18_Schnapphaken.stp",
+ "material": {
+  "E": 2500.0,
+  "nu": 0.35,
+  "rho": 1.13,
+  "name": "PA6 (Richtwert)"
+ },
+ "material_units": "MPa",
+ "pitch": 1.0,
+ "res_preset_index": 2,
+ "resolution": 200,
+ "cut_cells": true,
+ "gravity": {
+  "enabled": false,
+  "vector": [
+   "0",
+   "0",
+   "-9.81"
+  ]
+ },
+ "bcs": [
+  {
+   "type": "support",
+   "art": "fest",
+   "subtype": "Fest (XYZ gesperrt)",
+   "value": "",
+   "hashes": [
+    "PLANE_8.000_0.000_2.000_-1.000"
+   ],
+   "key": "bc_0_PLANE_8.000_0.000_2.000_-1.000",
+   "display": "Wurzel des Hakens",
+   "torque_center": null
+  },
+  {
+   "type": "displacement",
+   "art": "verschiebung_vektor",
+   "subtype": "Verschiebung Vektor (mm)",
+   "value": [
+    -5.5,
+    0.0,
+    0.0
+   ],
+   "hashes": [
+    "PLANE_8.000_20.854_2.000_3.200"
+   ],
+   "key": "bc_1_PLANE_8.000_20.854_2.000_3.200",
+   "display": "Gegenstück einschieben",
+   "torque_center": null,
+   "schritte": {
+    "1": 0.10909090909090909,
+    "2": 0.5454545454545454,
+    "3": 1.0
+   }
+  }
+ ],
+ "contacts": [
+  {
+   "part_a": 0,
+   "part_b": 1,
+   "type": "frictional",
+   "mu": 0.2,
+   "search": 5.0,
+   "close_gap": 0.001
+  }
+ ],
+ "part_materials": {
+  "0": {
+   "E": 2500.0,
+   "nu": 0.35,
+   "rho": 1.13,
+   "name": "PA6 (Richtwert)"
+  },
+  "1": {
+   "E": 210000.0,
+   "nu": 0.3,
+   "rho": 7.85,
+   "name": "Stahl"
+  }
+ },
+ "praezise": {
+  "grosse_verformung": true
+ }
+}

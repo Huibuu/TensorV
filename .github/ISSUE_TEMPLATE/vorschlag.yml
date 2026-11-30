@@ -1,0 +1,32 @@
+name: Vorschlag
+description: Eine Idee oder Verbesserung für TensorV.
+title: "[Vorschlag] "
+labels: ["vorschlag"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Vorschläge sind willkommen. Der Inhaber schaut sie sich an; ob und wann etwas umgesetzt wird, entscheidet er.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Was möchten Sie erreichen?
+      description: Beschreiben Sie die Aufgabe aus Anwendersicht, nicht die Lösung.
+    validations:
+      required: true
+  - type: textarea
+    id: idee
+    attributes:
+      label: Ihr Vorschlag
+      description: Wie könnte das im Programm aussehen oder funktionieren?
+  - type: textarea
+    id: beispiel
+    attributes:
+      label: Beispiel
+      description: Ein Anwendungsfall oder ein Bild. Bitte keine vertraulichen Daten.
+  - type: checkboxes
+    id: selbst
+    attributes:
+      label: Mitarbeit
+      options:
+        - label: Ich möchte den Vorschlag selbst umsetzen (eigene Kopie, danach Pull Request, siehe ENTWICKELN.md).

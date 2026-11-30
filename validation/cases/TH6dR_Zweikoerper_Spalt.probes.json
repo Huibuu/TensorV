@@ -1,0 +1,96 @@
+{
+ "id": "TH6dR_Zweikoerper_Spalt",
+ "title": "Rapid-Modus Wärme: zwei Stahlblöcke 50 mm mit Spalt 0,05 mm, Kontakt reibungsfrei mit Wärmeübergang h_c 500 W/(m²·K) – Spalt bis Suchabstand überbrückt, Fuge 75/25 °C wie ohne Spalt (Doku 60 V3, § 7)",
+ "probes": [
+  {
+   "name": "T bei x = 25 (Block A)",
+   "field": "temp",
+   "point": [
+    25.0,
+    5.0,
+    5.0
+   ],
+   "expected": 87.5,
+   "tol": 0.01,
+   "formula": "T(x) = 100 − q·x/λ"
+  },
+  {
+   "name": "T bei x = 75,05 (Block B)",
+   "field": "temp",
+   "point": [
+    75.05,
+    5.0,
+    5.0
+   ],
+   "expected": 12.5,
+   "tol": 0.01,
+   "formula": "T = q·(2L − x′)/λ"
+  },
+  {
+   "name": "Fugentemperatur Seite A",
+   "field": "fuge_ta",
+   "point": [
+    50.0,
+    5,
+    5
+   ],
+   "expected": 75.0,
+   "tol": 0.01,
+   "formula": "T_A = 75 °C",
+   "fuge": 0
+  },
+  {
+   "name": "Fugentemperatur Seite B",
+   "field": "fuge_tb",
+   "point": [
+    50.0,
+    5,
+    5
+   ],
+   "expected": 25.0,
+   "tol": 0.01,
+   "formula": "T_B = 25 °C",
+   "fuge": 0
+  },
+  {
+   "name": "Sprung an der Fuge",
+   "field": "fuge_sprung",
+   "point": [
+    50.0,
+    5,
+    5
+   ],
+   "expected": 50.0,
+   "tol": 0.01,
+   "formula": "ΔT_Fuge = q/h_c = 50 K",
+   "fuge": 0
+  },
+  {
+   "name": "Wärmestrom über die Fuge",
+   "field": "fuge_watt",
+   "point": [
+    50.0,
+    5,
+    5
+   ],
+   "expected": 2.5,
+   "tol": 0.01,
+   "formula": "Q = q·A = 2,5 W",
+   "fuge": 0
+  },
+  {
+   "name": "Wärmebilanz zugeführt = abgeführt",
+   "field": "bilanz",
+   "point": [
+    0,
+    5,
+    5
+   ],
+   "expected": 1.0,
+   "tol": 0.01,
+   "formula": "abgeführt/zugeführt = 1",
+   "ref": 1.0
+  }
+ ],
+ "parts": 2
+}

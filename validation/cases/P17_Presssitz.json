@@ -1,0 +1,108 @@
+{
+ "cad_path": "P17_Presssitz.stp",
+ "material": {
+  "E": 210000.0,
+  "nu": 0.3,
+  "rho": 7.85,
+  "name": "Stahl"
+ },
+ "material_units": "MPa",
+ "pitch": 1.0,
+ "res_preset_index": 2,
+ "resolution": 200,
+ "cut_cells": true,
+ "gravity": {
+  "enabled": false,
+  "vector": [
+   "0",
+   "0",
+   "-9.81"
+  ]
+ },
+ "bcs": [
+  {
+   "type": "support",
+   "art": "gleitend",
+   "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+   "value": "",
+   "hashes": [
+    "PLANE_200.200_-0.000_10.010_5.000"
+   ],
+   "key": "bc_0_PLANE_200.200_-0.000_10.010_5.000",
+   "display": "Symmetrie x Welle",
+   "torque_center": null
+  },
+  {
+   "type": "support",
+   "art": "gleitend",
+   "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+   "value": "",
+   "hashes": [
+    "PLANE_200.200_10.010_0.000_5.000"
+   ],
+   "key": "bc_1_PLANE_200.200_10.010_0.000_5.000",
+   "display": "Symmetrie y Welle",
+   "torque_center": null
+  },
+  {
+   "type": "support",
+   "art": "gleitend",
+   "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+   "value": "",
+   "hashes": [
+    "PLANE_314.788_8.497_8.497_10.000",
+    "PLANE_314.788_8.497_8.497_0.000"
+   ],
+   "key": "bc_2_PLANE_314.788_8.497_8.497_10.000",
+   "display": "Stirnflächen Welle (ebene Dehnung)",
+   "torque_center": null
+  },
+  {
+   "type": "support",
+   "art": "gleitend",
+   "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+   "value": "",
+   "hashes": [
+    "PLANE_200.000_-0.000_30.000_5.000"
+   ],
+   "key": "bc_3_PLANE_200.000_-0.000_30.000_5.000",
+   "display": "Symmetrie x Nabe",
+   "torque_center": null
+  },
+  {
+   "type": "support",
+   "art": "gleitend",
+   "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+   "value": "",
+   "hashes": [
+    "PLANE_200.000_30.000_0.000_5.000"
+   ],
+   "key": "bc_4_PLANE_200.000_30.000_0.000_5.000",
+   "display": "Symmetrie y Nabe",
+   "torque_center": null
+  },
+  {
+   "type": "support",
+   "art": "gleitend",
+   "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+   "value": "",
+   "hashes": [
+    "PLANE_942.478_19.806_19.806_10.000",
+    "PLANE_942.478_19.806_19.806_0.000"
+   ],
+   "key": "bc_5_PLANE_942.478_19.806_19.806_10.000",
+   "display": "Stirnflächen Nabe (ebene Dehnung)",
+   "torque_center": null
+  }
+ ],
+ "contacts": [
+  {
+   "part_a": 0,
+   "part_b": 1,
+   "type": "frictional",
+   "mu": 0.2,
+   "search": 0.1,
+   "close_gap": 0.001
+  }
+ ]
+}

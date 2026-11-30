@@ -1,0 +1,35 @@
+{
+    "id": "LS5_Rutschgrenze_Gleiten",
+    "title": "Lastschritte \u2013 \u00dcberlappsto\u00df \u00fcber der Rutschgrenze (Querlast 1,2\u00b7\u03bc\u00b7F_V, Gleiten)",
+    "probes": [
+        {
+            "name": "Klemmkraft in der Fuge (Schritt 2)",
+            "field": "contact_force",
+            "contact": 2,
+            "point": [
+                0,
+                0,
+                8
+            ],
+            "schritt": 2,
+            "expected": 10000.0,
+            "tol": 0.02,
+            "formula": "F_K = F_V"
+        },
+        {
+            "name": "Reibkraft in der Fuge (Schritt 2)",
+            "field": "friction_force",
+            "contact": 2,
+            "point": [
+                0,
+                0,
+                8
+            ],
+            "schritt": 2,
+            "expected": 2000.0,
+            "tol": 0.05,
+            "formula": "Gleiten: Reibkraft = \u03bc\u00b7F_K = 2 000 N (die Schraube tr\u00e4gt den Rest, 400 N)"
+        }
+    ],
+    "parts": 3
+}

@@ -1,0 +1,147 @@
+{
+  "id": "P32_RP2_Balken_Fernpunkt_Gelenkachse",
+  "title": "Exact-Modus: Balken mit Fernpunkt, nur Drehung um y frei (RP2), Tet10 – Kreuzprüfung zum Voxelfall RP2_Balken_Fernpunkt_Gelenkachse",
+  "probes": [
+    {
+      "name": "Durchbiegung u_z bei x = 40 (Schwerachse)",
+      "field": "uz",
+      "point": [
+        40.0,
+        5.0,
+        5.0
+      ],
+      "expected": -0.16429810859300564,
+      "tol": 0.05,
+      "formula": "Timoshenko (κ = 5/6): w = w_Biegung + w_Schub, Gelenkkraft R aus w(L) = 0"
+    },
+    {
+      "name": "Durchbiegung u_z bei x = 84.3 (Schwerachse)",
+      "field": "uz",
+      "point": [
+        84.3,
+        5.0,
+        5.0
+      ],
+      "expected": -0.43094146158409785,
+      "tol": 0.05,
+      "formula": "Timoshenko (κ = 5/6): w = w_Biegung + w_Schub, Gelenkkraft R aus w(L) = 0"
+    },
+    {
+      "name": "Durchbiegung u_z bei x = 120 (Schwerachse)",
+      "field": "uz",
+      "point": [
+        120.0,
+        5.0,
+        5.0
+      ],
+      "expected": -0.5020912854219995,
+      "tol": 0.05,
+      "formula": "Timoshenko (κ = 5/6): w = w_Biegung + w_Schub, Gelenkkraft R aus w(L) = 0"
+    },
+    {
+      "name": "Durchbiegung u_z bei x = 160 (Schwerachse)",
+      "field": "uz",
+      "point": [
+        160.0,
+        5.0,
+        5.0
+      ],
+      "expected": -0.34679937398263977,
+      "tol": 0.05,
+      "formula": "Timoshenko (κ = 5/6): w = w_Biegung + w_Schub, Gelenkkraft R aus w(L) = 0"
+    },
+    {
+      "name": "Lagerkraft F_z am Fernpunkt",
+      "field": "reaction_force",
+      "support": 1,
+      "dir": [
+        0,
+        0,
+        1
+      ],
+      "expected": 750.4865512251109,
+      "tol": 0.05,
+      "formula": "F = 3 q L / 8 · (κGAL² + 4EI)/(κGAL² + 3EI)"
+    },
+    {
+      "name": "Einspannkraft F_z",
+      "field": "reaction_force",
+      "support": 0,
+      "dir": [
+        0,
+        0,
+        1
+      ],
+      "expected": 1249.5134487748892,
+      "tol": 0.05,
+      "formula": "F = q L − R"
+    },
+    {
+      "name": "Einspannmoment M_y",
+      "field": "reaction_moment",
+      "support": 0,
+      "dir": [
+        0,
+        1,
+        0
+      ],
+      "expected": -49902.68975497782,
+      "tol": 0.05,
+      "formula": "M = q L²/2 − R L (Reaktion auf den Balken, um den Flächenschwerpunkt)"
+    },
+    {
+      "name": "Moment M_y am Fernpunkt = 0 (freie Drehung, bezogen auf q L²/8)",
+      "field": "reaction_moment",
+      "support": 1,
+      "dir": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.0,
+      "ref": 50000.0,
+      "tol": 0.01,
+      "formula": "M(L) = 0"
+    },
+    {
+      "name": "Biegespannung σxx unten bei x = 60",
+      "field": "sxx",
+      "point": [
+        60.0,
+        5.0,
+        0.0
+      ],
+      "expected": 42.40870302909322,
+      "tol": 0.05,
+      "formula": "σ = M(x)·c/I, M(x) = R·(L − x) − q (L − x)²/2"
+    },
+    {
+      "name": "Biegespannung σxx unten bei x = 120",
+      "field": "sxx",
+      "point": [
+        120.0,
+        5.0,
+        0.0
+      ],
+      "expected": 168.2335445880532,
+      "tol": 0.05,
+      "formula": "σ = M(x)·c/I, M(x) = R·(L − x) − q (L − x)²/2"
+    },
+    {
+      "name": "Biegespannung σxx unten bei x = 180",
+      "field": "sxx",
+      "point": [
+        180.0,
+        5.0,
+        0.0
+      ],
+      "expected": 78.05838614701331,
+      "tol": 0.05,
+      "formula": "σ = M(x)·c/I, M(x) = R·(L − x) − q (L − x)²/2"
+    }
+  ],
+  "parts": 1,
+  "modus": "praezise",
+  "vergleich": "RP2_Balken_Fernpunkt_Gelenkachse",
+  "netz": {}
+}

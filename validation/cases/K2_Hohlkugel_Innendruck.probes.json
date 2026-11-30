@@ -1,0 +1,79 @@
+{
+    "id": "K2_Hohlkugel_Innendruck",
+    "title": "Komplex: dickwandige Hohlkugel unter Innendruck",
+    "probes": [
+        {
+            "name": "Von-Mises innen (Raumdiagonale)",
+            "field": "svm",
+            "point": [
+                11.547005383792516,
+                11.547005383792516,
+                11.547005383792516
+            ],
+            "expected": 171.42857142857144,
+            "tol": 0.05,
+            "formula": "\u03c3v = \u03c3t \u2212 \u03c3r, \u03c3t(r_i) = p\u00b7(r_a\u00b3 + 2r_i\u00b3)/(2(r_a\u00b3 \u2212 r_i\u00b3)), \u03c3r = \u2212p"
+        },
+        {
+            "name": "Von-Mises au\u00dfen (Raumdiagonale)",
+            "field": "svm",
+            "point": [
+                23.094010767585033,
+                23.094010767585033,
+                23.094010767585033
+            ],
+            "expected": 21.428571428571427,
+            "tol": 0.05,
+            "formula": "\u03c3v(r_a) = \u03c3t(r_a) = 3\u00b7p\u00b7r_i\u00b3/(2(r_a\u00b3 \u2212 r_i\u00b3))"
+        },
+        {
+            "name": "Tangentialspannung innen (\u03c3yy auf der x-Achse)",
+            "field": "syy",
+            "point": [
+                20.0,
+                0,
+                0
+            ],
+            "expected": 71.42857142857143,
+            "tol": 0.05,
+            "formula": "\u03c3t(r_i) = p\u00b7(r_a\u00b3 + 2r_i\u00b3)/(2(r_a\u00b3 \u2212 r_i\u00b3))"
+        },
+        {
+            "name": "Radialspannung innen (\u03c3xx auf der x-Achse) \u00b9",
+            "field": "sxx",
+            "point": [
+                20.0,
+                0,
+                0
+            ],
+            "expected": -100.0,
+            "tol": 0.05,
+            "formula": "\u03c3r(r_i) = \u2212p"
+        },
+        {
+            "name": "Radialverschiebung innen (u_x auf der x-Achse)",
+            "field": "ux",
+            "point": [
+                20.0,
+                0,
+                0
+            ],
+            "expected": 0.00761904761904762,
+            "tol": 0.03,
+            "formula": "u = p\u00b7r_i/(E(r_a\u00b3 \u2212 r_i\u00b3))\u00b7[(1\u22122\u03bd)r_i\u00b3 + (1+\u03bd)r_a\u00b3/2]"
+        },
+        {
+            "name": "Radialverschiebung innen, Diagonale (u_x = u/\u221a3)",
+            "field": "ux",
+            "point": [
+                11.547005383792516,
+                11.547005383792516,
+                11.547005383792516
+            ],
+            "expected": 0.004398859193825721,
+            "tol": 0.03,
+            "formula": "u_x = u(r_i)/\u221a3"
+        }
+    ],
+    "parts": 1
+}

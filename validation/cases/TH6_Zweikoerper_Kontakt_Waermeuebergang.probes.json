@@ -1,0 +1,100 @@
+{
+ "id": "TH6_Zweikoerper_Kontakt_Waermeuebergang",
+ "title": "Exact-Modus Wärme: zwei Stahlblöcke 50 mm, Kontakt reibungsfrei mit Wärmeübergang h_c 500 W/(m²·K), 100 °C / 0 °C an den Enden – Fuge 75/25 °C (Doku 60 V3)",
+ "probes": [
+  {
+   "name": "T bei x = 25 (Block A)",
+   "field": "temp",
+   "point": [
+    25.0,
+    5.0,
+    5.0
+   ],
+   "expected": 87.5,
+   "tol": 0.01,
+   "formula": "T(x) = 100 − q·x/λ"
+  },
+  {
+   "name": "T bei x = 75 (Block B)",
+   "field": "temp",
+   "point": [
+    75.0,
+    5.0,
+    5.0
+   ],
+   "expected": 12.5,
+   "tol": 0.01,
+   "formula": "T(x) = q·(2L − x)/λ"
+  },
+  {
+   "name": "Fugentemperatur Seite A",
+   "field": "fuge_ta",
+   "fuge": 0,
+   "point": [
+    50.0,
+    5.0,
+    5.0
+   ],
+   "expected": 75.0,
+   "tol": 0.01,
+   "formula": "T_A = 100 − q·L/λ = 75 °C"
+  },
+  {
+   "name": "Fugentemperatur Seite B",
+   "field": "fuge_tb",
+   "fuge": 0,
+   "point": [
+    50.0,
+    5.0,
+    5.0
+   ],
+   "expected": 25.0,
+   "tol": 0.01,
+   "formula": "T_B = q·L/λ = 25 °C"
+  },
+  {
+   "name": "Sprung an der Fuge",
+   "field": "fuge_sprung",
+   "fuge": 0,
+   "point": [
+    50.0,
+    5.0,
+    5.0
+   ],
+   "expected": 50.0,
+   "tol": 0.01,
+   "formula": "ΔT_Fuge = q/h_c = 50 K"
+  },
+  {
+   "name": "Wärmestrom über die Fuge",
+   "field": "fuge_watt",
+   "fuge": 0,
+   "point": [
+    50.0,
+    5.0,
+    5.0
+   ],
+   "expected": 2.5,
+   "tol": 0.01,
+   "formula": "Q = q·A = 25 kW/m² · 100 mm² = 2,5 W"
+  },
+  {
+   "name": "Wärmebilanz zugeführt = abgeführt",
+   "field": "bilanz",
+   "point": [
+    0,
+    5,
+    5
+   ],
+   "expected": 1.0,
+   "ref": 1.0,
+   "tol": 0.01,
+   "formula": "abgeführt/zugeführt = 1 (stationär)"
+  }
+ ],
+ "parts": 2,
+ "modus": "praezise",
+ "netz": {
+  "h_max": 5.0
+ }
+}

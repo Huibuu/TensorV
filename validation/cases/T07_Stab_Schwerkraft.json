@@ -1,0 +1,56 @@
+{
+    "cad_path": "T07_Stab_Schwerkraft.stp",
+    "material": {
+        "E": 210000.0,
+        "nu": 0.3,
+        "rho": 7.85
+    },
+    "material_units": "MPa",
+    "pitch": 1.0,
+    "res_preset_index": 2,
+    "resolution": 500,
+    "cut_cells": true,
+    "gravity": {
+        "enabled": true,
+        "vector": [
+            "0.0",
+            "0.0",
+            "-9.81"
+        ]
+    },
+    "bcs": [
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_400.000_10.000_10.000_1000.000"
+            ],
+            "key": "bc_0_PLANE_400.000_10.000_10.000_1000.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_20000.000_0.000_10.000_500.000"
+            ],
+            "key": "bc_1_PLANE_20000.000_0.000_10.000_500.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_20000.000_10.000_0.000_500.000"
+            ],
+            "key": "bc_2_PLANE_20000.000_10.000_0.000_500.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        }
+    ]
+}

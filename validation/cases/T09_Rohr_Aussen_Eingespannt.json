@@ -1,0 +1,89 @@
+{
+    "cad_path": "T09_Rohr_Aussen_Eingespannt.stp",
+    "material": {
+        "E": 210000.0,
+        "nu": 0.3,
+        "rho": 7.85
+    },
+    "material_units": "MPa",
+    "pitch": 1.0,
+    "res_preset_index": 2,
+    "resolution": 120,
+    "cut_cells": true,
+    "gravity": {
+        "enabled": false,
+        "vector": [
+            "0",
+            "0",
+            "-9.81"
+        ]
+    },
+    "bcs": [
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_200.000_-0.000_30.000_5.000"
+            ],
+            "key": "bc_0_PLANE_200.000_-0.000_30.000_5.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_200.000_30.000_0.000_5.000"
+            ],
+            "key": "bc_1_PLANE_200.000_30.000_0.000_5.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_942.478_19.806_19.806_0.000"
+            ],
+            "key": "bc_2_PLANE_942.478_19.806_19.806_0.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_942.478_19.806_19.806_10.000"
+            ],
+            "key": "bc_3_PLANE_942.478_19.806_19.806_10.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "subtype": "Fest (XYZ gesperrt)",
+            "value": "",
+            "hashes": [
+                "CYLINDER_628.319_28.284_28.284_5.000"
+            ],
+            "key": "bc_4_CYLINDER_628.319_28.284_28.284_5.000",
+            "display": "Fest (XYZ gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "force",
+            "subtype": "Druck (MPa)",
+            "value": 100.0,
+            "hashes": [
+                "CYLINDER_314.159_14.142_14.142_5.000"
+            ],
+            "key": "bc_5_CYLINDER_314.159_14.142_14.142_5.000",
+            "display": "100.0 MPa",
+            "torque_center": null
+        }
+    ]
+}

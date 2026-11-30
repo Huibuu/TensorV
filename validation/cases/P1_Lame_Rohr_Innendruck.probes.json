@@ -1,0 +1,70 @@
+{
+    "id": "P1_Lame_Rohr_Innendruck",
+    "title": "Pr\u00e4zisionsmodus: dickwandiges Rohr unter Innendruck (Lam\u00e9), Tet10",
+    "probes": [
+        {
+            "name": "Tangentialspannung \u03c3\u03b8 innen (= \u03c3xx bei x = 0)",
+            "field": "sxx",
+            "point": [
+                0,
+                20.0,
+                10
+            ],
+            "expected": 166.66666666666669,
+            "tol": 0.01,
+            "formula": "\u03c3\u03b8(r_i) = p\u00b7(r_a\u00b2 + r_i\u00b2)/(r_a\u00b2 \u2212 r_i\u00b2)"
+        },
+        {
+            "name": "Radialspannung \u03c3r innen (= \u03c3yy bei x = 0) \u00b9",
+            "field": "syy",
+            "point": [
+                0,
+                20.0,
+                10
+            ],
+            "expected": -100.0,
+            "tol": 0.01,
+            "formula": "\u03c3r(r_i) = \u2212p"
+        },
+        {
+            "name": "Tangentialspannung \u03c3\u03b8 au\u00dfen",
+            "field": "sxx",
+            "point": [
+                0,
+                40.0,
+                10
+            ],
+            "expected": 66.66666666666667,
+            "tol": 0.01,
+            "formula": "\u03c3\u03b8(r_a) = 2\u00b7p\u00b7r_i\u00b2/(r_a\u00b2 \u2212 r_i\u00b2)"
+        },
+        {
+            "name": "Von-Mises innen",
+            "field": "svm",
+            "point": [
+                0,
+                20.0,
+                10
+            ],
+            "expected": 233.33333333333334,
+            "tol": 0.01,
+            "formula": "\u221a(\u03c3\u03b8\u00b2 + \u03c3r\u00b2 \u2212 \u03c3\u03b8\u00b7\u03c3r), \u03c3z = 0 (offenes Rohr)"
+        },
+        {
+            "name": "Radialverschiebung innen (u_y bei x = 0)",
+            "field": "uy",
+            "point": [
+                0,
+                20.0,
+                10
+            ],
+            "expected": 0.018730158730158732,
+            "tol": 0.01,
+            "formula": "u = r_i\u00b7p\u00b7r_i\u00b2/(E(r_a\u00b2 \u2212 r_i\u00b2))\u00b7[(1\u2212\u03bd) + (1+\u03bd)\u00b7r_a\u00b2/r_i\u00b2] (ebener Spannungszustand)"
+        }
+    ],
+    "parts": 1,
+    "modus": "praezise",
+    "vergleich": "T03_Rohr_Innendruck",
+    "netz": {}
+}

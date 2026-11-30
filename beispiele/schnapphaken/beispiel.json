@@ -1,0 +1,9 @@
+{
+  "name": "Schnapphaken",
+  "quelle": "Eigenes Beispiel BS1 v5.3.92 (tests/beispiel_schnapphaken_bauen.py): Geometrie aus tests/erzeuge_faelle_pr6.py (build123d), Projekt wie der Prüffall P18, Weg auf 3 mm gesetzt; Rapid (36 s) und Exact (245 s, 25 Inkremente) gerechnet und gespeichert, RW1 v5.3.95; UB2 v5.3.101: Streckgrenzen PA6 50 / Stahl 235 MPa (Werkstoffliste) eingetragen, Kontaktflächen gewählt (keine Prüflisten-Warnung), Rapid und Exact neu gerechnet (tests/beispiel_schnapphaken_ub2.py); ein Rapid-Ergebnis wird nicht mit dem Projekt gespeichert, nur als Variante im Vergleichsfenster",
+  "kurz": "Schnapphaken aus Kunststoff (PA6) wird über ein Stahl-Gegenstück gedrückt (Weg 3 mm), Kontakt mit Reibung μ = 0,2: Reibkraft, Normalkraft, Kontaktdruck. Exact-Ergebnis ist gespeichert (Modus Exact wählen); Rapid zuerst mit „Rechnen“ (ca. 40 s). Bei 5 mm Weg rastet der Haken ein, dann ist der Kontakt am Ende offen.",
+  "erwartet": [
+    {"name": "Reibkraft / Normalkraft im Kontakt (Coulomb)", "soll": 0.2, "einheit": "", "stellen": 3, "formel": "Gleiten mit Reibung: F_R = μ·F_n, μ = 0,2", "ist": 0.1999, "ist_exact": 0.1992},
+    {"name": "Auslenkkraft an der Wurzel R_z (Rastfläche, 3 mm)", "soll": 3.219, "einheit": "N", "stellen": 3, "formel": "P = E·I·δ/(l²·(l/3 − μ·e/2)), PA6 E = 2500 MPa (Prüffall P18)", "ist": 3.276, "ist_exact": 3.149}
+  ]
+}

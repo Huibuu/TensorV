@@ -1,0 +1,131 @@
+{
+ "id": "P16_Rutschgrenze_Gleiten",
+ "title": "Präzisionsmodus Reibkontakt: Überlappstoß über der Rutschgrenze (Querlast 1,1 und 1,5·μ·F_V), Schraubenvorspannung",
+ "probes": [
+  {
+   "name": "Reibschub/Kontaktdruck ∫|τ|/∫p in der Fuge, F_Q = 1.1·μ·F_V (Schritt 2)",
+   "field": "friction_mu",
+   "contact": 2,
+   "point": [
+    0,
+    0,
+    8
+   ],
+   "schritt": 2,
+   "lastfall": 1,
+   "expected": 0.2,
+   "tol": 0.005,
+   "formula": "Gleiten: ∫|τ| dA = μ·∫p dA (Coulomb-Grenze überall erreicht, ±0,5 %)"
+  },
+  {
+   "name": "Reibkraft in der Fuge, F_Q = 1.1·μ·F_V (Schritt 2)",
+   "field": "friction_force",
+   "contact": 2,
+   "point": [
+    0,
+    0,
+    8
+   ],
+   "schritt": 2,
+   "lastfall": 1,
+   "expected": 2000.0,
+   "tol": 0.02,
+   "formula": "Gleiten: Reibkraft = μ·F_K ≈ μ·F_V = 0,2·10 000 N (Rutschgrenze)"
+  },
+  {
+   "name": "Klemmkraft in der Fuge, F_Q = 1.1·μ·F_V (Schritt 2)",
+   "field": "contact_force",
+   "contact": 2,
+   "point": [
+    0,
+    0,
+    8
+   ],
+   "schritt": 2,
+   "lastfall": 1,
+   "expected": 10000.0,
+   "tol": 0.02,
+   "formula": "F_K = F_V (Querlast ändert die Klemmkraft nicht)"
+  },
+  {
+   "name": "Schraubenkraft nach dem Anziehen (Schritt 1, Lastfall 1)",
+   "field": "bolt_force",
+   "point": [
+    0,
+    0,
+    8
+   ],
+   "schritt": 1,
+   "lastfall": 1,
+   "expected": 10000.0,
+   "tol": 0.02,
+   "formula": "kraftgesteuert: F_S = F_V"
+  },
+  {
+   "name": "Reibschub/Kontaktdruck ∫|τ|/∫p in der Fuge, F_Q = 1.5·μ·F_V (Schritt 2)",
+   "field": "friction_mu",
+   "contact": 2,
+   "point": [
+    0,
+    0,
+    8
+   ],
+   "schritt": 2,
+   "lastfall": 2,
+   "expected": 0.2,
+   "tol": 0.005,
+   "formula": "Gleiten: ∫|τ| dA = μ·∫p dA (Coulomb-Grenze überall erreicht, ±0,5 %)"
+  },
+  {
+   "name": "Reibkraft in der Fuge, F_Q = 1.5·μ·F_V (Schritt 2)",
+   "field": "friction_force",
+   "contact": 2,
+   "point": [
+    0,
+    0,
+    8
+   ],
+   "schritt": 2,
+   "lastfall": 2,
+   "expected": 2000.0,
+   "tol": 0.02,
+   "formula": "Gleiten: Reibkraft = μ·F_K ≈ μ·F_V = 0,2·10 000 N (Rutschgrenze)"
+  },
+  {
+   "name": "Klemmkraft in der Fuge, F_Q = 1.5·μ·F_V (Schritt 2)",
+   "field": "contact_force",
+   "contact": 2,
+   "point": [
+    0,
+    0,
+    8
+   ],
+   "schritt": 2,
+   "lastfall": 2,
+   "expected": 10000.0,
+   "tol": 0.02,
+   "formula": "F_K = F_V (Querlast ändert die Klemmkraft nicht)"
+  },
+  {
+   "name": "Schraubenkraft nach dem Anziehen (Schritt 1, Lastfall 2)",
+   "field": "bolt_force",
+   "point": [
+    0,
+    0,
+    8
+   ],
+   "schritt": 1,
+   "lastfall": 2,
+   "expected": 10000.0,
+   "tol": 0.02,
+   "formula": "kraftgesteuert: F_S = F_V"
+  }
+ ],
+ "parts": 3,
+ "modus": "praezise",
+ "netz": {
+  "h_max": 4.0,
+  "kontakt_h": 2.5
+ },
+ "vergleich": "LS5_Rutschgrenze_Gleiten"
+}

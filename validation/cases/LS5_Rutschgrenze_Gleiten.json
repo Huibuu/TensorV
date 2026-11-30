@@ -1,0 +1,90 @@
+{
+    "cad_path": "LS5_Rutschgrenze_Gleiten.stp",
+    "material": {
+        "E": 210000.0,
+        "nu": 0.3,
+        "rho": 7.85
+    },
+    "material_units": "MPa",
+    "pitch": 1.0,
+    "res_preset_index": 2,
+    "resolution": 160,
+    "cut_cells": true,
+    "gravity": {
+        "enabled": false,
+        "vector": [
+            "0",
+            "0",
+            "-9.81"
+        ]
+    },
+    "bcs": [
+        {
+            "type": "support",
+            "subtype": "Fest (XYZ gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_240.000_-40.000_0.000_4.000"
+            ],
+            "key": "bc_0_PLANE_240.000_-40.000_0.000_4.000",
+            "display": "Fest (XYZ gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "force",
+            "subtype": "Schraubenvorspannung (N)",
+            "value": 10000.0,
+            "hashes": [
+                "CYLINDER_402.124_-4.000_-0.000_8.000"
+            ],
+            "key": "bc_1_CYLINDER_402.124_-4.000_-0.000_8.000",
+            "display": "Schraubenvorspannung 10000.0 N",
+            "torque_center": null
+        },
+        {
+            "type": "force",
+            "subtype": "Kraft Vektor X,Y,Z (N)",
+            "value": [
+                2400.0,
+                0.0,
+                0.0
+            ],
+            "hashes": [
+                "PLANE_240.000_40.000_0.000_12.000"
+            ],
+            "key": "bc_2_PLANE_240.000_40.000_0.000_12.000",
+            "display": "Vektor [2400.0, 0.0, 0.0] N",
+            "torque_center": null,
+            "schritte": {
+                "1": 0.0,
+                "2": 1.0
+            }
+        }
+    ],
+    "contacts": [
+        {
+            "part_a": 0,
+            "part_b": 1,
+            "type": "bonded",
+            "mu": 0.2,
+            "search": 0.2,
+            "close_gap": 0.02
+        },
+        {
+            "part_a": 0,
+            "part_b": 2,
+            "type": "bonded",
+            "mu": 0.2,
+            "search": 0.2,
+            "close_gap": 0.02
+        },
+        {
+            "part_a": 1,
+            "part_b": 2,
+            "type": "frictional",
+            "mu": 0.2,
+            "search": 0.2,
+            "close_gap": 0.02
+        }
+    ]
+}

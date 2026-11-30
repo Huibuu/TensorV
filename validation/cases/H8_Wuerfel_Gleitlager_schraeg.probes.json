@@ -1,0 +1,167 @@
+{
+    "id": "H8_Wuerfel_Gleitlager_schraeg",
+    "title": "H\u00e4rtefall: W\u00fcrfel schr\u00e4g im Raum auf drei Gleitfl\u00e4chen (schr\u00e4ges Gleitlager)",
+    "probes": [
+        {
+            "name": "Von-Mises auf der schr\u00e4gen Gleitfl\u00e4che (Unterseite): Mittel \u00fcber 9 Punkte",
+            "field": "svm",
+            "points": [
+                [
+                    4.367712,
+                    7.26929,
+                    0.28375
+                ],
+                [
+                    3.665149,
+                    10.937038,
+                    1.716939
+                ],
+                [
+                    2.962587,
+                    14.604786,
+                    3.150128
+                ],
+                [
+                    7.982082,
+                    8.447736,
+                    -0.960273
+                ],
+                [
+                    7.27952,
+                    12.115484,
+                    0.472916
+                ],
+                [
+                    6.576957,
+                    15.783231,
+                    1.906105
+                ],
+                [
+                    11.596453,
+                    9.626181,
+                    -2.204296
+                ],
+                [
+                    10.89389,
+                    13.293929,
+                    -0.771107
+                ],
+                [
+                    10.191328,
+                    16.961677,
+                    0.662082
+                ]
+            ],
+            "stat": "mean",
+            "expected": 10.0,
+            "tol": 0.05,
+            "formula": "einachsiger Druck: \u03c3_vM = p"
+        },
+        {
+            "name": "Von-Mises auf der schr\u00e4gen Gleitfl\u00e4che (Unterseite): gr\u00f6\u00dfte Abweichung",
+            "field": "svm",
+            "points": [
+                [
+                    4.367712,
+                    7.26929,
+                    0.28375
+                ],
+                [
+                    3.665149,
+                    10.937038,
+                    1.716939
+                ],
+                [
+                    2.962587,
+                    14.604786,
+                    3.150128
+                ],
+                [
+                    7.982082,
+                    8.447736,
+                    -0.960273
+                ],
+                [
+                    7.27952,
+                    12.115484,
+                    0.472916
+                ],
+                [
+                    6.576957,
+                    15.783231,
+                    1.906105
+                ],
+                [
+                    11.596453,
+                    9.626181,
+                    -2.204296
+                ],
+                [
+                    10.89389,
+                    13.293929,
+                    -0.771107
+                ],
+                [
+                    10.191328,
+                    16.961677,
+                    0.662082
+                ]
+            ],
+            "stat": "maxabs",
+            "expected": 10.0,
+            "tol": 0.05,
+            "formula": "einachsiger Druck: \u03c3_vM = p"
+        },
+        {
+            "name": "Von-Mises im Inneren (Mitte): Mittel \u00fcber 3 Punkte",
+            "field": "svm",
+            "points": [
+                [
+                    9.233175,
+                    10.769836,
+                    4.874332
+                ],
+                [
+                    11.186831,
+                    9.424188,
+                    9.275748
+                ],
+                [
+                    13.140487,
+                    8.07854,
+                    13.677163
+                ]
+            ],
+            "stat": "mean",
+            "expected": 10.0,
+            "tol": 0.05,
+            "formula": "\u03c3_vM = p"
+        },
+        {
+            "name": "Von-Mises im Inneren (Mitte): gr\u00f6\u00dfte Abweichung",
+            "field": "svm",
+            "points": [
+                [
+                    9.233175,
+                    10.769836,
+                    4.874332
+                ],
+                [
+                    11.186831,
+                    9.424188,
+                    9.275748
+                ],
+                [
+                    13.140487,
+                    8.07854,
+                    13.677163
+                ]
+            ],
+            "stat": "maxabs",
+            "expected": 10.0,
+            "tol": 0.05,
+            "formula": "\u03c3_vM = p"
+        }
+    ],
+    "parts": 1
+}

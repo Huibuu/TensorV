@@ -1,0 +1,96 @@
+{
+    "cad_path": "T03_Rohr_Innendruck.stp",
+    "material": {
+        "E": 210000.0,
+        "nu": 0.3,
+        "rho": 7.85,
+        "Re": 300.0,
+        "verhalten": "elastisch_plastisch",
+        "kennlinie": [
+            [
+                300.0,
+                0.0
+            ]
+        ],
+        "quelle": "ideal-plastisch (Prüfwerkstoff)"
+    },
+    "material_units": "MPa",
+    "pitch": 1.0,
+    "res_preset_index": 2,
+    "resolution": 200,
+    "cut_cells": true,
+    "gravity": {
+        "enabled": false,
+        "vector": [
+            "0",
+            "0",
+            "-9.81"
+        ]
+    },
+    "bcs": [
+        {
+            "type": "support",
+            "art": "gleitend",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_400.000_-0.000_30.000_10.000"
+            ],
+            "key": "bc_0_PLANE_400.000_-0.000_30.000_10.000",
+            "display": "Symmetrie x",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "art": "gleitend",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_400.000_30.000_0.000_10.000"
+            ],
+            "key": "bc_1_PLANE_400.000_30.000_0.000_10.000",
+            "display": "Symmetrie y",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "art": "gleitend",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_942.478_19.806_19.806_0.000"
+            ],
+            "key": "bc_2_PLANE_942.478_19.806_19.806_0.000",
+            "display": "eben unten",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "art": "gleitend",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_942.478_19.806_19.806_20.000"
+            ],
+            "key": "bc_3_PLANE_942.478_19.806_19.806_20.000",
+            "display": "eben oben",
+            "torque_center": null
+        },
+        {
+            "type": "force",
+            "art": "druck",
+            "subtype": "Druck (MPa)",
+            "value": 216.23445641908808,
+            "hashes": [
+                "CYLINDER_628.319_14.142_14.142_10.000"
+            ],
+            "key": "bc_4_CYLINDER_628.319_14.142_14.142_10.000",
+            "display": "Innendruck 216.23 MPa",
+            "torque_center": null,
+            "schritte": {
+                "1": 0.4806035549335274,
+                "2": 1.0
+            }
+        }
+    ]
+}

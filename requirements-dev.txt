@@ -1,0 +1,6 @@
+-r requirements.txt
+# PySide6_Addons nur für die Tests (QtPdf in tests/test_bericht.py); das Programm lädt kein Modul daraus (LZ3, src/qt_lizenz.py)
+PySide6_Addons==6.11.2
+matplotlib==3.11.2
+pytest==9.1.1
+ruff==0.17.1

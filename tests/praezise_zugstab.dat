@@ -1,0 +1,36 @@
+
+                        S T E P       1
+
+
+                                INCREMENT     1
+
+
+ total force (fx,fy,fz) for set F0 and time  0.1000000E+01
+
+       -5.000000E+02 -3.904187E-12 -4.003367E-12
+
+ total force (fx,fy,fz) for set F2 and time  0.1000000E+01
+
+       -6.663502E-09  7.307379E-13 -5.131447E-10
+
+ total force (fx,fy,fz) for set F4 and time  0.1000000E+01
+
+       -6.663747E-09 -5.132952E-10  4.916140E-13
+
+                        S T E P       2
+
+
+                                INCREMENT     1
+
+
+ total force (fx,fy,fz) for set F0 and time  0.2000000E+01
+
+       -1.000000E+03  9.972716E-12  9.862292E-12
+
+ total force (fx,fy,fz) for set F2 and time  0.2000000E+01
+
+        1.665672E-08  1.458485E-12  1.283257E-09
+
+ total force (fx,fy,fz) for set F4 and time  0.2000000E+01
+
+        1.665871E-08  1.282840E-09  1.211870E-12

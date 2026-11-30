@@ -1,0 +1,88 @@
+{
+    "cad_path": "H8A_Wuerfel_Gleitlager_schraeg_ausgerichtet.stp",
+    "material": {
+        "E": 210000.0,
+        "nu": 0.3,
+        "rho": 7.85
+    },
+    "material_units": "MPa",
+    "pitch": 1.0,
+    "res_preset_index": 2,
+    "resolution": 60,
+    "cut_cells": true,
+    "gravity": {
+        "enabled": false,
+        "vector": [
+            "0",
+            "0",
+            "-9.81"
+        ]
+    },
+    "bcs": [
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_400.000_10.000_10.000_0.000"
+            ],
+            "key": "bc_0_PLANE_400.000_10.000_10.000_0.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_400.000_0.000_10.000_10.000"
+            ],
+            "key": "bc_1_PLANE_400.000_0.000_10.000_10.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_400.000_10.000_0.000_10.000"
+            ],
+            "key": "bc_2_PLANE_400.000_10.000_0.000_10.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "force",
+            "subtype": "Druck (MPa)",
+            "value": 10.0,
+            "hashes": [
+                "PLANE_400.000_10.000_10.000_20.000"
+            ],
+            "key": "bc_3_PLANE_400.000_10.000_10.000_20.000",
+            "display": "10.0 MPa",
+            "torque_center": null
+        }
+    ],
+    "grid_frame": {
+        "mode": "auto",
+        "R": [
+            [
+                0.903592586644427,
+                0.29461138872590154,
+                -0.3110057346645388
+            ],
+            [
+                -0.17564060632717568,
+                0.9169369675486708,
+                0.35829732758097693
+            ],
+            [
+                0.39073112848895963,
+                -0.26912957320897224,
+                0.880283169243909
+            ]
+        ],
+        "face": null
+    }
+}

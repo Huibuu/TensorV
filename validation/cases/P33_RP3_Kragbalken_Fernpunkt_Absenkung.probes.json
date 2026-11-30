@@ -1,0 +1,86 @@
+{
+  "id": "P33_RP3_Kragbalken_Fernpunkt_Absenkung",
+  "title": "Exact-Modus: Kragbalken mit vorgegebener Absenkung am Fernpunkt (RP3), Tet10 – Kreuzprüfung zum Voxelfall RP3_Kragbalken_Fernpunkt_Absenkung",
+  "probes": [
+    {
+      "name": "Absenkung u_z am Ende (vorgegeben)",
+      "field": "uz",
+      "point": [
+        200,
+        0,
+        0
+      ],
+      "expected": -1.0,
+      "tol": 0.03,
+      "formula": "u_z = w0 = −1 mm"
+    },
+    {
+      "name": "Lagerkraft F_z am Fernpunkt",
+      "field": "reaction_force",
+      "support": 1,
+      "dir": [
+        0,
+        0,
+        1
+      ],
+      "expected": -1041.8733875769,
+      "tol": 0.05,
+      "formula": "F = w0 / (L³/(3EI) + L/(κ·G·A)), κ = 5/6 (Timoshenko)"
+    },
+    {
+      "name": "Einspannkraft F_z",
+      "field": "reaction_force",
+      "support": 0,
+      "dir": [
+        0,
+        0,
+        1
+      ],
+      "expected": 1041.8733875769,
+      "tol": 0.05,
+      "formula": "Gleichgewicht: −F am Fernpunkt"
+    },
+    {
+      "name": "Moment M_y am Fernpunkt = 0 (Drehung frei, bezogen auf F·L)",
+      "field": "reaction_moment",
+      "support": 1,
+      "dir": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.0,
+      "ref": 208374.67751538003,
+      "tol": 0.01,
+      "formula": "M(L) = 0"
+    },
+    {
+      "name": "Biegespannung σxx oben bei L/2",
+      "field": "sxx",
+      "point": [
+        100,
+        0,
+        10
+      ],
+      "expected": 78.1405040682675,
+      "tol": 0.05,
+      "formula": "σ = M·c/I, M = F·L/2"
+    },
+    {
+      "name": "Biegespannung σxx unten bei L/2",
+      "field": "sxx",
+      "point": [
+        100,
+        0,
+        -10
+      ],
+      "expected": -78.1405040682675,
+      "tol": 0.05,
+      "formula": "σ = −M·c/I"
+    }
+  ],
+  "parts": 1,
+  "modus": "praezise",
+  "vergleich": "RP3_Kragbalken_Fernpunkt_Absenkung",
+  "netz": {}
+}

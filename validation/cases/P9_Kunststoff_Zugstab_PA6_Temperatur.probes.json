@@ -1,0 +1,96 @@
+{
+    "id": "P9_Kunststoff_Zugstab_PA6_Temperatur",
+    "title": "Präzisionsmodus nichtlinear: Kunststoff-Zugstab PA6 mit Kennlinie bei 23/80 °C (und 51,5 °C interpoliert), große Verformungen",
+    "probes": [
+        {
+            "name": "σxx bei 23 °C, Schritt 1 (ε_mech 0.0296, ε_pl 0.0079)",
+            "field": "sxx",
+            "point": [
+                50,
+                5,
+                5
+            ],
+            "lastfall": 1,
+            "schritt": 1,
+            "expected": 64.86910256754297,
+            "tol": 0.02,
+            "formula": "ε = σ/E(T) + ε_pl(σ, T), Datensatz bei T (materials.datensatz)"
+        },
+        {
+            "name": "σxx bei 23 °C, Schritt 2 (ε_mech 0.0583, ε_pl 0.0304)",
+            "field": "sxx",
+            "point": [
+                50,
+                5,
+                5
+            ],
+            "lastfall": 1,
+            "schritt": 2,
+            "expected": 83.6,
+            "tol": 0.02,
+            "formula": "ε = σ/E(T) + ε_pl(σ, T), Datensatz bei T (materials.datensatz)"
+        },
+        {
+            "name": "σxx bei 80 °C, Schritt 1 (ε_mech 0.0250, ε_pl 0.0036)",
+            "field": "sxx",
+            "point": [
+                50,
+                5,
+                5
+            ],
+            "lastfall": 2,
+            "schritt": 1,
+            "expected": 21.441844686247396,
+            "tol": 0.02,
+            "formula": "ε = σ/E(T) + ε_pl(σ, T), Datensatz bei T (materials.datensatz)"
+        },
+        {
+            "name": "σxx bei 80 °C, Schritt 2 (ε_mech 0.0537, ε_pl 0.0150)",
+            "field": "sxx",
+            "point": [
+                50,
+                5,
+                5
+            ],
+            "lastfall": 2,
+            "schritt": 2,
+            "expected": 38.67436353780468,
+            "tol": 0.02,
+            "formula": "ε = σ/E(T) + ε_pl(σ, T), Datensatz bei T (materials.datensatz)"
+        },
+        {
+            "name": "σxx bei 51.5 °C, Schritt 1 (ε_mech 0.0273, ε_pl 0.0060)",
+            "field": "sxx",
+            "point": [
+                50,
+                5,
+                5
+            ],
+            "lastfall": 3,
+            "schritt": 1,
+            "expected": 42.55194402658358,
+            "tol": 0.02,
+            "formula": "ε = σ/E(T) + ε_pl(σ, T), Datensatz bei T (materials.datensatz)"
+        },
+        {
+            "name": "σxx bei 51.5 °C, Schritt 2 (ε_mech 0.0560, ε_pl 0.0237)",
+            "field": "sxx",
+            "point": [
+                50,
+                5,
+                5
+            ],
+            "lastfall": 3,
+            "schritt": 2,
+            "expected": 64.60770276743737,
+            "tol": 0.02,
+            "formula": "ε = σ/E(T) + ε_pl(σ, T), Datensatz bei T (materials.datensatz)"
+        }
+    ],
+    "parts": 1,
+    "modus": "praezise",
+    "netz": {},
+    "optionen": {
+        "grosse_verformung": true
+    }
+}

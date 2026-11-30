@@ -1,0 +1,44 @@
+{
+    "id": "W2_Waermedehnung_Stab_gesperrt",
+    "title": "W\u00e4rmedehnung \u2013 beidseitig gesperrter Stab (\u0394T 100 K): \u03c3 = \u2212E\u00b7\u03b1\u00b7\u0394T",
+    "probes": [
+        {
+            "name": "\u03c3xx in Stabmitte",
+            "field": "sxx",
+            "point": [
+                50,
+                5,
+                5
+            ],
+            "expected": -252.00000000000003,
+            "tol": 0.02,
+            "formula": "\u03c3 = \u2212E\u00b7\u03b1\u00b7\u0394T = \u2212252 MPa (Druck)"
+        },
+        {
+            "name": "\u03c3xx nahe der Stirnfl\u00e4che",
+            "field": "sxx",
+            "point": [
+                10,
+                5,
+                5
+            ],
+            "expected": -252.00000000000003,
+            "tol": 0.02,
+            "formula": "\u03c3 = \u2212E\u00b7\u03b1\u00b7\u0394T"
+        },
+        {
+            "name": "Querspannung \u03c3yy (Sollwert 0, bezogen auf E\u00b7\u03b1\u00b7\u0394T)",
+            "field": "syy",
+            "point": [
+                50,
+                5,
+                5
+            ],
+            "expected": 0.0,
+            "ref": 252.00000000000003,
+            "tol": 0.005,
+            "formula": "Querdehnung frei: \u03c3yy = 0"
+        }
+    ],
+    "parts": 1
+}

@@ -1,0 +1,151 @@
+{
+    "id": "W4_Waermedehnung_Huelse_Bolzen",
+    "title": "W\u00e4rmedehnung \u2013 erw\u00e4rmter Bolzen in kalter H\u00fclse (reibungsfreier Kontakt, Lam\u00e9)",
+    "probes": [
+        {
+            "name": "\u03c3_r im Bolzen (= \u2212Fugendruck)",
+            "field": "sxx",
+            "point": [
+                3,
+                3,
+                5.0
+            ],
+            "expected": -135.00000000000003,
+            "tol": 0.05,
+            "formula": "p = E\u00b7\u03b1\u00b7\u0394T (c\u00b2\u2212b\u00b2) / (2 (1\u2212\u03bd) c\u00b2) = 135 MPa; im Bolzen hydrostatisch in der Ebene: \u03c3_r = \u03c3_\u03b8 = \u2212p"
+        },
+        {
+            "name": "\u03c3_z im Bolzen",
+            "field": "szz",
+            "point": [
+                3,
+                3,
+                5.0
+            ],
+            "expected": -333.00000000000006,
+            "tol": 0.05,
+            "formula": "\u03c3_z = \u03bd (\u03c3_r + \u03c3_\u03b8) \u2212 E\u00b7\u03b1\u00b7\u0394T = \u2212333 MPa (ebener Verzerrungszustand)"
+        },
+        {
+            "name": "\u03c3\u03b8 in der H\u00fclse innen (r = 10,5, 45\u00b0): Mittel \u00fcber 3 Punkte",
+            "field": "sproj",
+            "dir": [
+                -0.7071067811865476,
+                0.7071067811865476,
+                0.0
+            ],
+            "points": [
+                [
+                    7.4246212024587495,
+                    7.4246212024587495,
+                    3.0
+                ],
+                [
+                    7.4246212024587495,
+                    7.4246212024587495,
+                    5.0
+                ],
+                [
+                    7.4246212024587495,
+                    7.4246212024587495,
+                    7.0
+                ]
+            ],
+            "stat": "mean",
+            "expected": 208.26530612244906,
+            "tol": 0.05,
+            "formula": "Lam\u00e9: \u03c3\u03b8(r) = p b\u00b2/(c\u00b2\u2212b\u00b2) (1 + c\u00b2/r\u00b2)"
+        },
+        {
+            "name": "\u03c3\u03b8 in der H\u00fclse innen (r = 10,5, 45\u00b0): gr\u00f6\u00dfte Abweichung",
+            "field": "sproj",
+            "dir": [
+                -0.7071067811865476,
+                0.7071067811865476,
+                0.0
+            ],
+            "points": [
+                [
+                    7.4246212024587495,
+                    7.4246212024587495,
+                    3.0
+                ],
+                [
+                    7.4246212024587495,
+                    7.4246212024587495,
+                    5.0
+                ],
+                [
+                    7.4246212024587495,
+                    7.4246212024587495,
+                    7.0
+                ]
+            ],
+            "stat": "maxabs",
+            "expected": 208.26530612244906,
+            "tol": 0.05,
+            "formula": "Lam\u00e9: \u03c3\u03b8(r) = p b\u00b2/(c\u00b2\u2212b\u00b2) (1 + c\u00b2/r\u00b2)"
+        },
+        {
+            "name": "\u03c3\u03b8 in der H\u00fclse au\u00dfen (r = 19,5, 45\u00b0): Mittel \u00fcber 3 Punkte",
+            "field": "sproj",
+            "dir": [
+                -0.7071067811865476,
+                0.7071067811865476,
+                0.0
+            ],
+            "points": [
+                [
+                    13.788582233137678,
+                    13.788582233137678,
+                    3.0
+                ],
+                [
+                    13.788582233137678,
+                    13.788582233137678,
+                    5.0
+                ],
+                [
+                    13.788582233137678,
+                    13.788582233137678,
+                    7.0
+                ]
+            ],
+            "stat": "mean",
+            "expected": 92.33727810650889,
+            "tol": 0.05,
+            "formula": "Lam\u00e9: \u03c3\u03b8(r) = p b\u00b2/(c\u00b2\u2212b\u00b2) (1 + c\u00b2/r\u00b2)"
+        },
+        {
+            "name": "\u03c3\u03b8 in der H\u00fclse au\u00dfen (r = 19,5, 45\u00b0): gr\u00f6\u00dfte Abweichung",
+            "field": "sproj",
+            "dir": [
+                -0.7071067811865476,
+                0.7071067811865476,
+                0.0
+            ],
+            "points": [
+                [
+                    13.788582233137678,
+                    13.788582233137678,
+                    3.0
+                ],
+                [
+                    13.788582233137678,
+                    13.788582233137678,
+                    5.0
+                ],
+                [
+                    13.788582233137678,
+                    13.788582233137678,
+                    7.0
+                ]
+            ],
+            "stat": "maxabs",
+            "expected": 92.33727810650889,
+            "tol": 0.05,
+            "formula": "Lam\u00e9: \u03c3\u03b8(r) = p b\u00b2/(c\u00b2\u2212b\u00b2) (1 + c\u00b2/r\u00b2)"
+        }
+    ],
+    "parts": 2
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Kragbalken",
+  "quelle": "Validierungsfall T02_Kragbalken_KraftVektor (validation/cases/T02_Kragbalken_KraftVektor.json/.stp/.probes.json), Kopie ohne Änderung der Geometrie; cad_path angepasst",
+  "kurz": "Stahlbalken 200 x 20 x 20 mm, links fest eingespannt, am rechten Ende 1000 N nach unten (-z); E = 210000 MPa, nu = 0,3",
+  "erwartet": [
+    {
+      "name": "Durchbiegung am freien Ende (u_z bei x = 200 mm)",
+      "soll": -0.9598095238095238,
+      "einheit": "mm",
+      "stellen": 3,
+      "formel": "w = F·L³/(3·E·I) + F·L/(κ·G·A), κ = 5/6 (Timoshenko)",
+      "toleranz_prozent": 3.0,
+      "ist": -0.95298,
+      "abweichung_prozent": 0.71
+    },
+    {
+      "name": "Biegespannung σxx oben bei halber Länge",
+      "soll": 75.0,
+      "einheit": "MPa",
+      "stellen": 1,
+      "formel": "σ = M·c/I, M = F·L/2",
+      "toleranz_prozent": 5.0,
+      "ist": 74.99483,
+      "abweichung_prozent": -0.01
+    },
+    {
+      "name": "Biegespannung σxx unten bei halber Länge",
+      "soll": -75.0,
+      "einheit": "MPa",
+      "stellen": 1,
+      "formel": "σ = −M·c/I",
+      "toleranz_prozent": 5.0,
+      "ist": -74.99493,
+      "abweichung_prozent": 0.01
+    }
+  ],
+  "rechenzeit_s": 1.4,
+  "stand": "30.10.2026",
+  "aufloesung": 200
+}

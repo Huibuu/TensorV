@@ -1,0 +1,51 @@
+{
+    "id": "P13_Gummipuffer_Kraft_Weg",
+    "title": "Präzisionsmodus Gummi: verklebter Gummipuffer D 40 × H 20 (NR, Neo-Hooke), Stauchung bis 15 %, Kraft-Weg",
+    "probes": [
+        {
+            "name": "Kraft Puffer bei 5 % Stauchung (Viertelmodell; ganzer Puffer 4-fach)",
+            "field": "reaction_force",
+            "support": 2,
+            "dir": [
+                0,
+                0,
+                1
+            ],
+            "schritt": 1,
+            "expected": 92.645,
+            "tol": 0.03,
+            "formula": "Konvergenz in sich: Richardson-Extrapolation der Netzfolge (Doku 33 „PR5“)"
+        },
+        {
+            "name": "Kraft Puffer bei 10 % Stauchung (Viertelmodell; ganzer Puffer 4-fach)",
+            "field": "reaction_force",
+            "support": 2,
+            "dir": [
+                0,
+                0,
+                1
+            ],
+            "schritt": 2,
+            "expected": 195.9225,
+            "tol": 0.03,
+            "formula": "Konvergenz in sich: Richardson-Extrapolation der Netzfolge (Doku 33 „PR5“)"
+        },
+        {
+            "name": "Kraft Puffer bei 15 % Stauchung (Viertelmodell; ganzer Puffer 4-fach)",
+            "field": "reaction_force",
+            "support": 2,
+            "dir": [
+                0,
+                0,
+                1
+            ],
+            "schritt": 3,
+            "expected": 309.985,
+            "tol": 0.03,
+            "formula": "Konvergenz in sich: Richardson-Extrapolation der Netzfolge (Doku 33 „PR5“)"
+        }
+    ],
+    "parts": 1,
+    "modus": "praezise",
+    "netz": {}
+}

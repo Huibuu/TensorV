@@ -1,0 +1,279 @@
+{
+    "projekt_format": 2,
+    "programm_version": "5.3.61",
+    "cad_path": "Kuehlkoerper_model.stp",
+    "material": {
+        "E": 70000.0,
+        "nu": 0.34,
+        "rho": 2.7,
+        "Re": 160.0,
+        "alpha": 2.3e-05,
+        "lam": 190.0,
+        "c": 910.0,
+        "t_max": 150.0,
+        "name": "Aluminium (Standard)"
+    },
+    "material_units": "MPa",
+    "units": {
+        "laenge": "mm",
+        "kraft": "N",
+        "spannung": "MPa",
+        "moment": "Nm"
+    },
+    "pitch": 0.5,
+    "res_preset_index": 1,
+    "resolution": 140,
+    "voxel_count_target": null,
+    "cut_cells": true,
+    "stellungen_vm": "auto",
+    "gravity": {
+        "enabled": false,
+        "vector": [
+            "0",
+            "0",
+            "-9.81"
+        ]
+    },
+    "bcs": [
+        {
+            "type": "support",
+            "art": "zylinder",
+            "subtype": "Zylindrisch (radial/tangential/axial)",
+            "value": "",
+            "hashes": [
+                "CYLINDER_62.832_5.000_20.000_2.500"
+            ],
+            "face_parts": [
+                0
+            ],
+            "key": "bc_1_CYLINDER_62.832_5.000_20.000_2.500",
+            "display": "Zylindrisch (radial/tangential/axial)",
+            "torque_center": [
+                7.015748031496071,
+                19.99999999999999,
+                2.5
+            ],
+            "active": true,
+            "cyl_lock": [
+                "tangential",
+                "axial"
+            ]
+        },
+        {
+            "type": "thermal",
+            "art": "konvektion",
+            "subtype": "Konvektion (h, Umgebungstemperatur)",
+            "value": 0.01,
+            "hashes": [
+                "PLANE_200.000_0.000_20.000_2.500",
+                "PLANE_630.000_36.778_0.000_8.056",
+                "PLANE_547.434_7.000_20.000_5.000",
+                "PLANE_630.000_36.778_40.000_8.056",
+                "PLANE_800.000_14.000_20.000_15.000",
+                "PLANE_80.000_15.000_20.000_25.000",
+                "PLANE_800.000_16.000_20.000_15.000",
+                "PLANE_240.000_19.000_20.000_5.000",
+                "PLANE_800.000_22.000_20.000_15.000",
+                "PLANE_80.000_23.000_20.000_25.000",
+                "PLANE_800.000_24.000_20.000_15.000",
+                "PLANE_240.000_27.000_20.000_5.000",
+                "PLANE_800.000_30.000_20.000_15.000",
+                "PLANE_80.000_31.000_20.000_25.000",
+                "PLANE_800.000_32.000_20.000_15.000",
+                "PLANE_240.000_35.000_20.000_5.000",
+                "PLANE_800.000_38.000_20.000_15.000",
+                "PLANE_80.000_39.000_20.000_25.000",
+                "PLANE_800.000_40.000_20.000_15.000",
+                "PLANE_240.000_43.000_20.000_5.000",
+                "PLANE_800.000_46.000_20.000_15.000",
+                "PLANE_80.000_47.000_20.000_25.000",
+                "PLANE_800.000_48.000_20.000_15.000",
+                "PLANE_240.000_51.000_20.000_5.000",
+                "PLANE_800.000_54.000_20.000_15.000",
+                "PLANE_80.000_55.000_20.000_25.000",
+                "PLANE_800.000_56.000_20.000_15.000",
+                "PLANE_240.000_59.000_20.000_5.000",
+                "PLANE_800.000_62.000_20.000_15.000",
+                "PLANE_80.000_63.000_20.000_25.000",
+                "PLANE_800.000_64.000_20.000_15.000",
+                "PLANE_240.000_67.000_20.000_5.000",
+                "PLANE_200.000_70.000_20.000_2.500"
+            ],
+            "face_parts": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "key": "bc_2_PLANE_200.000_0.000_20.000_2.500",
+            "display": "h = 10 W/(m\u00b2\u00b7K), T\u221e = 23 \u00b0C",
+            "torque_center": [
+                17.610526315789482,
+                19.999999999999993,
+                7.842105263157895
+            ],
+            "active": true,
+            "t_umgebung": 23.0
+        },
+        {
+            "type": "support",
+            "art": "gleitend",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_60.000_22.500_20.000_-1.500"
+            ],
+            "face_parts": [
+                1
+            ],
+            "key": "bc_3_PLANE_60.000_22.500_20.000_-1.500",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": [
+                22.5,
+                20.0,
+                -1.5
+            ],
+            "active": true
+        },
+        {
+            "type": "support",
+            "art": "gleitend",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_75.000_35.000_10.000_-1.500"
+            ],
+            "face_parts": [
+                1
+            ],
+            "key": "bc_4_PLANE_75.000_35.000_10.000_-1.500",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": [
+                35.0,
+                10.0,
+                -1.5
+            ],
+            "active": true
+        }
+    ],
+    "waerme": {
+        "bezugstemperatur": 23.0,
+        "anfangstemperatur": {},
+        "quellen": {
+            "1": 10000.0
+        }
+    },
+    "load_case_names": {},
+    "part_materials": {
+        "0": {
+            "E": 70000.0,
+            "nu": 0.34,
+            "rho": 2.7,
+            "Re": 160.0,
+            "alpha": 2.3e-05,
+            "lam": 190.0,
+            "c": 910.0,
+            "t_max": 150.0,
+            "name": "Aluminium (Standard)"
+        },
+        "1": {
+            "E": 110000.0,
+            "nu": 0.34,
+            "rho": 8.96,
+            "Re": 60.0,
+            "alpha": 1.7e-05,
+            "lam": 390.0,
+            "c": 385.0,
+            "t_max": 200.0,
+            "name": "Kupfer"
+        }
+    },
+    "part_colors": {},
+    "part_names": [
+        "K\u00fchlk\u00f6rper",
+        "Leistungsbaustein"
+    ],
+    "contacts": [
+        {
+            "part_a": 1,
+            "part_b": 0,
+            "type": "no_separation",
+            "mu": 0.2,
+            "search": 0.5,
+            "close_gap": 0.02,
+            "faces_a": [
+                "PLANE_500.000_35.000_20.000_0.000"
+            ],
+            "faces_b": [
+                "PLANE_2787.434_35.126_20.000_0.000"
+            ],
+            "h_c": 20.0
+        }
+    ],
+    "geloeschte_kontakte": [],
+    "topologie_baugruppe": {},
+    "views": [],
+    "parallel_ansicht": false,
+    "grid_frame": {
+        "mode": "auto",
+        "R": [
+            [
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                1.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "face": null
+    },
+    "konvergenzstudien": [],
+    "pfade": [],
+    "praezise": {
+        "feinheit": "Mittel",
+        "aus_voxel": true,
+        "stufe": 3,
+        "fhg_max": 150000,
+        "grosse_verformung": false,
+        "inkremente": "schrittende",
+        "ein_schritt": false,
+        "threads": 3
+    }
+}

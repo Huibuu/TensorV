@@ -1,0 +1,44 @@
+{
+    "id": "W1_Waermedehnung_Wuerfel_frei",
+    "title": "W\u00e4rmedehnung \u2013 freier W\u00fcrfel (\u0394T 100 K): Dehnung ohne Spannung",
+    "probes": [
+        {
+            "name": "u_x an der freien Fl\u00e4che x = 20",
+            "field": "ux",
+            "point": [
+                20,
+                10,
+                10
+            ],
+            "expected": 0.024,
+            "tol": 0.01,
+            "formula": "u = \u03b1\u00b7\u0394T\u00b7x = 1,2\u00b710\u207b\u00b3 \u00b7 20 mm"
+        },
+        {
+            "name": "u_z an der freien Fl\u00e4che z = 20",
+            "field": "uz",
+            "point": [
+                10,
+                10,
+                20
+            ],
+            "expected": 0.024,
+            "tol": 0.01,
+            "formula": "u = \u03b1\u00b7\u0394T\u00b7z"
+        },
+        {
+            "name": "Von-Mises in der Mitte (Sollwert 0, bezogen auf E\u00b7\u03b1\u00b7\u0394T)",
+            "field": "svm",
+            "point": [
+                10,
+                10,
+                10
+            ],
+            "expected": 0.0,
+            "ref": 252.00000000000003,
+            "tol": 0.005,
+            "formula": "freie Dehnung: \u03c3 = 0 (Bezug E\u00b7\u03b1\u00b7\u0394T = 252 MPa)"
+        }
+    ],
+    "parts": 1
+}

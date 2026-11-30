@@ -1,0 +1,67 @@
+{
+  "cad_path": "H2_Hohlkugel_schraeg_Innendruck.stp",
+  "material": {
+    "E": 210000.0,
+    "nu": 0.3,
+    "rho": 7.85
+  },
+  "material_units": "MPa",
+  "pitch": 1.0,
+  "res_preset_index": 2,
+  "resolution": 160,
+  "cut_cells": true,
+  "gravity": {
+    "enabled": false,
+    "vector": [
+      "0",
+      "0",
+      "-9.81"
+    ]
+  },
+  "bcs": [
+    {
+      "type": "support",
+      "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+      "value": "",
+      "hashes": [
+        "PLANE_942.478_7.491_15.769_21.904"
+      ],
+      "key": "bc_0_PLANE_942.478_7.491_15.769_21.904",
+      "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+      "torque_center": null
+    },
+    {
+      "type": "support",
+      "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+      "value": "",
+      "hashes": [
+        "PLANE_942.478_26.796_0.883_8.110"
+      ],
+      "key": "bc_1_PLANE_942.478_26.796_0.883_8.110",
+      "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+      "torque_center": null
+    },
+    {
+      "type": "support",
+      "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+      "value": "",
+      "hashes": [
+        "PLANE_942.478_15.082_23.262_-3.995"
+      ],
+      "key": "bc_2_PLANE_942.478_15.082_23.262_-3.995",
+      "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+      "torque_center": null
+    },
+    {
+      "type": "force",
+      "subtype": "Druck (MPa)",
+      "value": 100.0,
+      "hashes": [
+        "SPHERE_628.319_14.471_9.385_10.125"
+      ],
+      "key": "bc_3_SPHERE_628.319_14.471_9.385_10.125",
+      "display": "100.0 MPa",
+      "torque_center": null
+    }
+  ]
+}

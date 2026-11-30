@@ -1,0 +1,49 @@
+{
+    "id": "K5_Reibung_Gleiten",
+    "title": "Kontakt mit Reibung \u2013 Gleiten (Coulomb)",
+    "probes": [
+        {
+            "name": "Kontakt-Normalkraft",
+            "field": "contact_force",
+            "point": [
+                5,
+                5,
+                10
+            ],
+            "expected": 10000.0,
+            "tol": 0.01,
+            "formula": "Gleichgewicht"
+        },
+        {
+            "name": "Reibkraft beim Gleiten",
+            "field": "friction_force",
+            "point": [
+                5,
+                5,
+                10
+            ],
+            "expected": 2000.0,
+            "tol": 0.02,
+            "formula": "F_R = \u03bc\u00b7F_N, \u03bc = 0,2"
+        },
+        {
+            "name": "Reibkraft aus der Lagerreaktion (Gleichgewicht)",
+            "field": "reaction_force",
+            "support": 0,
+            "dir": [
+                -1,
+                0,
+                0
+            ],
+            "point": [
+                5,
+                5,
+                0
+            ],
+            "expected": 2000.0,
+            "tol": 0.02,
+            "formula": "F_R = \u03bc\u00b7F_N \u2013 Reaktion des festen Lagers des unteren Blocks in x"
+        }
+    ],
+    "parts": 2
+}

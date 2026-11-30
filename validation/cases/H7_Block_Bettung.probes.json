@@ -1,0 +1,31 @@
+{
+    "id": "H7_Block_Bettung",
+    "title": "Block auf elastischer Bettung \u2013 Druck oben (Lagerart \u201eElastisch gebettet\u201c)",
+    "probes": [
+        {
+            "name": "Setzung + Stauchung u_z oben (Mitte)",
+            "field": "uz",
+            "point": [
+                0,
+                0,
+                20.0
+            ],
+            "expected": -0.10095238095238096,
+            "tol": 0.03,
+            "formula": "u = p/c + p\u00b7t/E (Winkler-Bettung + einachsige Stauchung)"
+        },
+        {
+            "name": "\u03c3zz in der Mitte",
+            "field": "szz",
+            "point": [
+                0,
+                0,
+                10.0
+            ],
+            "expected": -10.0,
+            "tol": 0.03,
+            "formula": "\u03c3 = \u2212p"
+        }
+    ],
+    "parts": 1
+}

@@ -1,0 +1,45 @@
+{
+    "cad_path": "H1_Rohr_schraeg_Innendruck.stp",
+    "material": {
+        "E": 210000.0,
+        "nu": 0.3,
+        "rho": 7.85
+    },
+    "material_units": "MPa",
+    "pitch": 1.0,
+    "res_preset_index": 2,
+    "resolution": 160,
+    "cut_cells": true,
+    "gravity": {
+        "enabled": false,
+        "vector": [
+            "0",
+            "0",
+            "-9.81"
+        ]
+    },
+    "bcs": [
+        {
+            "type": "support",
+            "subtype": "Fest (XYZ gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_3769.911_0.000_-0.000_-0.000"
+            ],
+            "key": "bc_0_PLANE_3769.911_0.000_-0.000_-0.000",
+            "display": "Fest (XYZ gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "force",
+            "subtype": "Druck (MPa)",
+            "value": 100.0,
+            "hashes": [
+                "CYLINDER_20106.193_12.848_-23.815_77.896"
+            ],
+            "key": "bc_1_CYLINDER_20106.193_12.848_-23.815_77.896",
+            "display": "100.0 MPa",
+            "torque_center": null
+        }
+    ]
+}

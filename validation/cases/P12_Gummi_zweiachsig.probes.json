@@ -1,0 +1,275 @@
+{
+    "id": "P12_Gummi_zweiachsig",
+    "title": "Präzisionsmodus Gummi: gleichmäßig zweiachsiger Zug (λ = 2), Neo-Hooke, Mooney-Rivlin, Yeoh, Ogden",
+    "probes": [
+        {
+            "name": "Neo-Hooke: σxx zweiachsig λ = 1.5 (λ3 = 0.4448)",
+            "field": "sxx",
+            "point": [
+                5.0,
+                5.0,
+                5.0
+            ],
+            "schritt": 1,
+            "expected": 2.463305864561499,
+            "tol": 0.02,
+            "formula": "σ1 = σ2 = λ/J·∂W/∂λ1, σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Neo-Hooke: σyy zweiachsig λ = 1.5 (λ3 = 0.4448)",
+            "field": "syy",
+            "point": [
+                5.0,
+                5.0,
+                5.0
+            ],
+            "schritt": 1,
+            "expected": 2.463305864561499,
+            "tol": 0.02,
+            "formula": "σ1 = σ2 = λ/J·∂W/∂λ1, σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Neo-Hooke: σxx zweiachsig λ = 2 (λ3 = 0.2504)",
+            "field": "sxx",
+            "point": [
+                5.0,
+                5.0,
+                5.0
+            ],
+            "schritt": 2,
+            "expected": 4.720253697647137,
+            "tol": 0.02,
+            "formula": "σ1 = σ2 = λ/J·∂W/∂λ1, σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Neo-Hooke: σyy zweiachsig λ = 2 (λ3 = 0.2504)",
+            "field": "syy",
+            "point": [
+                5.0,
+                5.0,
+                5.0
+            ],
+            "schritt": 2,
+            "expected": 4.720253697647137,
+            "tol": 0.02,
+            "formula": "σ1 = σ2 = λ/J·∂W/∂λ1, σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Neo-Hooke: Kraft x zweiachsig λ = 2",
+            "field": "reaction_force",
+            "support": 0,
+            "dir": [
+                -1,
+                0,
+                0
+            ],
+            "schritt": 2,
+            "expected": 236.38403146519272,
+            "tol": 0.02,
+            "formula": "F = σ1·A0·λ2·λ3"
+        },
+        {
+            "name": "Mooney-Rivlin: σxx zweiachsig λ = 1.5 (λ3 = 0.4448)",
+            "field": "sxx",
+            "point": [
+                5.0,
+                25.0,
+                5.0
+            ],
+            "schritt": 1,
+            "expected": 2.5609947449457393,
+            "tol": 0.02,
+            "formula": "σ1 = σ2 = λ/J·∂W/∂λ1, σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Mooney-Rivlin: σyy zweiachsig λ = 1.5 (λ3 = 0.4448)",
+            "field": "syy",
+            "point": [
+                5.0,
+                25.0,
+                5.0
+            ],
+            "schritt": 1,
+            "expected": 2.5609947449457393,
+            "tol": 0.02,
+            "formula": "σ1 = σ2 = λ/J·∂W/∂λ1, σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Mooney-Rivlin: σxx zweiachsig λ = 2 (λ3 = 0.2505)",
+            "field": "sxx",
+            "point": [
+                5.0,
+                25.0,
+                5.0
+            ],
+            "schritt": 2,
+            "expected": 6.273319082237994,
+            "tol": 0.02,
+            "formula": "σ1 = σ2 = λ/J·∂W/∂λ1, σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Mooney-Rivlin: σyy zweiachsig λ = 2 (λ3 = 0.2505)",
+            "field": "syy",
+            "point": [
+                5.0,
+                25.0,
+                5.0
+            ],
+            "schritt": 2,
+            "expected": 6.273319082237994,
+            "tol": 0.02,
+            "formula": "σ1 = σ2 = λ/J·∂W/∂λ1, σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Mooney-Rivlin: Kraft x zweiachsig λ = 2",
+            "field": "reaction_force",
+            "support": 1,
+            "dir": [
+                -1,
+                0,
+                0
+            ],
+            "schritt": 2,
+            "expected": 314.32186298369254,
+            "tol": 0.02,
+            "formula": "F = σ1·A0·λ2·λ3"
+        },
+        {
+            "name": "Yeoh: σxx zweiachsig λ = 1.5 (λ3 = 0.4447)",
+            "field": "sxx",
+            "point": [
+                5.0,
+                45.0,
+                5.0
+            ],
+            "schritt": 1,
+            "expected": 1.8427421428669557,
+            "tol": 0.02,
+            "formula": "σ1 = σ2 = λ/J·∂W/∂λ1, σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Yeoh: σyy zweiachsig λ = 1.5 (λ3 = 0.4447)",
+            "field": "syy",
+            "point": [
+                5.0,
+                45.0,
+                5.0
+            ],
+            "schritt": 1,
+            "expected": 1.8427421428669557,
+            "tol": 0.02,
+            "formula": "σ1 = σ2 = λ/J·∂W/∂λ1, σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Yeoh: σxx zweiachsig λ = 2 (λ3 = 0.2503)",
+            "field": "sxx",
+            "point": [
+                5.0,
+                45.0,
+                5.0
+            ],
+            "schritt": 2,
+            "expected": 3.5456468771031764,
+            "tol": 0.02,
+            "formula": "σ1 = σ2 = λ/J·∂W/∂λ1, σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Yeoh: σyy zweiachsig λ = 2 (λ3 = 0.2503)",
+            "field": "syy",
+            "point": [
+                5.0,
+                45.0,
+                5.0
+            ],
+            "schritt": 2,
+            "expected": 3.5456468771031764,
+            "tol": 0.02,
+            "formula": "σ1 = σ2 = λ/J·∂W/∂λ1, σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Yeoh: Kraft x zweiachsig λ = 2",
+            "field": "reaction_force",
+            "support": 2,
+            "dir": [
+                -1,
+                0,
+                0
+            ],
+            "schritt": 2,
+            "expected": 177.4918707181107,
+            "tol": 0.02,
+            "formula": "F = σ1·A0·λ2·λ3"
+        },
+        {
+            "name": "Ogden N=3: σxx zweiachsig λ = 1.5 (λ3 = 0.4446)",
+            "field": "sxx",
+            "point": [
+                5.0,
+                65.0,
+                5.0
+            ],
+            "schritt": 1,
+            "expected": 1.2606824087736737,
+            "tol": 0.02,
+            "formula": "σ1 = σ2 = λ/J·∂W/∂λ1, σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Ogden N=3: σyy zweiachsig λ = 1.5 (λ3 = 0.4446)",
+            "field": "syy",
+            "point": [
+                5.0,
+                65.0,
+                5.0
+            ],
+            "schritt": 1,
+            "expected": 1.2606824087736737,
+            "tol": 0.02,
+            "formula": "σ1 = σ2 = λ/J·∂W/∂λ1, σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Ogden N=3: σxx zweiachsig λ = 2 (λ3 = 0.2502)",
+            "field": "sxx",
+            "point": [
+                5.0,
+                65.0,
+                5.0
+            ],
+            "schritt": 2,
+            "expected": 2.0823944214468137,
+            "tol": 0.02,
+            "formula": "σ1 = σ2 = λ/J·∂W/∂λ1, σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Ogden N=3: σyy zweiachsig λ = 2 (λ3 = 0.2502)",
+            "field": "syy",
+            "point": [
+                5.0,
+                65.0,
+                5.0
+            ],
+            "schritt": 2,
+            "expected": 2.0823944214468137,
+            "tol": 0.02,
+            "formula": "σ1 = σ2 = λ/J·∂W/∂λ1, σ3 = 0 (kompressibel, D1 = 0,001)"
+        },
+        {
+            "name": "Ogden N=3: Kraft x zweiachsig λ = 2",
+            "field": "reaction_force",
+            "support": 3,
+            "dir": [
+                -1,
+                0,
+                0
+            ],
+            "schritt": 2,
+            "expected": 104.1919938477819,
+            "tol": 0.02,
+            "formula": "F = σ1·A0·λ2·λ3"
+        }
+    ],
+    "parts": 4,
+    "modus": "praezise",
+    "netz": {
+        "h_max": 5.0
+    }
+}

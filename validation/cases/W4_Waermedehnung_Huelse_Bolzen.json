@@ -1,0 +1,132 @@
+{
+    "cad_path": "W4_Waermedehnung_Huelse_Bolzen.stp",
+    "material": {
+        "E": 210000.0,
+        "nu": 0.3,
+        "rho": 7.85,
+        "alpha": 1.2e-05
+    },
+    "material_units": "MPa",
+    "pitch": 1.0,
+    "res_preset_index": 2,
+    "resolution": 64,
+    "cut_cells": true,
+    "gravity": {
+        "enabled": false,
+        "vector": [
+            "0",
+            "0",
+            "-9.81"
+        ]
+    },
+    "bcs": [
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_100.000_0.000_5.000_5.000"
+            ],
+            "key": "bc_0_PLANE_100.000_0.000_5.000_5.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_100.000_5.000_0.000_5.000"
+            ],
+            "key": "bc_1_PLANE_100.000_5.000_0.000_5.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_78.540_4.244_4.244_0.000"
+            ],
+            "key": "bc_2_PLANE_78.540_4.244_4.244_0.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_78.540_4.244_4.244_10.000"
+            ],
+            "key": "bc_3_PLANE_78.540_4.244_4.244_10.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_100.000_-0.000_15.000_5.000"
+            ],
+            "key": "bc_4_PLANE_100.000_-0.000_15.000_5.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_100.000_15.000_0.000_5.000"
+            ],
+            "key": "bc_5_PLANE_100.000_15.000_0.000_5.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_235.619_9.903_9.903_0.000"
+            ],
+            "key": "bc_6_PLANE_235.619_9.903_9.903_0.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_235.619_9.903_9.903_10.000"
+            ],
+            "key": "bc_7_PLANE_235.619_9.903_9.903_10.000",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "temperature",
+            "art": "temperatur",
+            "subtype": "Temperatur\u00e4nderung \u0394T (K)",
+            "value": 100.0,
+            "part_idx": 0,
+            "key": "temperatur_0",
+            "display": "\u0394T = 100 K (Bauteil 1)",
+            "active": true
+        }
+    ],
+    "contacts": [
+        {
+            "part_a": 0,
+            "part_b": 1,
+            "type": "frictionless",
+            "mu": 0.2,
+            "search": 0.2,
+            "close_gap": 0.02
+        }
+    ]
+}

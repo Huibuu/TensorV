@@ -1,0 +1,92 @@
+{
+    "id": "P8_Kragbalken_grosse_Durchbiegung",
+    "title": "Präzisionsmodus nichtlinear: Kragbalken große Durchbiegung (Mattiasson), Einzellast fester Richtung",
+    "probes": [
+        {
+            "name": "Durchbiegung w, P·L²/(EI) = 1",
+            "field": "uz",
+            "point": [
+                100.0,
+                0,
+                0
+            ],
+            "schritt": 1,
+            "expected": -30.171999999999997,
+            "tol": 0.02,
+            "formula": "Mattiasson (1981), Elastica"
+        },
+        {
+            "name": "Verkürzung u, P·L²/(EI) = 1",
+            "field": "ux",
+            "point": [
+                100.0,
+                0,
+                0
+            ],
+            "schritt": 1,
+            "expected": -5.643,
+            "tol": 0.02,
+            "formula": "Mattiasson (1981), Elastica"
+        },
+        {
+            "name": "Durchbiegung w, P·L²/(EI) = 2",
+            "field": "uz",
+            "point": [
+                100.0,
+                0,
+                0
+            ],
+            "schritt": 2,
+            "expected": -49.346000000000004,
+            "tol": 0.02,
+            "formula": "Mattiasson (1981), Elastica"
+        },
+        {
+            "name": "Verkürzung u, P·L²/(EI) = 2",
+            "field": "ux",
+            "point": [
+                100.0,
+                0,
+                0
+            ],
+            "schritt": 2,
+            "expected": -16.064,
+            "tol": 0.02,
+            "formula": "Mattiasson (1981), Elastica"
+        },
+        {
+            "name": "Durchbiegung w, P·L²/(EI) = 3",
+            "field": "uz",
+            "point": [
+                100.0,
+                0,
+                0
+            ],
+            "schritt": 3,
+            "expected": -60.324999999999996,
+            "tol": 0.02,
+            "formula": "Mattiasson (1981), Elastica"
+        },
+        {
+            "name": "Verkürzung u, P·L²/(EI) = 3",
+            "field": "ux",
+            "point": [
+                100.0,
+                0,
+                0
+            ],
+            "schritt": 3,
+            "expected": -25.441999999999997,
+            "tol": 0.02,
+            "formula": "Mattiasson (1981), Elastica"
+        }
+    ],
+    "parts": 1,
+    "modus": "praezise",
+    "netz": {
+        "h_max": 0.67
+    },
+    "optionen": {
+        "grosse_verformung": true
+    }
+}

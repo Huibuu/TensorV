@@ -1,0 +1,66 @@
+{
+  "cad_path": "RP3_Kragbalken_Fernpunkt_Absenkung.stp",
+  "material": {
+    "E": 210000.0,
+    "nu": 0.3,
+    "rho": 7.85
+  },
+  "material_units": "MPa",
+  "pitch": 1.0,
+  "res_preset_index": 2,
+  "resolution": 200,
+  "cut_cells": true,
+  "gravity": {
+    "enabled": false,
+    "vector": [
+      "0",
+      "0",
+      "-9.81"
+    ]
+  },
+  "bcs": [
+    {
+      "type": "support",
+      "subtype": "Fest (XYZ gesperrt)",
+      "value": "",
+      "hashes": [
+        "PLANE_400.000_0.000_0.000_-0.000"
+      ],
+      "key": "bc_0_PLANE_400.000_0.000_0.000_-0.000",
+      "display": "Fest (XYZ gesperrt)",
+      "torque_center": null
+    },
+    {
+      "type": "support",
+      "subtype": "Fernpunkt (Verschiebung/Drehung je Richtung wählbar)",
+      "value": "",
+      "hashes": [
+        "PLANE_400.000_200.000_0.000_-0.000"
+      ],
+      "key": "bc_1_PLANE_400.000_200.000_0.000_-0.000",
+      "display": "Fernpunkt (Verschiebung/Drehung je Richtung wählbar)",
+      "torque_center": null,
+      "hinge_point": [
+        200.0,
+        0.0,
+        0.0
+      ],
+      "rp_gesperrt": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "rp_wert": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

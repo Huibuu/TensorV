@@ -1,0 +1,87 @@
+{
+ "cad_path": "LS7_Waermedehnung_nach_Anziehen.stp",
+ "material": {
+  "E": 210000.0,
+  "nu": 0.3,
+  "rho": 7.85,
+  "alpha": 1.2e-05
+ },
+ "material_units": "MPa",
+ "pitch": 1.0,
+ "res_preset_index": 2,
+ "resolution": 112,
+ "cut_cells": true,
+ "gravity": {
+  "enabled": false,
+  "vector": [
+   "0",
+   "0",
+   "-9.81"
+  ]
+ },
+ "bcs": [
+  {
+   "type": "support",
+   "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+   "value": "",
+   "hashes": [
+    "PLANE_452.389_0.000_-0.000_-8.000"
+   ],
+   "key": "bc_0_PLANE_452.389_0.000_-0.000_-8.000",
+   "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+   "torque_center": null
+  },
+  {
+   "type": "support",
+   "subtype": "Zylindrisch (radial/tangential/axial)",
+   "value": "",
+   "hashes": [
+    "CYLINDER_603.186_-12.000_-0.000_-4.000"
+   ],
+   "key": "bc_1_CYLINDER_603.186_-12.000_-0.000_-4.000",
+   "display": "Zylindrisch (radial/tangential/axial)",
+   "torque_center": null,
+   "cyl_lock": [
+    "tangential"
+   ]
+  },
+  {
+   "type": "force",
+   "subtype": "Schraubenvorspannung (N)",
+   "value": 10000.0,
+   "hashes": [
+    "CYLINDER_1005.310_-4.000_-0.000_20.000"
+   ],
+   "key": "bc_2_CYLINDER_1005.310_-4.000_-0.000_20.000",
+   "display": "Schraubenvorspannung 10000.0 N",
+   "torque_center": null
+  },
+  {
+   "type": "temperature",
+   "art": "temperatur",
+   "subtype": "Temperaturänderung ΔT (K)",
+   "value": 100.0,
+   "key": "temperatur_alle",
+   "display": "ΔT = 100 K (alle Bauteile)",
+   "active": true
+  }
+ ],
+ "part_materials": {
+  "1": {
+   "E": 70000.0,
+   "nu": 0.3,
+   "rho": 2.7,
+   "alpha": 2.3e-05
+  }
+ },
+ "contacts": [
+  {
+   "part_a": 0,
+   "part_b": 1,
+   "type": "bonded",
+   "mu": 0.2,
+   "search": 0.2,
+   "close_gap": 0.02
+  }
+ ]
+}

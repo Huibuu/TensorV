@@ -1,0 +1,43 @@
+{
+    "id": "T05_Zugstab_VerschiebungNormal",
+    "title": "Zugstab \u2013 vorgegebene Verschiebung normal",
+    "probes": [
+        {
+            "name": "\u03c3xx in Stabmitte",
+            "field": "sxx",
+            "point": [
+                50,
+                5,
+                5
+            ],
+            "expected": 105.0,
+            "tol": 0.03,
+            "formula": "\u03c3 = E\u00b7\u0394l/l"
+        },
+        {
+            "name": "u_x am Ende",
+            "field": "ux",
+            "point": [
+                100,
+                5,
+                5
+            ],
+            "expected": 0.05,
+            "tol": 0.01,
+            "formula": "Vorgabe"
+        },
+        {
+            "name": "u_x in Stabmitte",
+            "field": "ux",
+            "point": [
+                50,
+                5,
+                5
+            ],
+            "expected": 0.025,
+            "tol": 0.02,
+            "formula": "linear"
+        }
+    ],
+    "parts": 1
+}

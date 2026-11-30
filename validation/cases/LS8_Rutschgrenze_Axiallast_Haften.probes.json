@@ -1,0 +1,48 @@
+{
+    "id": "LS8_Rutschgrenze_Axiallast_Haften",
+    "title": "Lastschritte \u2013 Rutschgrenze mit Axiallast: Querlast 1 100 N unter \u03bc\u00b7F_K (haftet)",
+    "probes": [
+        {
+            "name": "Klemmkraft in der Fuge (Schritt 2)",
+            "field": "contact_force",
+            "contact": 2,
+            "point": [
+                0,
+                0,
+                20
+            ],
+            "schritt": 2,
+            "expected": 5879.120879120879,
+            "tol": 0.02,
+            "formula": "F_K = F_V \u2212 (1 \u2212 \u03a6)\u00b7F_A = 5 879 N"
+        },
+        {
+            "name": "Schraubenkraft (Schritt 2)",
+            "field": "bolt_force",
+            "point": [
+                0,
+                0,
+                20
+            ],
+            "schritt": 2,
+            "expected": 10879.12087912088,
+            "tol": 0.02,
+            "formula": "F_S = F_V + \u03a6\u00b7F_A = 10 879 N"
+        },
+        {
+            "name": "Reibkraft in der Fuge = Querlast (Haften, Schritt 2)",
+            "field": "friction_force",
+            "contact": 2,
+            "point": [
+                0,
+                0,
+                20
+            ],
+            "schritt": 2,
+            "expected": 1100.0,
+            "tol": 0.05,
+            "formula": "Haften: Reibkraft \u2248 F_Q = 1 100 N (Gleichgewicht der oberen H\u00fclse; die Schraube tr\u00e4gt \u00fcber den Kopf einen kleinen Rest, gemessen 3,9 %); Gleiten g\u00e4be \u03bc\u00b7F_K = 1 176 N (+6,9 %)"
+        }
+    ],
+    "parts": 3
+}

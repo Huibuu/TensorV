@@ -1,0 +1,46 @@
+{
+    "cad_path": "H7_Block_Bettung.stp",
+    "material": {
+        "E": 210000.0,
+        "nu": 0.3,
+        "rho": 7.85
+    },
+    "material_units": "MPa",
+    "pitch": 1.0,
+    "res_preset_index": 2,
+    "resolution": 80,
+    "cut_cells": true,
+    "gravity": {
+        "enabled": false,
+        "vector": [
+            "0",
+            "0",
+            "-9.81"
+        ]
+    },
+    "bcs": [
+        {
+            "type": "support",
+            "subtype": "Elastisch gebettet (Bettung N/mm\u00b3)",
+            "value": "",
+            "hashes": [
+                "PLANE_1600.000_-0.000_0.000_0.000"
+            ],
+            "key": "bc_0_PLANE_1600.000_-0.000_0.000_0.000",
+            "display": "Elastisch gebettet (Bettung N/mm\u00b3)",
+            "torque_center": null,
+            "bedding": 100.0
+        },
+        {
+            "type": "force",
+            "subtype": "Druck (MPa)",
+            "value": 10.0,
+            "hashes": [
+                "PLANE_1600.000_-0.000_0.000_20.000"
+            ],
+            "key": "bc_1_PLANE_1600.000_-0.000_0.000_20.000",
+            "display": "10.0 MPa",
+            "torque_center": null
+        }
+    ]
+}

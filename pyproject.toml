@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tensorv"
+description = "TensorV (FEM_Now): Voxel-FEM-Programm mit GPU-Löser (Modi Rapid und Exact)"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md"]
+readme = "README.md"
+authors = [{ name = "Huibuu" }]
+dynamic = ["version"]
+# Version: eine Quelle, src/version.py (PROGRAMM_VERSION), wird beim Bau gelesen.
+[tool.setuptools.dynamic]
+version = { attr = "src.version.PROGRAMM_VERSION" }
+
+# Die Abhängigkeiten stehen fixiert in requirements.txt (Lizenzen: THIRD_PARTY_NOTICES.md).
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = []                      # Testskripte werden über tests/conftest.py als Fälle eingesammelt
+addopts = "-ra"
+markers = [
+    "gpu: braucht eine NVIDIA-GPU (Warp/CUDA); ohne GPU mit  -m \"not gpu\"  abwählen",
+    "cpu: läuft ohne GPU (reine Geometrie-/Hilfsfunktionen)",
+    "ccx: Exact-Rechnung mit ccx/Gmsh auf der CPU, ohne GPU (länger; mit FEM_CCX_PFLICHT=1 ist ein fehlender Rechenkern ein FAIL)",
+    "schwer: GPU und sehr lang (Suite-Fälle wie der Topologie-Benchmark); zusätzlich als gpu markiert",
+]
+
+[tool.ruff]
+line-length = 140
+target-version = "py312"
+extend-exclude = ["venv", "validation/cases/varianten", "screenshots"]
+
+[tool.ruff.lint]
+# Nur: nacktes except (E722), unbenutzte Importe (F401) und Variablen (F841), undefinierte Namen (F821).
+select = ["E722", "F401", "F841", "F821"]

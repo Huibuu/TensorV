@@ -1,0 +1,61 @@
+{
+ "id": "TH5_Kuehlrippe",
+ "title": "Exact-Modus Wärme: Rechteck-Kühlrippe 50 × 20 × 2 mm, Aluminium λ 200, Fuß 100 °C, Mantel h 50 W/(m²·K) an 20 °C, Spitze wärmedicht (Doku 60 V5)",
+ "probes": [
+  {
+   "name": "T bei x = 25",
+   "field": "temp",
+   "point": [
+    25.0,
+    10.0,
+    1.0
+   ],
+   "expected": 83.76858831457396,
+   "tol": 0.01,
+   "formula": "θ/θ_b = cosh(m(L − x))/cosh(mL), m = √(hP/(λA))"
+  },
+  {
+   "name": "T bei x = 50",
+   "field": "temp",
+   "point": [
+    50.0,
+    10.0,
+    1.0
+   ],
+   "expected": 78.65528729504182,
+   "tol": 0.01,
+   "formula": "θ/θ_b = cosh(m(L − x))/cosh(mL), m = √(hP/(λA))"
+  },
+  {
+   "name": "Wärmestrom über den Fuß",
+   "field": "waermestrom",
+   "zeile": 0,
+   "point": [
+    0,
+    0,
+    0
+   ],
+   "expected": 7.217216083304938,
+   "tol": 0.01,
+   "formula": "Q = √(hPλA)·θ_b·tanh(mL)"
+  },
+  {
+   "name": "Wärmebilanz zugeführt = abgeführt",
+   "field": "bilanz",
+   "point": [
+    0,
+    0,
+    0
+   ],
+   "expected": 1.0,
+   "ref": 1.0,
+   "tol": 0.01,
+   "formula": "abgeführt/zugeführt = 1 (stationär)"
+  }
+ ],
+ "parts": 1,
+ "modus": "praezise",
+ "netz": {
+  "h_max": 2.0
+ }
+}

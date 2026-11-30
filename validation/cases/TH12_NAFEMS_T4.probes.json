@@ -1,0 +1,73 @@
+{
+ "id": "TH12_NAFEMS_T4",
+ "title": "Exact-Modus Wärme: NAFEMS T4 – Platte 0,6 × 1,0 m, λ 52, 100 °C an einer Kante, Konvektion h 750 an 0 °C an zwei Kanten, eine Kante wärmedicht; Sollwert E 18,3 °C (Doku 60 § 6)",
+ "probes": [
+  {
+   "name": "Punkt E (x = 0,6 m, y = 0,2 m) – NAFEMS-Sollwert 18,3 °C",
+   "field": "temp",
+   "point": [
+    600.0,
+    200.0,
+    5.0
+   ],
+   "expected": 18.25375653711654,
+   "tol": 0.01,
+   "formula": "Reihenlösung (Separation); veröffentlicht 18,3 °C"
+  },
+  {
+   "name": "Isolierkante (x = 0, y = 0,2 m)",
+   "field": "temp",
+   "point": [
+    0.0,
+    200.0,
+    5.0
+   ],
+   "expected": 70.06066308821201,
+   "tol": 0.01,
+   "formula": "Reihenlösung"
+  },
+  {
+   "name": "Plattenmitte (x = 0,3 m, y = 0,5 m)",
+   "field": "temp",
+   "point": [
+    300.0,
+    500.0,
+    5.0
+   ],
+   "expected": 28.319959743471713,
+   "tol": 0.01,
+   "formula": "Reihenlösung"
+  },
+  {
+   "name": "Wärmestrom über die Kante y = 0 (zugeführt)",
+   "field": "waermestrom",
+   "zeile": 0,
+   "point": [
+    0,
+    0,
+    5
+   ],
+   "expected": 102.86681302954536,
+   "tol": 0.01,
+   "formula": "Q = −λ·t·∫(∂T/∂y)dx (Reihenlösung)"
+  },
+  {
+   "name": "Wärmebilanz zugeführt = abgeführt",
+   "field": "bilanz",
+   "point": [
+    0,
+    5,
+    5
+   ],
+   "expected": 1.0,
+   "ref": 1.0,
+   "tol": 0.01,
+   "formula": "abgeführt/zugeführt = 1 (stationär)"
+  }
+ ],
+ "parts": 1,
+ "modus": "praezise",
+ "netz": {
+  "h_max": 10.0
+ }
+}

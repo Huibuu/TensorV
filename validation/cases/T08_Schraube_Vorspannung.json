@@ -1,0 +1,45 @@
+{
+    "cad_path": "T08_Schraube_Vorspannung.stp",
+    "material": {
+        "E": 210000.0,
+        "nu": 0.3,
+        "rho": 7.85
+    },
+    "material_units": "MPa",
+    "pitch": 1.0,
+    "res_preset_index": 2,
+    "resolution": 240,
+    "cut_cells": true,
+    "gravity": {
+        "enabled": false,
+        "vector": [
+            "0",
+            "0",
+            "-9.81"
+        ]
+    },
+    "bcs": [
+        {
+            "type": "support",
+            "subtype": "Fest (XYZ gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_402.124_0.000_-0.000_0.000"
+            ],
+            "key": "bc_0_PLANE_402.124_0.000_-0.000_0.000",
+            "display": "Fest (XYZ gesperrt)",
+            "torque_center": null
+        },
+        {
+            "type": "force",
+            "subtype": "Schraubenvorspannung (N)",
+            "value": 10000.0,
+            "hashes": [
+                "CYLINDER_1507.964_-4.000_-0.000_30.000"
+            ],
+            "key": "bc_1_CYLINDER_1507.964_-4.000_-0.000_30.000",
+            "display": "Schraubenvorspannung 10000.0 N",
+            "torque_center": null
+        }
+    ]
+}

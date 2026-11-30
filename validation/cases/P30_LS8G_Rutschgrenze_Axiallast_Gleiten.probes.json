@@ -1,0 +1,41 @@
+{
+  "id": "P30_LS8G_Rutschgrenze_Axiallast_Gleiten",
+  "title": "Präzisionsmodus: Rutschgrenze mit Axiallast, Querlast über μ·F_K (LS8G), Tet10 – Kreuzprüfung zum Voxelfall LS8G_Rutschgrenze_Axiallast_Gleiten",
+  "probes": [
+    {
+      "name": "Klemmkraft in der Fuge (Schritt 2)",
+      "field": "contact_force",
+      "contact": 2,
+      "point": [
+        0,
+        0,
+        20
+      ],
+      "schritt": 2,
+      "expected": 5879.120879120879,
+      "tol": 0.02,
+      "formula": "F_K = F_V − (1 − Φ)·F_A = 5 879 N"
+    },
+    {
+      "name": "Reibkraft in der Fuge (Schritt 2)",
+      "field": "friction_force",
+      "contact": 2,
+      "point": [
+        0,
+        0,
+        20
+      ],
+      "schritt": 2,
+      "expected": 1175.8241758241759,
+      "tol": 0.05,
+      "formula": "Gleiten: Reibkraft = μ·F_K = 1 176 N"
+    }
+  ],
+  "parts": 3,
+  "modus": "praezise",
+  "vergleich": "LS8G_Rutschgrenze_Axiallast_Gleiten",
+  "netz": {
+    "h_max": 4.0,
+    "kontakt_h": 2.5
+  }
+}

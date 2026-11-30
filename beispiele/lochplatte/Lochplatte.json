@@ -1,0 +1,53 @@
+{
+    "cad_path": "Lochplatte_model.step",
+    "material": {
+        "E": 210000.0,
+        "nu": 0.3,
+        "rho": 7.85
+    },
+    "material_units": "MPa",
+    "pitch": 0.12562814070351758,
+    "res_preset_index": 4,
+    "resolution": 796,
+    "cut_cells": true,
+    "gravity": {
+        "enabled": false,
+        "vector": [
+            "0",
+            "0",
+            "-9.81"
+        ]
+    },
+    "bcs": [
+        {
+            "type": "support",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_100.000_50.000_-0.000_0.500"
+            ],
+            "key": "bc_0_PLANE_100.000_50.000_-0.000_0.500",
+            "display": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "torque_center": [
+                50.0,
+                0.0,
+                0.5
+            ]
+        },
+        {
+            "type": "force",
+            "subtype": "Kraft Normal (N)",
+            "value": -1000.0,
+            "hashes": [
+                "PLANE_100.000_-50.000_-0.000_0.500"
+            ],
+            "key": "bc_1_PLANE_100.000_-50.000_-0.000_0.500",
+            "display": "-1000.0 N",
+            "torque_center": [
+                -50.0,
+                0.0,
+                0.5
+            ]
+        }
+    ]
+}

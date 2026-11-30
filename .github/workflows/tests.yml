@@ -1,0 +1,96 @@
+# Automatische Tests auf GitHub (Paket CI1, Doku 30 § „Automatische Tests auf GitHub“).
+# Läuft bei jedem Pull-Request und auf Knopfdruck: ruff, alle CPU-Tests (Marker cpu) und die Exact-Tests mit ccx/Gmsh (Marker ccx).
+# Die Testart steht im Kopf jedes Skripts (`# testart: cpu|gpu|ccx|schwer`); ohne Angabe schlägt das Einsammeln fehl (TS1).
+# GPU-Tests (Marker gpu) laufen hier NICHT (kein GPU-Läufer): sie erscheinen als „übersprungen: keine GPU“ und laufen nur lokal
+# in der Suite. Keine Toleranz und kein Sollwert wird hier verändert.
+name: Tests
+
+on:
+  push:
+    paths-ignore: ["**.md", "dokumentation/**", "screenshots/**"]
+  pull_request:
+    paths-ignore: ["**.md", "dokumentation/**", "screenshots/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}-${{ github.sha }}
+  cancel-in-progress: false
+
+jobs:
+  tests:
+    runs-on: windows-latest
+    timeout-minutes: 40
+    env:
+      PYTHONIOENCODING: utf-8
+      QT_QPA_PLATFORM: offscreen
+      FEM_TEST_TIMEOUT: "900"
+      FEM_CCX_PFLICHT: "1"        # TS1/T2: fehlender Rechenkern (ccx/Gmsh) = FAIL statt stiller Auslassung
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-dev.txt
+
+      - name: Abhängigkeiten installieren
+        run: python -m pip install -r requirements-dev.txt
+
+      # CalculiX läuft als eigener Prozess über Dateien (GPL-2.0-only, Doku 50 § 7.6): nur für den Lauf aus conda-forge geholt,
+      # nichts davon wird eingecheckt oder weitergegeben.
+      - uses: mamba-org/setup-micromamba@v2
+        with:
+          environment-name: ccx
+          create-args: calculix=2.23
+          cache-environment: true
+
+      - name: ccx.exe suchen
+        shell: pwsh
+        run: |
+          $umg = "$env:MAMBA_ROOT_PREFIX\envs\ccx"
+          $ccx = Get-ChildItem -Path $umg -Recurse -Filter ccx.exe | Select-Object -First 1
+          if (-not $ccx) { throw "ccx.exe nicht gefunden" }
+          "FEM_CCX=$($ccx.FullName)" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          # Laufzeit-DLLs: conda legt sie je nach Paket in Library\bin, Library\mingw-w64\bin oder im Wurzelordner ab
+          foreach ($d in @("$umg\Library\bin", "$umg\Library\mingw-w64\bin", "$umg\Library\usr\bin", "$umg\bin", $umg)) {
+            if (Test-Path $d) { $d | Out-File -FilePath $env:GITHUB_PATH -Append -Encoding utf8 }
+          }
+          "ccx: $($ccx.FullName)"
+          (Get-ChildItem "$umg\Library\bin" -Filter *.dll).Name -join " "
+
+      - name: ccx starten (Probe)
+        run: |
+          # ccx -v meldet die Version und endet mit Code 201 (normal); ein DLL-Fehler zeigt sich als Code 3221225781
+          & $env:FEM_CCX -v
+          "Exit-Code: $LASTEXITCODE"
+          if ($LASTEXITCODE -eq -1073741515) { throw "ccx.exe: DLL fehlt" }
+          exit 0
+
+      # Echte Fehler (nacktes except, undefinierte Namen) lassen den Lauf scheitern.
+      - name: ruff (E722, F821)
+        run: python -m ruff check src tests validation --select E722,F821 --no-fix
+
+      # Bekannte Altlast (unbenutzte Importe/Variablen, F401/F841): Bericht ohne Abbruch, bis sie bereinigt ist.
+      - name: ruff (Projektregeln, nur Bericht)
+        continue-on-error: true
+        run: python -m ruff check src tests validation --no-fix --statistics
+
+      - name: Tests (cpu, ccx; gpu übersprungen)
+        run: python -m pytest -ra --junitxml=pytest-ergebnis.xml
+
+      - name: Zusammenfassung
+        if: always()
+        run: python .github/ci_zusammenfassung.py pytest-ergebnis.xml >> $env:GITHUB_STEP_SUMMARY
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pytest-ergebnis
+          path: pytest-ergebnis.xml
+          if-no-files-found: ignore

@@ -1,0 +1,67 @@
+{
+    "id": "T09_Rohr_Aussen_Eingespannt",
+    "title": "Dickwandiges Rohr \u2013 Innendruck, Au\u00dfenfl\u00e4che fest eingespannt (Spannung an der Lagerung)",
+    "probes": [
+        {
+            "name": "Radialspannung \u03c3r an der Einspannung (= \u03c3yy bei x = 0, r = 40)",
+            "field": "syy",
+            "point": [
+                0,
+                40.0,
+                5
+            ],
+            "expected": -53.846153846153854,
+            "tol": 0.05,
+            "formula": "\u03c3r(r_a) = 2(\u03bb+2\u03bc)\u00b7A, A = \u2212p/(2(\u03bb+\u03bc) + 2\u03bc\u00b7r_a\u00b2/r_i\u00b2)"
+        },
+        {
+            "name": "Tangentialspannung \u03c3\u03b8 an der Einspannung (= \u03c3xx bei x = 0, r = 40)",
+            "field": "sxx",
+            "point": [
+                0,
+                40.0,
+                5
+            ],
+            "expected": -23.07692307692308,
+            "tol": 0.05,
+            "formula": "\u03c3\u03b8(r_a) = 2\u03bb\u00b7A"
+        },
+        {
+            "name": "Tangentialspannung \u03c3\u03b8 innen",
+            "field": "sxx",
+            "point": [
+                0,
+                20.0,
+                5
+            ],
+            "expected": 23.076923076923073,
+            "tol": 0.05,
+            "formula": "\u03c3\u03b8(r_i) = 2(\u03bb+\u03bc)A + 2\u03bcB/r_i\u00b2, B = \u2212A\u00b7r_a\u00b2"
+        },
+        {
+            "name": "Radialspannung \u03c3r innen",
+            "field": "syy",
+            "point": [
+                0,
+                20.0,
+                5
+            ],
+            "expected": -100.0,
+            "tol": 0.05,
+            "formula": "\u03c3r(r_i) = \u2212p"
+        },
+        {
+            "name": "Radialverschiebung innen (u_y bei x = 0)",
+            "field": "uy",
+            "point": [
+                0,
+                20.0,
+                5
+            ],
+            "expected": 0.005714285714285715,
+            "tol": 0.03,
+            "formula": "u_r(r_i) = A\u00b7r_i + B/r_i (nach au\u00dfen positiv)"
+        }
+    ],
+    "parts": 1
+}

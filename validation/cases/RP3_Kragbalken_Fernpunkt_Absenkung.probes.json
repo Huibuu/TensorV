@@ -1,0 +1,83 @@
+{
+    "id": "RP3_Kragbalken_Fernpunkt_Absenkung",
+    "title": "Kragbalken, am freien Ende Fernpunkt mit vorgegebener Absenkung u_z = \u22121 mm (\u00fcbrige Richtungen frei)",
+    "probes": [
+        {
+            "name": "Absenkung u_z am Ende (vorgegeben)",
+            "field": "uz",
+            "point": [
+                200,
+                0,
+                0
+            ],
+            "expected": -1.0,
+            "tol": 0.03,
+            "formula": "u_z = w0 = \u22121 mm"
+        },
+        {
+            "name": "Lagerkraft F_z am Fernpunkt",
+            "field": "reaction_force",
+            "support": 1,
+            "dir": [
+                0,
+                0,
+                1
+            ],
+            "expected": -1041.8733875769,
+            "tol": 0.05,
+            "formula": "F = w0 / (L\u00b3/(3EI) + L/(\u03ba\u00b7G\u00b7A)), \u03ba = 5/6 (Timoshenko)"
+        },
+        {
+            "name": "Einspannkraft F_z",
+            "field": "reaction_force",
+            "support": 0,
+            "dir": [
+                0,
+                0,
+                1
+            ],
+            "expected": 1041.8733875769,
+            "tol": 0.05,
+            "formula": "Gleichgewicht: \u2212F am Fernpunkt"
+        },
+        {
+            "name": "Moment M_y am Fernpunkt = 0 (Drehung frei, bezogen auf F\u00b7L)",
+            "field": "reaction_moment",
+            "support": 1,
+            "dir": [
+                0,
+                1,
+                0
+            ],
+            "expected": 0.0,
+            "ref": 208374.67751538003,
+            "tol": 0.01,
+            "formula": "M(L) = 0"
+        },
+        {
+            "name": "Biegespannung \u03c3xx oben bei L/2",
+            "field": "sxx",
+            "point": [
+                100,
+                0,
+                10
+            ],
+            "expected": 78.1405040682675,
+            "tol": 0.05,
+            "formula": "\u03c3 = M\u00b7c/I, M = F\u00b7L/2"
+        },
+        {
+            "name": "Biegespannung \u03c3xx unten bei L/2",
+            "field": "sxx",
+            "point": [
+                100,
+                0,
+                -10
+            ],
+            "expected": -78.1405040682675,
+            "tol": 0.05,
+            "formula": "\u03c3 = \u2212M\u00b7c/I"
+        }
+    ],
+    "parts": 1
+}

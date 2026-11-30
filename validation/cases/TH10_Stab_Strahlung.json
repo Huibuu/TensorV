@@ -1,0 +1,63 @@
+{
+ "cad_path": "TH10_Stab_Strahlung.stp",
+ "material": {
+  "E": 3000.0,
+  "nu": 0.35,
+  "rho": 1.2,
+  "alpha": 8e-05,
+  "lam": 5.0,
+  "c": 1400.0,
+  "name": "Werkstoff (λ 5)"
+ },
+ "material_units": "MPa",
+ "pitch": 1.0,
+ "res_preset_index": 2,
+ "resolution": 200,
+ "cut_cells": true,
+ "gravity": {
+  "enabled": false,
+  "vector": [
+   "0",
+   "0",
+   "-9.81"
+  ]
+ },
+ "bcs": [
+  {
+   "type": "thermal",
+   "art": "temp_flaeche",
+   "subtype": "Temperatur auf Fläche (°C)",
+   "value": 300.0,
+   "hashes": [
+    "PLANE_100.000_0.000_5.000_5.000"
+   ],
+   "key": "w_1_PLANE_100.000_0.000_5.000_5.000",
+   "display": "T = 300 °C",
+   "torque_center": null
+  },
+  {
+   "type": "thermal",
+   "art": "strahlung",
+   "subtype": "Strahlung (Emissionsgrad, Umgebungstemperatur)",
+   "value": 0.8,
+   "hashes": [
+    "PLANE_100.000_100.000_5.000_5.000"
+   ],
+   "key": "w_2_PLANE_100.000_100.000_5.000_5.000",
+   "display": "ε = 0.8, T∞ = 20 °C",
+   "torque_center": null,
+   "t_umgebung": 20.0
+  }
+ ],
+ "contacts": [],
+ "waerme": {
+  "bezugstemperatur": 23.0,
+  "anfangstemperatur": {},
+  "luft": {
+   "aktiv": false,
+   "h": 7.5,
+   "t_umgebung": null,
+   "ausnahmen": []
+  }
+ }
+}

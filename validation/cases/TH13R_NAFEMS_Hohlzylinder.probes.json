@@ -1,0 +1,45 @@
+{
+ "id": "TH13R_NAFEMS_Hohlzylinder",
+ "title": "Rapid-Modus Wärme: NAFEMS-Hohlzylinder (r 20 … 100, Höhe 140 mm, λ 52), 0,5 MW/m² auf der Innenfläche z 40 … 100, Boden, Deckel und Außenfläche 0 °C, 90°-Ausschnitt; Sollwert G 59,82 °C (Doku 60 § 6)",
+ "probes": [
+  {
+   "name": "Punkt G (r = 40 mm, z = 40 mm) – NAFEMS-Sollwert 59,82 °C",
+   "field": "temp",
+   "point": [
+    28.284271247461902,
+    28.284271247461902,
+    40.0
+   ],
+   "expected": 59.82,
+   "tol": 0.02,
+   "formula": "NAFEMS BMTTA(S) Nr. 15 (iii), veröffentlicht 59,82 °C"
+  },
+  {
+   "name": "Wärmestrom in die Innenfläche (90°-Ausschnitt)",
+   "field": "waermestrom",
+   "zeile": 0,
+   "point": [
+    28.284271247461902,
+    28.284271247461902,
+    40.0
+   ],
+   "expected": 942.4777960769379,
+   "tol": 0.02,
+   "formula": "Q = q·A = 0,5 MW/m² · (π/2 · 20 · 60) mm²"
+  },
+  {
+   "name": "Wärmebilanz zugeführt = abgeführt",
+   "field": "bilanz",
+   "point": [
+    0,
+    5,
+    5
+   ],
+   "expected": 1.0,
+   "ref": 1.0,
+   "tol": 0.02,
+   "formula": "abgeführt/zugeführt = 1 (stationär)"
+  }
+ ],
+ "parts": 1
+}

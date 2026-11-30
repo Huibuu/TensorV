@@ -1,0 +1,48 @@
+{
+    "id": "LS4_Rutschgrenze_Haften",
+    "title": "Lastschritte \u2013 \u00dcberlappsto\u00df unter der Rutschgrenze (Querlast 0,8\u00b7\u03bc\u00b7F_V, Haften)",
+    "probes": [
+        {
+            "name": "Klemmkraft in der Fuge (Schritt 2)",
+            "field": "contact_force",
+            "contact": 2,
+            "point": [
+                0,
+                0,
+                8
+            ],
+            "schritt": 2,
+            "expected": 10000.0,
+            "tol": 0.02,
+            "formula": "F_K = F_V (Querlast \u00e4ndert die Klemmkraft nicht)"
+        },
+        {
+            "name": "Reibkraft in der Fuge (Schritt 2)",
+            "field": "friction_force",
+            "contact": 2,
+            "point": [
+                0,
+                0,
+                8
+            ],
+            "schritt": 2,
+            "expected": 1600.0000000000002,
+            "tol": 0.03,
+            "formula": "Haften: Reibkraft = F_Q = 0,8\u00b7\u03bc\u00b7F_V = 1 600 N"
+        },
+        {
+            "name": "Schraubenkraft (Schritt 2)",
+            "field": "bolt_force",
+            "point": [
+                0,
+                0,
+                8
+            ],
+            "schritt": 2,
+            "expected": 10000.0,
+            "tol": 0.02,
+            "formula": "Querlast \u00e4ndert die Schraubenzugkraft nicht"
+        }
+    ],
+    "parts": 3
+}

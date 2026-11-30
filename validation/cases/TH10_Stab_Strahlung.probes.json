@@ -1,0 +1,73 @@
+{
+ "id": "TH10_Stab_Strahlung",
+ "title": "Exact-Modus Wärme: Stab 100 mm, λ 5 W/(m·K), 300 °C an einem Ende, Strahlung ε 0,8 an die Umgebung 20 °C am anderen (Doku 60 V9)",
+ "probes": [
+  {
+   "name": "T an der Strahlungsfläche x = L",
+   "field": "temp",
+   "point": [
+    100.0,
+    5.0,
+    5.0
+   ],
+   "expected": 242.54051330609173,
+   "tol": 0.01,
+   "formula": "λ(T₁ − T₂)/L = ε·σ·(T₂,K⁴ − T∞,K⁴), σ = 5,670e-11 mW/(mm²·K⁴)"
+  },
+  {
+   "name": "T bei x = 50",
+   "field": "temp",
+   "point": [
+    50,
+    5.0,
+    5.0
+   ],
+   "expected": 271.27025665304586,
+   "tol": 0.01,
+   "formula": "T(x) = T₁ − q·x/λ"
+  },
+  {
+   "name": "Wärmestromdichte",
+   "field": "hfl",
+   "point": [
+    50,
+    5.0,
+    5.0
+   ],
+   "expected": 2872.9743346954137,
+   "tol": 0.01,
+   "formula": "q = λ·(T₁ − T₂)/L"
+  },
+  {
+   "name": "Wärmestrom an die Umgebung (Strahlung)",
+   "field": "waermestrom",
+   "zeile": 1,
+   "point": [
+    0,
+    5,
+    5
+   ],
+   "expected": -0.2872974334695414,
+   "tol": 0.01,
+   "formula": "Q = −q·A (abgeführt)"
+  },
+  {
+   "name": "Wärmebilanz zugeführt = abgeführt",
+   "field": "bilanz",
+   "point": [
+    0,
+    5,
+    5
+   ],
+   "expected": 1.0,
+   "ref": 1.0,
+   "tol": 0.01,
+   "formula": "abgeführt/zugeführt = 1 (stationär)"
+  }
+ ],
+ "parts": 1,
+ "modus": "praezise",
+ "netz": {
+  "h_max": 5.0
+ }
+}

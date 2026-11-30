@@ -1,0 +1,56 @@
+{
+ "id": "TH8R_Stab_gesperrt_Temperaturgefaelle",
+ "title": "Rapid-Modus Wärmedehnung aus dem Temperaturfeld: Stab längs gesperrt, Gefälle über die Höhe ΔT(y) = 100·(1 − y/10) K – σ_xx(y) = −E·α·ΔT(y)",
+ "probes": [
+  {
+   "name": "σ_xx bei y = 2 mm",
+   "field": "sxx",
+   "point": [
+    50.0,
+    2.0,
+    5.0
+   ],
+   "expected": -201.60000000000002,
+   "tol": 0.01,
+   "formula": "σ_xx = −E·α·ΔT(y)"
+  },
+  {
+   "name": "σ_xx bei y = 5 mm",
+   "field": "sxx",
+   "point": [
+    50.0,
+    5.0,
+    5.0
+   ],
+   "expected": -126.0,
+   "tol": 0.01,
+   "formula": "σ_xx = −E·α·ΔT(y)"
+  },
+  {
+   "name": "σ_xx bei y = 8 mm",
+   "field": "sxx",
+   "point": [
+    50.0,
+    8.0,
+    5.0
+   ],
+   "expected": -50.39999999999999,
+   "tol": 0.01,
+   "formula": "σ_xx = −E·α·ΔT(y)"
+  },
+  {
+   "name": "σ_yy bei y = 5 mm",
+   "field": "syy",
+   "point": [
+    50.0,
+    5.0,
+    5.0
+   ],
+   "expected": 0.0,
+   "tol": 0.01,
+   "formula": "σ_yy = 0 (≤ 1 % von E·α·ΔT)",
+   "ref": 252.0
+  }
+ ],
+ "parts": 1
+}

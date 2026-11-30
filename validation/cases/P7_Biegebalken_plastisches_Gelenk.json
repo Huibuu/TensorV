@@ -1,0 +1,89 @@
+{
+    "cad_path": "P7_Biegebalken_plastisches_Gelenk.stp",
+    "material": {
+        "E": 210000.0,
+        "nu": 0.3,
+        "rho": 7.85,
+        "Re": 240.0,
+        "verhalten": "elastisch_plastisch",
+        "kennlinie": [
+            [
+                240.0,
+                0.0
+            ]
+        ],
+        "quelle": "ideal-plastisch (Prüfwerkstoff)"
+    },
+    "material_units": "MPa",
+    "pitch": 1.0,
+    "res_preset_index": 2,
+    "resolution": 200,
+    "cut_cells": true,
+    "gravity": {
+        "enabled": false,
+        "vector": [
+            "0",
+            "0",
+            "-9.81"
+        ]
+    },
+    "bcs": [
+        {
+            "type": "support",
+            "art": "gleitend",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_100.000_0.000_2.500_-0.000"
+            ],
+            "key": "bc_0_PLANE_100.000_0.000_2.500_-0.000",
+            "display": "Symmetrie Mitte",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "art": "gleitend",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_3016.000_75.127_0.000_0.000"
+            ],
+            "key": "bc_1_PLANE_3016.000_75.127_0.000_0.000",
+            "display": "Symmetrie y",
+            "torque_center": null
+        },
+        {
+            "type": "support",
+            "art": "gleitend",
+            "subtype": "Gleitend/Symmetrie (nur Normal gesperrt)",
+            "value": "",
+            "hashes": [
+                "PLANE_20.000_148.000_2.500_-12.000"
+            ],
+            "key": "bc_2_PLANE_20.000_148.000_2.500_-12.000",
+            "display": "Auflager",
+            "torque_center": null
+        },
+        {
+            "type": "displacement",
+            "art": "verschiebung_vektor",
+            "subtype": "Verschiebung Vektor (mm)",
+            "value": [
+                null,
+                null,
+                -6.362568938563861
+            ],
+            "hashes": [
+                "PLANE_20.000_50.000_2.500_12.000"
+            ],
+            "key": "bc_3_PLANE_20.000_50.000_2.500_12.000",
+            "display": "Lastpunkt Weg",
+            "torque_center": null,
+            "schritte": {
+                "1": 0.11790735509636757,
+                "2": 0.3637102397155402,
+                "3": 1.0
+            }
+        }
+    ]
+}
